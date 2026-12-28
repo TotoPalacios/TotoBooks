@@ -4,7 +4,7 @@
     "tagline": "Libros que recomiendo y libros que me gustaría leer.",
     "owner": "Toto Palacios",
     "repo": "TotoPalacios/TotoBooks",
-    "originSlug": "la-riqueza-de-las-naciones"
+    "originSlug": "the-last-question"
   },
   "zones": [
     {
@@ -140,40 +140,40 @@
   ],
   "books": [
     {
-      "slug": "la-riqueza-de-las-naciones",
-      "title": "La riqueza de las naciones",
-      "subtitleEs": "Una investigación sobre la naturaleza y causas de la riqueza de las naciones",
-      "author": "Adam Smith",
-      "year": 1776,
-      "format": "Libro",
-      "pages": 576,
-      "isbn": "9780140432084",
+      "slug": "the-last-question",
+      "title": "The Last Question",
+      "subtitleEs": "La última pregunta",
+      "author": "Isaac Asimov",
+      "year": 1956,
+      "format": "Cuento",
+      "pages": 18,
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 0,
       "line": "KM0",
-      "isOrigin": true,
       "combinations": [
         "D",
         "E",
-        "F",
+        "K",
         "L"
       ],
       "from": null,
-      "personalNote": "Punto de partida de esta biblioteca. Base clásica para entender la división del trabajo, el intercambio y por qué el origen de la riqueza depende de instituciones y mercados.",
-      "synopsis": "Obra fundacional de la economía moderna en la que Adam Smith analiza la especialización productiva, la formación de precios, el comercio, el rol del capital y los límites de la intervención estatal.",
+      "personalNote": "Uno de los cuentos más redondos de la ciencia ficción: en muy pocas páginas recorre billones de años alrededor de una sola pregunta sobre la entropía.",
+      "synopsis": "Publicado en 1956, sigue a la humanidad y a generaciones cada vez más avanzadas de la computadora Multivac mientras intentan averiguar si alguna vez será posible revertir la entropía del universo.",
       "takeaways": [
-        "La división del trabajo multiplica la productividad y se coordina mediante precios e intercambio.",
-        "Ordena la discusión sobre cómo se genera valor antes de pasar a debates modernos."
+        "Demuestra cuánto peso puede tener una idea bien rematada en formato breve.",
+        "Mezcla física, computación y una vuelta final memorable."
       ],
       "tags": [
-        "adam smith",
-        "economia",
-        "clasico",
-        "mercados",
-        "riqueza",
-        "origen"
-      ]
+        "asimov",
+        "the last question",
+        "la ultima pregunta",
+        "entropia",
+        "multivac",
+        "sci-fi",
+        "cuento"
+      ],
+      "isOrigin": true
     },
     {
       "slug": "automate-the-boring-stuff-with-python",
@@ -186,7 +186,7 @@
       "zone": 1,
       "line": "A",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo marca como buen libro, \"tal vez algo desactualizado\", para aprender automatizando.",
       "synopsis": "Al Sweigart enseña Python mediante la automatización de tareas cotidianas.",
       "tags": [
@@ -206,7 +206,7 @@
       "zone": 1,
       "line": "A",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo llama \"librito hermoso\" y fascinante sobre arquitectura de computadoras, que desmitifica todo desde las compuertas lógicas.",
       "synopsis": "Explica cómo funciona una computadora construyéndola paso a paso desde una compuerta NAND hasta una CPU completa.",
       "tags": [
@@ -226,7 +226,7 @@
       "zone": 1,
       "line": "A",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Es el único recurso que recomienda para ir a fondo con Git.",
       "synopsis": "Guía completa de Git de Chacon y Straub, disponible gratis en línea.",
       "tags": [
@@ -451,7 +451,7 @@
       "zone": 1,
       "line": "B",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Sin vergüenza lo recomienda como muy buen libro de álgebra, junto con el de Baldor.",
       "synopsis": "Introducción accesible al álgebra de nivel secundario, de la serie \"para dummies\".",
       "tags": [
@@ -474,7 +474,7 @@
       "combinations": [
         "A"
       ],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo recomienda por muy introductorio y amigable, con dibujitos; lo leyó en español.",
       "synopsis": "Introducción a los sistemas de numeración (binario, octal, hexadecimal) y la aritmética binaria para quienes programan microcomputadoras.",
       "tags": [
@@ -496,7 +496,7 @@
       "zone": 1,
       "line": "B",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Dice que no entiende por qué no lo recomendó antes porque es \"crucial\".",
       "synopsis": "Texto escolar clásico de álgebra elemental, muy usado en Latinoamérica.",
       "tags": [
@@ -657,7 +657,7 @@
       "combinations": [
         "A"
       ],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo recomienda \"solamente\" por ser el libro más cute, aunque admite que no recuerda qué le enseñó.",
       "synopsis": "Introducción ilustrada a los conceptos de blockchain, con dibujos para principiantes.",
       "tags": [
@@ -681,7 +681,7 @@
       "zone": 1,
       "line": "C",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "\"Buen libro\": Gleick tiene dos libros que le gustan; en su README lo llama obra maestra.",
       "synopsis": "James Gleick recorre la historia de la información desde los tambores africanos hasta la era digital.",
       "tags": [
@@ -841,7 +841,7 @@
       "zone": 1,
       "line": "D",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lectura directa y concisa para distinguir la gestión orientada a ganancias de la gestión burocrática por reglas, sin quedarse solo en quejas contra el trámite.",
       "synopsis": "Escrito en 1944, Ludwig von Mises contrasta dos métodos de administración: el de la empresa privada guiada por pérdidas y ganancias, y el de la oficina pública regida por presupuestos y normas.",
       "takeaways": [
@@ -868,7 +868,7 @@
       "zone": 1,
       "line": "D",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Cita el argumento del vidrio roto de Bastiat contra la redistribución, que también aparece en Hazlitt.",
       "synopsis": "Ensayo de Bastiat sobre los efectos económicos visibles y los invisibles de una política, con el ejemplo de la ventana rota.",
       "tags": [
@@ -889,7 +889,7 @@
       "zone": 1,
       "line": "D",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo llama \"hermoso libro tan iluminador\" y remite al capítulo de los fabricantes de velas.",
       "synopsis": "Colección de ensayos de Bastiat que refutan falacias proteccionistas, incluida la famosa Petición de los fabricantes de velas.",
       "tags": [
@@ -910,7 +910,7 @@
       "zone": 1,
       "line": "D",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo recomienda como lectura básica de economía y lo cita seguido, sobre todo la idea de la ventana rota; en un video anterior había dicho que le gusta aunque \"no tanto\".",
       "synopsis": "Introducción divulgativa a la economía de libre mercado.",
       "tags": [
@@ -935,7 +935,7 @@
       "combinations": [
         "F"
       ],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Pendiente para leer un caso real de desarrollo económico y construcción de Estado contado en primera persona por quien lideró la transformación de Singapur.",
       "synopsis": "Memorias de Lee Kuan Yew sobre el período 1965-2000, detallando las decisiones de política económica, seguridad, vivienda, educación, meritocracia y comercio exterior que llevaron a Singapur de isla vulnerable a potencia financiera.",
       "takeaways": [
@@ -965,7 +965,7 @@
       "combinations": [
         "C"
       ],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Ensayo breve clásico sobre orden espontáneo y coordinación sin planificación central a partir de cómo se fabrica un simple lápiz.",
       "synopsis": "Escrito en primera persona desde la voz de un lápiz de grafito, Leonard E. Read muestra cómo miles de personas en todo el mundo cooperan a través del sistema de precios sin que nadie sepa fabricar el objeto completo por sí solo.",
       "tags": [
@@ -1029,6 +1029,39 @@
       ]
     },
     {
+      "slug": "la-riqueza-de-las-naciones",
+      "title": "La riqueza de las naciones",
+      "subtitleEs": "Una investigación sobre la naturaleza y causas de la riqueza de las naciones",
+      "author": "Adam Smith",
+      "year": 1776,
+      "format": "Libro",
+      "pages": 576,
+      "isbn": "9780140432084",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 1,
+      "line": "D",
+      "combinations": [
+        "E",
+        "F"
+      ],
+      "from": "the-last-question",
+      "personalNote": "Punto de partida de esta biblioteca. Base clásica para entender la división del trabajo, el intercambio y por qué el origen de la riqueza depende de instituciones y mercados.",
+      "synopsis": "Obra fundacional de la economía moderna en la que Adam Smith analiza la especialización productiva, la formación de precios, el comercio, el rol del capital y los límites de la intervención estatal.",
+      "takeaways": [
+        "La división del trabajo multiplica la productividad y se coordina mediante precios e intercambio.",
+        "Ordena la discusión sobre cómo se genera valor antes de pasar a debates modernos."
+      ],
+      "tags": [
+        "adam smith",
+        "economia",
+        "clasico",
+        "mercados",
+        "riqueza",
+        "origen"
+      ]
+    },
+    {
       "slug": "communist-manifesto",
       "title": "Manifest der Kommunistischen Partei",
       "author": "Karl Marx, Friedrich Engels",
@@ -1041,7 +1074,7 @@
       "combinations": [
         "F"
       ],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Dato biográfico de cuándo lo leyó.",
       "synopsis": "Texto fundacional del comunismo.",
       "tags": [
@@ -1070,7 +1103,7 @@
       "combinations": [
         "F"
       ],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo recomienda mucho cuando en un debate sale si la moneda nace con el Estado: «muy lindo libro sobre la historia del dinero», lleno de ejemplos, y con una de las explicaciones más claras de cómo los bancos crean dinero.",
       "synopsis": "Historia del dinero contada por Galbraith para el lector general: de las primeras monedas y los bancos a la inflación y las crisis del siglo XX.",
       "tags": [
@@ -1096,7 +1129,7 @@
       "zone": 1,
       "line": "D",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo empezó a leer y lo resume (memética y siete ideas parasitarias); defiende que el video que reacciona no ataca sus argumentos.",
       "synopsis": "Ensayo de Axel Kaiser que repasa ideas que, según él, se propagan como parásitos y dañan las sociedades libres.",
       "tags": [
@@ -1116,7 +1149,7 @@
       "zone": 1,
       "line": "D",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo recomienda para quien quiere una noción básica de economía (\"leete Mankiw\"); antes había citado de memoria su ejemplo de bienes públicos.",
       "synopsis": "Manual universitario de introducción a la economía, con micro y macroeconomía.",
       "tags": [
@@ -1137,7 +1170,7 @@
       "zone": 1,
       "line": "D",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Dice que suscribe la idea, pero no manda a leerlo.",
       "synopsis": "Artículo de Friedman en The New York Times Magazine.",
       "tags": [
@@ -2194,7 +2227,7 @@
       "zone": 1,
       "line": "E",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo recomienda porque es corto, autocontenido y sencillo: se lee en una tarde.",
       "synopsis": "Texto breve en el que Descartes expone su método de la duda y llega al cogito, pienso luego existo.",
       "tags": [
@@ -2215,7 +2248,7 @@
       "zone": 1,
       "line": "E",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Dice que es buena lectura \"pero hasta ahí\" y le aburre bastante, aunque lo incluye en su bibliografía de estoicismo (recomienda la edición de Gredos).",
       "synopsis": "Notas personales del emperador Marco Aurelio con reflexiones estoicas sobre virtud, muerte y deber.",
       "tags": [
@@ -2235,7 +2268,7 @@
       "zone": 1,
       "line": "E",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Texto corto y \"realmente recomendable\"; sugiere leerlo primero en su bibliografía estoica.",
       "synopsis": "Breve tratado de Séneca sobre el buen uso del tiempo.",
       "tags": [
@@ -2255,7 +2288,7 @@
       "zone": 1,
       "line": "E",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo recomienda como la mejor opción para quien no está acostumbrado a leer filosofía; identificación del título dudosa.",
       "synopsis": "Introducción breve al estoicismo de la serie Very Short Introductions (Oxford).",
       "tags": [
@@ -2303,7 +2336,7 @@
       "combinations": [
         "L"
       ],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Obra central de la línea filosófica. Combina escritura poética y provocación conceptual alrededor de los valores propios, la voluntad y la creación de sentido.",
       "synopsis": "Relato filosófico en cuatro partes donde el profeta Zaratustra baja de la montaña para exponer ideas clave de Nietzsche como el superhombre, el eterno retorno, la voluntad de poder y la transvaloración de los valores.",
       "takeaways": [
@@ -2684,7 +2717,7 @@
       "zone": 1,
       "line": "F",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Le encantó el tomo 2 y siempre le pareció un excelente libro, aunque admite que Lanata es polémico.",
       "synopsis": "Crónica periodística de la historia argentina en dos tomos de Jorge Lanata.",
       "tags": [
@@ -2704,7 +2737,7 @@
       "zone": 1,
       "line": "F",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Es su elección principal: si tuviera que recomendar un libro de historia argentina, sería este.",
       "synopsis": "Panorama de la historia argentina escrito para el gran público por Félix Luna.",
       "tags": [
@@ -2724,7 +2757,7 @@
       "zone": 1,
       "line": "F",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Cita las dos primeras leyes de la estupidez y le dice directamente a la audiencia que lo lea.",
       "synopsis": "Ensayo satírico en el que Cipolla formula cinco leyes sobre la estupidez humana y define a los estúpidos como el grupo más peligroso de la sociedad.",
       "tags": [
@@ -2745,7 +2778,7 @@
       "zone": 1,
       "line": "F",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo menciona de pasada: \"buen libro Sapiens, se los recomiendo\".",
       "synopsis": "Historia de la humanidad desde la aparición de Homo sapiens hasta hoy, centrada en las revoluciones cognitiva, agrícola y científica.",
       "tags": [
@@ -2768,7 +2801,7 @@
       "combinations": [
         "G"
       ],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo usa en sus videos sobre teorías conspirativas para citar a Brian Keeley y ejemplos de pensamiento conspirativo.",
       "synopsis": "Rob Brotherton explica con psicología por qué tantas personas creen en teorías conspirativas.",
       "tags": [
@@ -2790,7 +2823,7 @@
       "zone": 1,
       "line": "F",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Se lo dieron en la carrera de filosofía; lo llama \"librazo\", más general e histórico.",
       "synopsis": "Panorama de la civilización griega clásica y su mentalidad, de H. D. F. Kitto.",
       "tags": [
@@ -2811,7 +2844,7 @@
       "zone": 1,
       "line": "F",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo cita como el libro de 1929 que popularizó el zombi, contexto de White Zombie.",
       "synopsis": "Relato de viaje de W. B. Seabrook sobre Haití que popularizó el zombi en Estados Unidos.",
       "tags": [
@@ -2834,7 +2867,7 @@
       "combinations": [
         "C"
       ],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo suma como el otro libro de Gleick que le gusta (\"dos libros muy lindos\").",
       "synopsis": "Gleick investiga el origen y la evolución cultural de la idea del viaje en el tiempo.",
       "tags": [
@@ -3309,7 +3342,7 @@
       "zone": 1,
       "line": "G",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo recomienda pese a que Peterson le parece \"medio chanta\": es conciso y varias reglas son buenas; complementa a Hábitos atómicos.",
       "synopsis": "Jordan Peterson propone doce principios para ordenar la vida personal, mezclando psicología, filosofía y religión.",
       "tags": [
@@ -3330,7 +3363,7 @@
       "zone": 1,
       "line": "G",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Es el único libro de autoayuda que recomendaría honestamente; lo ubica primero en su lista y lo regaló a su pareja.",
       "synopsis": "James Clear presenta un sistema práctico para formar buenos hábitos y eliminar los malos mediante cambios pequeños y constantes.",
       "tags": [
@@ -3351,7 +3384,7 @@
       "zone": 1,
       "line": "G",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Cita un paper de la Universidad de Texas sobre el celular en el escritorio, el bolsillo u otra habitación; el título se infiere de la descripción.",
       "synopsis": "Estudio que muestra que tener el celular a la vista reduce la capacidad cognitiva disponible, aunque esté apagado.",
       "tags": [
@@ -3374,7 +3407,7 @@
       "zone": 1,
       "line": "G",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo ve como un manual de supervivencia académica muy útil; el autor exacto lo duda pero lo recomienda para estudiar.",
       "synopsis": "Manual gratuito de OpenStax para estudiantes universitarios: técnicas de estudio, toma de notas, gestión del tiempo y bienestar.",
       "tags": [
@@ -3394,7 +3427,7 @@
       "zone": 1,
       "line": "G",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo considera de los mejores del género: \"muy buen libro\", excelente complemento para evitar distracciones.",
       "synopsis": "Cal Newport defiende el trabajo profundo, sin distracciones, como habilidad escasa y valiosa, y ofrece reglas para cultivarlo.",
       "tags": [
@@ -3415,7 +3448,7 @@
       "zone": 1,
       "line": "G",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo menciona junto a Deep Work como \"realmente muy bueno\" sin estar seguro del título.",
       "synopsis": "Cal Newport propone una filosofía de uso deliberado de la tecnología para recuperar la atención.",
       "tags": [
@@ -3436,7 +3469,7 @@
       "zone": 1,
       "line": "G",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo pone en el nivel más alto por costo-beneficio: se lee en 45 minutos y es excelente.",
       "synopsis": "Libro muy breve y gratuito de Julien Smith sobre superar el miedo que nos frena a actuar.",
       "tags": [
@@ -3456,7 +3489,7 @@
       "zone": 1,
       "line": "G",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Chiste sobre el título; sin recomendación.",
       "synopsis": "Guía clásica sobre lectura analítica.",
       "tags": [
@@ -3480,7 +3513,7 @@
       "combinations": [
         "E"
       ],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Dice que lo leyó pero que no es tan bueno: es más una lista de falacias y de cómo detectarlas y utilizarlas.",
       "synopsis": "Madsen Pirie repasa falacias lógicas y técnicas retóricas, tanto para argumentar como para detectar malos argumentos.",
       "tags": [
@@ -3501,7 +3534,7 @@
       "zone": 1,
       "line": "G",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo ubica en el nivel más alto: le ayudó con la ansiedad social y lo recomienda como lectura de habilidades blandas.",
       "synopsis": "Clásico de Dale Carnegie con principios para relacionarse y persuadir.",
       "tags": [
@@ -3522,7 +3555,7 @@
       "zone": 1,
       "line": "G",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "En un stream lo pone en el nivel medio (\"cringe\" pero con una enseñanza útil); en el video de autoayuda lo recomienda sin nombrarlo.",
       "synopsis": "Carol Dweck distingue la mentalidad fija de la de crecimiento y su efecto en el aprendizaje y el logro.",
       "tags": [
@@ -3543,7 +3576,7 @@
       "zone": 1,
       "line": "G",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Cita el experimento de Wason de 1960 para explicar el sesgo de confirmación, sin nombrar el título.",
       "synopsis": "Paper de Peter Wason con el experimento 2-4-6 que muestra el sesgo de confirmación.",
       "tags": [
@@ -3563,7 +3596,7 @@
       "zone": 1,
       "line": "G",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Cita el experimento de las palomas supersticiosas de Skinner en el video sobre Mr. Nobody, sin dar el título.",
       "synopsis": "Paper de B. F. Skinner donde palomas que reciben comida a intervalos fijos desarrollan conductas supersticiosas.",
       "tags": [
@@ -3583,7 +3616,7 @@
       "zone": 1,
       "line": "G",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo ubica en el nivel medio: presentación cringe pero deja cosas copadas si hacés multitasking a diario.",
       "synopsis": "Argumenta que el multitasking reduce la productividad y propone alternativas.",
       "tags": [
@@ -3606,7 +3639,7 @@
       "combinations": [
         "E"
       ],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo leyó esa semana y lo elogia espontáneamente: \"muy lindo libro, me pareció hermoso\".",
       "synopsis": "Frankl relata su experiencia en campos de concentración y presenta la logoterapia, centrada en encontrar sentido.",
       "tags": [
@@ -3628,7 +3661,7 @@
       "zone": 1,
       "line": "G",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo llama un libro muy copado y práctico, del que aprendió las distintas formas de memoria; lo cita en dos videos.",
       "synopsis": "Libro práctico sobre cómo funciona la memoria, por qué fallamos al recordar y qué hacer para mejorarla.",
       "tags": [
@@ -3651,7 +3684,7 @@
       "combinations": [
         "I"
       ],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo ubica como buen libro de debate: enseña cómo debate Hasan, periodista famoso por hablar rápido y debatir bien (a veces de mala fe), e incluye un apartado sobre cómo presentar en público.",
       "synopsis": "Mehdi Hasan ofrece un manual de debate, persuasión y oratoria basado en su experiencia como periodista y polemista.",
       "tags": [
@@ -3810,7 +3843,7 @@
       "zone": 1,
       "line": "H",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Dice que es muy bueno pero que es el obvio que todos recomiendan.",
       "synopsis": "Eric Ries propone construir startups con ciclos cortos de experimentación (construir-medir-aprender) en lugar de planificar en cascada.",
       "tags": [
@@ -3831,7 +3864,7 @@
       "zone": 1,
       "line": "H",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Es el tercero de su lista de libros de emprendimiento que le gustaron bastante.",
       "synopsis": "Entrevistas a fundadores de startups de rápido crecimiento con lecciones prácticas, de David Kidder.",
       "tags": [
@@ -3851,7 +3884,7 @@
       "zone": 1,
       "line": "H",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Dice que no le gusta tanto como libro (\"muy bro empresario\") pero la idea general está buena; lo menciona como honorífico.",
       "synopsis": "Ali y Kubba sostienen que cada persona tiene ventajas injustas (contactos, aptitudes, circunstancias) que puede usar para emprender.",
       "tags": [
@@ -3894,7 +3927,7 @@
       "combinations": [
         "K"
       ],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "En su video sobre el bug fatal del Therac-25 muestra el paper y dice que es buenísimo y que se puede leer sobre el tema.",
       "synopsis": "Análisis de los accidentes del acelerador médico Therac-25, cuyos errores de software causaron sobredosis de radiación mortales.",
       "tags": [
@@ -3920,7 +3953,7 @@
       "zone": 1,
       "line": "I",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo lee entero y lo comenta en stream; termina diciendo que le pareció copado, interesante y divertido.",
       "synopsis": "Ensayo de consejos de carrera para programadores que insiste en que el valor está en generar ingresos para la empresa, no solo en escribir código.",
       "tags": [
@@ -3940,7 +3973,7 @@
       "zone": 1,
       "line": "I",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo menciona al leer un artículo de McKenzie y agrega que aprender a negociar es importantísimo.",
       "synopsis": "Método de Fisher y Ury para negociar acuerdos basados en intereses y no en posiciones.",
       "tags": [
@@ -3964,7 +3997,7 @@
       "combinations": [
         "G"
       ],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo recomienda en su video de soft skills para quien es el técnico del equipo: tras dar un pitch a un cliente reconoció varias trampas que menciona el libro, y dice que ayuda con el nerviosismo.",
       "synopsis": "Guía de Mark Rhodes para hablar en público y presentar con confianza en cualquier situación.",
       "tags": [
@@ -3985,7 +4018,7 @@
       "zone": 1,
       "line": "I",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Expresa \"amor eterno\" por su estilo irreverente; lo recomienda para liderazgo y trato con personas.",
       "synopsis": "Ensayos de Joel Spolsky sobre desarrollo de software, gestión de equipos y la industria.",
       "tags": [
@@ -4005,7 +4038,7 @@
       "zone": 1,
       "line": "I",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo menciona al leer un artículo de McKenzie que dice que quizás valga la pena leerlo.",
       "synopsis": "Keith Ferrazzi explica cómo construir una red de contactos profesionales basada en generosidad y relaciones genuinas.",
       "tags": [
@@ -4025,7 +4058,7 @@
       "zone": 1,
       "line": "I",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Es su libro favorito de gestión de carrera y freelancing: \"librazo\" con mucha data, aunque se vuelve denso.",
       "synopsis": "John Sonmez cubre carrera, productividad, marca personal y finanzas para desarrolladores.",
       "tags": [
@@ -4047,7 +4080,7 @@
       "combinations": [
         "G"
       ],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Aparece en su lista de lecturas de habilidades blandas en Reddit.",
       "synopsis": "Kate Murphy explica por qué escuchamos mal y cómo escuchar mejor.",
       "tags": [
@@ -4198,7 +4231,7 @@
       "zone": 1,
       "line": "J",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Dice que lo consiguió en refactoring.guru y \"no puede dejar de recomendarlo\".",
       "synopsis": "Libro de Alexander Shvets (refactoring.guru) que explica patrones de diseño y principios de refactoring.",
       "tags": [
@@ -4367,7 +4400,7 @@
       "zone": 1,
       "line": "K",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo describe como medio fan fiction pero bastante investigado, y lo recomienda.",
       "synopsis": "Escenario web detallado y basado en investigación sobre cómo podría desarrollarse la superinteligencia artificial hasta 2027 y después.",
       "tags": [
@@ -4391,7 +4424,7 @@
       "zone": 1,
       "line": "K",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo presenta como lectura interesante y de buen diseño metodológico, pero sin pedir que lo lean.",
       "synopsis": "Estudio que encuentra que los LLM prefieren currículums generados por IA al evaluar candidatos.",
       "tags": [
@@ -4413,7 +4446,7 @@
       "zone": 1,
       "line": "K",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo cita por su conclusión de que hoy no hay modelos con riesgo existencial.",
       "synopsis": "Informe anual de expertos internacionales sobre las capacidades y los riesgos de la inteligencia artificial.",
       "tags": [
@@ -4433,7 +4466,7 @@
       "zone": 1,
       "line": "K",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo comenta en stream: entrenar LLMs con tweets basura deteriora su razonamiento y su ética.",
       "synopsis": "Paper que muestra que entrenar modelos con contenido basura de redes deteriora su razonamiento y su comportamiento ético.",
       "tags": [
@@ -4453,7 +4486,7 @@
       "zone": 1,
       "line": "K",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo explica en detalle (degradación promedio de cerca del 35%) y da consejos prácticos.",
       "synopsis": "Paper que mide cómo se degrada el rendimiento de los LLM cuando las instrucciones llegan fragmentadas en varios turnos.",
       "tags": [
@@ -4476,7 +4509,7 @@
       "zone": 1,
       "line": "K",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Dice que lo menciona siempre y lo recomienda por lo que plantea sobre sesgos y datasets imposibles de auditar.",
       "synopsis": "Paper que advierte sobre los costos, los sesgos y la dificultad de auditar los enormes datasets con que se entrenan los modelos de lenguaje.",
       "tags": [
@@ -4499,7 +4532,7 @@
       "zone": 1,
       "line": "K",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo trae a colación porque da otro consejo práctico para usar modelos de lenguaje.",
       "synopsis": "Paper corto que muestra que repetir el prompt dos veces mejora los resultados de modelos sin razonamiento.",
       "tags": [
@@ -4521,7 +4554,7 @@
       "zone": 1,
       "line": "K",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo resume y lo critica (la propuesta de un impuesto a la automatización le da escepticismo) pero reconoce que está bien hecho.",
       "synopsis": "Paper sobre la externalidad de demanda que produce la automatización masiva de puestos de trabajo.",
       "tags": [
@@ -4540,7 +4573,7 @@
       "zone": 1,
       "line": "K",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo cita como un paper de Microsoft que estudió cómo la IA generativa afecta el pensamiento crítico.",
       "synopsis": "Estudio de Microsoft Research que encuentra una relación negativa entre la confianza en la IA y el pensamiento crítico.",
       "tags": [
@@ -4560,7 +4593,7 @@
       "zone": 1,
       "line": "K",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo comenta largamente y lo toma como evidencia de que delegar en la IA atrofia capacidades.",
       "synopsis": "Estudio del MIT Media Lab que compara la actividad cerebral al escribir con un LLM, con buscador o sin ayuda.",
       "tags": [
@@ -4833,7 +4866,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Le gustó más que Rebelión en la granja: dice que le parece fascinante y, sin spoilear, que la segunda mitad le pareció todavía más interesante que la primera.",
       "synopsis": "Novela distópica de Orwell sobre un Estado totalitario que vigila y controla hasta el pensamiento y el lenguaje de sus ciudadanos.",
       "tags": [
@@ -4853,7 +4886,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo cita en su serie sobre viajes en el tiempo como novela de 1889 donde el protagonista viaja al pasado por un golpe en la cabeza.",
       "synopsis": "Novela de Mark Twain en la que un ingeniero estadounidense se despierta en la Inglaterra del rey Arturo e intenta modernizarla.",
       "tags": [
@@ -4874,7 +4907,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Dice que está muy bien, \"un librazo, un clásico\", aunque 1984 le gustó más.",
       "synopsis": "Fábula satírica de Orwell en la que los animales de una granja expulsan al dueño humano y su revolución termina en una nueva tiranía.",
       "tags": [
@@ -4895,7 +4928,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo cita en su serie sobre viajes en el tiempo como el primer relato en aplicar la paradoja del bucle causal.",
       "synopsis": "Relato de Heinlein sobre un hombre atrapado en un bucle de viajes en el tiempo donde él mismo causa su propia historia.",
       "tags": [
@@ -4915,7 +4948,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo cita de memoria como burla del 'mejor de los mundos posibles' (Leibniz).",
       "synopsis": "Sátira de Voltaire en la que Cándido atraviesa desgracias sin fin mientras su maestro insiste en que vivimos en el mejor de los mundos posibles.",
       "tags": [
@@ -4936,7 +4969,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo cita como origen del efecto Werther, ejemplo de template hazard en su video sobre infohazards.",
       "synopsis": "Novela epistolar de Goethe sobre el amor imposible de un joven artista, cuyo final trágico se asocia a una ola de suicidios imitativos.",
       "tags": [
@@ -4957,7 +4990,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Nombrado de pasada como otra obra de Dick (base de Blade Runner).",
       "synopsis": "Novela de Philip K. Dick en la que un cazador de recompensas persigue androides casi indistinguibles de los humanos; inspiró Blade Runner.",
       "tags": [
@@ -4980,7 +5013,7 @@
       "combinations": [
         "F"
       ],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Cita una frase de Borges que proviene de este ensayo, aunque no nombra el título.",
       "synopsis": "Ensayo de Borges que sostiene que los escritores argentinos pueden usar toda la tradición occidental sin limitarse al color local.",
       "tags": [
@@ -5001,7 +5034,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo cita para hablar de la mortalidad y del decirse adiós, tanto en un video sobre una película como en el del Dr. Manhattan.",
       "synopsis": "Cuento de Borges incluido en El Aleph sobre un hombre que busca la ciudad de los inmortales y descubre el costo de no morir.",
       "tags": [
@@ -5021,7 +5054,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo nombra en su serie sobre viajes en el tiempo como ejemplo de bucle causal.",
       "synopsis": "Relato de Samuel Mines en el que un profesor viaja al futuro y descubre una escultura de su propia cabeza.",
       "tags": [
@@ -5041,7 +5074,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo cita al tratar el tema de recordarlo todo.",
       "synopsis": "Cuento de Borges sobre un joven que, tras un accidente, no puede olvidar nada y queda abrumado por su memoria perfecta.",
       "tags": [
@@ -5061,7 +5094,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Leyó la novela para su video y defiende que la película de 2007 distorsionó el sentido original; valora el libro por encima.",
       "synopsis": "Novela de Matheson sobre el último hombre en una Tierra poblada por vampiros infectados, cuyo título cobra otro sentido al final.",
       "tags": [
@@ -5084,7 +5117,7 @@
       "combinations": [
         "K"
       ],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Dice que las leyes de la robótica no sirven como especificación y recomienda leer los libros de Asimov, mucho mejores que la película.",
       "synopsis": "Colección de cuentos de Asimov sobre las tres leyes de la robótica y las formas en que los robots las interpretan o esquivan.",
       "tags": [
@@ -5106,7 +5139,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo nombra de pasada junto a otras criaturas mitológicas al abrir un video sobre Claude Mythos.",
       "synopsis": "Cuento de Borges narrado desde la mirada del Minotauro, que espera en su laberinto a quien lo libere.",
       "tags": [
@@ -5126,7 +5159,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Dice que leyó la novela en que se basa la película del video y opina que la película es superior al libro.",
       "synopsis": "Thriller de Dennis Lehane sobre un agente federal que investiga una desaparición en un hospital psiquiátrico para criminales.",
       "tags": [
@@ -5147,45 +5180,13 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo cita en su serie sobre viajes en el tiempo como antecedente de la novela de Wells.",
       "synopsis": "Relato de Edward Page Mitchell en el que un reloj antiguo hace retroceder el tiempo; es un antecedente de La máquina del tiempo.",
       "tags": [
         "dagerbooks",
         "edward page mitchell",
         "ficcion"
-      ]
-    },
-    {
-      "slug": "the-last-question",
-      "title": "The Last Question",
-      "subtitleEs": "La última pregunta",
-      "author": "Isaac Asimov",
-      "year": 1956,
-      "format": "Cuento",
-      "pages": 18,
-      "status": "recomendado",
-      "tier": "imperdible",
-      "zone": 1,
-      "line": "L",
-      "combinations": [
-        "E"
-      ],
-      "from": "la-riqueza-de-las-naciones",
-      "personalNote": "Uno de los cuentos más redondos de la ciencia ficción: en muy pocas páginas recorre billones de años alrededor de una sola pregunta sobre la entropía.",
-      "synopsis": "Publicado en 1956, sigue a la humanidad y a generaciones cada vez más avanzadas de la computadora Multivac mientras intentan averiguar si alguna vez será posible revertir la entropía del universo.",
-      "takeaways": [
-        "Demuestra cuánto peso puede tener una idea bien rematada en formato breve.",
-        "Mezcla física, computación y una vuelta final memorable."
-      ],
-      "tags": [
-        "asimov",
-        "the last question",
-        "la ultima pregunta",
-        "entropia",
-        "multivac",
-        "sci-fi",
-        "cuento"
       ]
     },
     {
@@ -5202,7 +5203,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Relato breve de atmósfera otoñal y folclore norteamericano que dio vida a la imagen clásica del Jinete sin Cabeza.",
       "synopsis": "Ambientado en un valle holandés del siglo XVIII en Nueva York, narra la rivalidad entre el maestro supersticioso Ichabod Crane y Brom Bones por Katrina Van Tassel, coronada por una persecución nocturna.",
       "takeaways": [
@@ -5229,7 +5230,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Cuento de 1956 usado como analogía del pre-crimen con el gemelo digital; dice que Dick es uno de sus favoritos de ciencia ficción.",
       "synopsis": "Cuento de Philip K. Dick sobre una policía que arresta a las personas por crímenes que todavía no cometieron.",
       "tags": [
@@ -5250,7 +5251,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "En su serie de videos sobre viajes en el tiempo dice que lo sorprendió positivamente lo detallada, clara y contemporánea que es la racionalización del viaje.",
       "synopsis": "Novela en la que un inventor viaja al año 802701 y descubre cómo evolucionó la humanidad.",
       "tags": [
@@ -5271,7 +5272,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo cita como la novela de 1914 que introdujo el concepto de bomba atómica y que leyó Leo Szilard, ejemplo de infohazard.",
       "synopsis": "Novela de H. G. Wells que anticipa la energía atómica y una guerra con bombas nucleares.",
       "tags": [
@@ -5292,7 +5293,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Lo menciona en su serie sobre viajes en el tiempo como cuento de Poe que juega con el tiempo.",
       "synopsis": "Cuento humorístico de Poe donde dar la vuelta al mundo en sentidos opuestos hace que tres personas cuenten tres domingos distintos en una misma semana.",
       "tags": [
@@ -5313,7 +5314,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Fue su primer libro, un regalo de su abuelo, y despertó su amor por la lectura.",
       "synopsis": "Novela de Mark Twain en la que Tom, Huck y Jim viajan en globo a África.",
       "tags": [
@@ -5334,7 +5335,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [],
-      "from": "la-riqueza-de-las-naciones",
+      "from": "the-last-question",
       "personalNote": "Es la base de todo su video sobre el Dr. Manhattan, y elogia lo que Moore plantea brillantemente.",
       "synopsis": "Novela gráfica de Alan Moore y Dave Gibbons sobre un grupo de superhéroes retirados en un mundo al borde de la guerra nuclear.",
       "tags": [
