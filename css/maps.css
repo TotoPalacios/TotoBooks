@@ -206,7 +206,6 @@
   opacity: 0;
 }
 
-.map-viewport[data-density="compacta"] .station-node:hover .station-node__label,
 .map-viewport[data-density="compacta"] .station-node.is-selected .station-node__label,
 .map-viewport[data-density="compacta"] .station-node.is-origin .station-node__label,
 .map-viewport[data-density="compacta"] .station-node.is-path .station-node__label {
@@ -217,8 +216,6 @@
   opacity: 0;
 }
 
-.map-viewport[data-density="media"] .station-node:hover .station-node__label,
-.map-viewport[data-density="media"] .station-node:focus-visible .station-node__label,
 .map-viewport[data-density="media"] .station-node.is-selected .station-node__label,
 .map-viewport[data-density="media"] .station-node.is-origin .station-node__label,
 .map-viewport[data-density="media"] .station-node.is-path .station-node__label,
@@ -240,7 +237,6 @@
   display: none;
 }
 
-.map-viewport[data-density="media"] .station-node:hover .station-node__sublabel,
 .map-viewport[data-density="media"] .station-node.is-selected .station-node__sublabel {
   display: block;
 }
@@ -291,20 +287,26 @@
 
 /* floating tooltip inside SVG map */
 .map-callout {
+  --line-color: var(--ca-accent);
   position: absolute;
   z-index: 10;
   pointer-events: none;
   display: flex;
   align-items: center;
-  gap: 0.52rem;
-  max-width: 18rem;
-  padding: 0.45rem 0.68rem;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  gap: 0.6rem;
+  max-width: 19.5rem;
+  padding: 0.56rem 0.78rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-left: 3px solid var(--line-color);
   border-radius: var(--radius-8);
   background: var(--ca-black);
   color: var(--ca-white);
   box-shadow: var(--shadow-hud);
   transform: translate(-50%, calc(-100% - 14px));
+}
+
+.map-callout.is-animating {
+  animation: branchGrow 0.28s var(--ease-out-expo) both;
 }
 
 .map-callout[hidden] {
@@ -314,20 +316,17 @@
 .map-callout__text {
   display: flex;
   flex-direction: column;
-  gap: 0.1rem;
+  gap: 0.16rem;
   min-width: 0;
 }
 
 .map-callout__title {
   font-family: var(--font-sans);
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   font-weight: 500;
   letter-spacing: -0.015em;
-  line-height: 1.1;
+  line-height: 1.18;
   color: var(--ca-white);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 .map-callout__meta {

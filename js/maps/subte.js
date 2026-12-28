@@ -376,6 +376,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
   const miniSvg = container.querySelector(".plano-minimap__svg");
   const miniFrame = container.querySelector(".plano-minimap__frame");
   let controller = null;
+  let hoveredSlug = null;
   const spiral = createSpiralBackdrop({ canvas: spiralCanvas, catalog, mode: "backdrop" });
 
   const updateOverlays = (vr) => {
@@ -391,28 +392,42 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
       miniFrame.setAttribute("width", String(Math.min(VB_W, Math.max(80, vr.width))));
       miniFrame.setAttribute("height", String(Math.min(vbH, Math.max(60, vr.height))));
     }
-    if (!controller || !selectedSlug) {
+    const targetSlug = hoveredSlug || selectedSlug;
+    if (!controller || !targetSlug) {
       callout.hidden = true;
+      delete callout.dataset.slug;
+      callout.classList.remove("is-animating");
       return;
     }
-    const book = catalog.booksBySlug.get(selectedSlug);
-    const pos = positions.get(selectedSlug);
+    const book = catalog.booksBySlug.get(targetSlug);
+    const pos = positions.get(targetSlug);
     if (!book || !pos) {
       callout.hidden = true;
+      delete callout.dataset.slug;
+      callout.classList.remove("is-animating");
       return;
     }
     const line = catalog.getLineForBook(book);
+    const lineHex = line?.hex || "#f1eee7";
     const pt = controller.worldToScreen(pos.x, pos.y);
     callout.hidden = false;
     callout.style.left = `${pt.left}px`;
     callout.style.top = `${pt.top}px`;
-    callout.innerHTML = `
-      <span class="line-disc line-disc--sm ${book.isOrigin ? "line-disc--km0" : ""}" style="--line-color:${esc(line?.hex || "#f1eee7")}">${book.isOrigin ? "KM0" : esc(line?.code || "")}</span>
-      <span class="map-callout__text">
-        <span class="map-callout__title">${esc(book.title)}</span>
-        <span class="map-callout__meta">${esc(catalog.getZoneLabel(book.zone))}${book.status === "por-leer" ? " · Por leer" : ""}</span>
-      </span>
-    `;
+    callout.style.setProperty("--line-color", lineHex);
+
+    if (callout.dataset.slug !== targetSlug) {
+      callout.dataset.slug = targetSlug;
+      callout.innerHTML = `
+        <span class="line-disc line-disc--sm ${book.isOrigin ? "line-disc--km0" : ""}" style="--line-color:${esc(lineHex)}">${book.isOrigin ? "KM0" : esc(line?.code || "")}</span>
+        <span class="map-callout__text">
+          <span class="map-callout__title">${esc(book.title)}</span>
+          <span class="map-callout__meta">${esc(book.author)} · ${esc(catalog.getZoneLabel(book.zone))}${book.status === "por-leer" ? " · Por leer" : ""}</span>
+        </span>
+      `;
+      callout.classList.remove("is-animating");
+      void callout.offsetWidth;
+      callout.classList.add("is-animating");
+    }
   };
 
   controller = createViewportController({
@@ -425,6 +440,28 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
   if (selectedSlug) {
     requestAnimationFrame(() => updateOverlays(controller.getViewRect()));
   }
+
+  const onHoverIn = (e) => {
+    const node = e.target.closest("[data-book-slug]");
+    const slug = node ? node.dataset.bookSlug : null;
+    if (slug && slug !== hoveredSlug) {
+      hoveredSlug = slug;
+      updateOverlays(controller.getViewRect());
+    }
+  };
+  const onHoverOut = (e) => {
+    const node = e.target.closest("[data-book-slug]");
+    if (!node) return;
+    if (e.relatedTarget && node.contains(e.relatedTarget)) return;
+    if (hoveredSlug === node.dataset.bookSlug) {
+      hoveredSlug = null;
+      updateOverlays(controller.getViewRect());
+    }
+  };
+  vpEl.addEventListener("pointerover", onHoverIn);
+  vpEl.addEventListener("pointerout", onHoverOut);
+  vpEl.addEventListener("focusin", onHoverIn);
+  vpEl.addEventListener("focusout", onHoverOut);
 
   // click or drag inside PLANO minimap to pan the main canvas
   let miniDragging = false;
