@@ -336,12 +336,13 @@
 }
 
 /* subte schematic specific */
+/* near-opaque so the spiral backdrop stays out from behind station labels */
 .subte-band {
-  fill: rgba(255, 255, 255, 0.02);
+  fill: rgba(35, 35, 35, 0.94);
 }
 
 .subte-band--alt {
-  fill: rgba(0, 0, 0, 0.14);
+  fill: rgba(27, 27, 27, 0.94);
 }
 
 .subte-band-label {
