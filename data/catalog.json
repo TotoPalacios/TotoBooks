@@ -4033,6 +4033,39 @@
       ]
     },
     {
+      "slug": "the-7-habits-of-highly-effective-people",
+      "title": "The 7 Habits of Highly Effective People",
+      "subtitleEs": "Los siete hábitos de la gente altamente efectiva (edición revisada y actualizada por Sean Covey)",
+      "author": "Stephen R. Covey, Sean Covey",
+      "year": 2020,
+      "format": "Libro",
+      "pages": 464,
+      "isbn": "9789501206579",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 1,
+      "line": "H",
+      "combinations": [
+        "K"
+      ],
+      "from": "the-last-question",
+      "personalNote": "Clásico de efectividad personal y liderazgo en su edición 30.º aniversario revisada y actualizada por Sean Covey (publicado originalmente en 1989).",
+      "synopsis": "Presenta un enfoque basado en principios para pasar de la dependencia a la independencia y la interdependencia a través de siete hábitos: ser proactivo, empezar con un fin en mente, primero lo primero, pensar ganar-ganar, buscar primero entender, sinergizar y afilar la sierra. Esta edición suma consejos de Sean Covey para aplicarlos en la era actual.",
+      "takeaways": [
+        "Ordena la efectividad desde adentro hacia afuera: primero autogestión y después liderazgo interpersonal.",
+        "La edición revisada por Sean Covey actualiza ejemplos y herramientas para el contexto moderno."
+      ],
+      "tags": [
+        "stephen covey",
+        "sean covey",
+        "7 habitos",
+        "habitos",
+        "liderazgo",
+        "productividad",
+        "desarrollo personal"
+      ]
+    },
+    {
       "slug": "the-myth-of-multitasking",
       "title": "The Myth of Multitasking",
       "author": "Dave Crenshaw",
