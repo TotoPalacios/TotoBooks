@@ -2,6 +2,7 @@
 
 import { esc } from "../icons.js";
 import { createViewportController } from "./viewport.js";
+import { createSpiralBackdrop } from "./spiral-bg.js";
 
 const ZONE_RADII = {
   0: 0,
@@ -124,7 +125,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
       <text class="zone-num" x="0" y="${-(r - 16)}" text-anchor="middle">${z}</text>
       <text class="zone-num" x="0" y="${r + 14}" text-anchor="middle">${z}</text>
     `;
-  }).join("");
+  }).join("") + `<circle class="grafo-perimeter" cx="0" cy="0" r="842"/>`;
 
   // faint radial guide spokes terminating at each outer line disc
   const lineSpokesSvg = catalog.lines.map((line) => {
@@ -253,9 +254,9 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
         }
       }
       labelEl = `
-        <text class="station-node__label" x="0" y="30" text-anchor="middle">KM 0</text>
-        <text class="station-node__label" x="0" y="45" text-anchor="middle">${esc(line1)}</text>
-        ${line2 ? `<text class="station-node__label" x="0" y="60" text-anchor="middle">${esc(line2)}</text>` : ""}
+        <text class="station-node__label" x="0" y="34" text-anchor="middle">KM 0</text>
+        <text class="station-node__label" x="0" y="49" text-anchor="middle">${esc(line1)}</text>
+        ${line2 ? `<text class="station-node__label" x="0" y="64" text-anchor="middle">${esc(line2)}</text>` : ""}
       `;
     } else {
       const normAngle = (pos.angle + 360) % 360;
@@ -288,6 +289,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
   const catalogSize = catalog.books.length <= 24 ? "compact" : "large";
   container.innerHTML = `
     <div class="map-viewport" data-density="${esc(state.densidad)}" data-catalog-size="${catalogSize}">
+      <canvas class="spiral-canvas" aria-hidden="true"></canvas>
       <svg class="map-svg" viewBox="${VIEWBOX.join(" ")}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Mapa radial de lecturas TotoBooks">
         <defs>${defs.join("")}</defs>
         <g class="map-camera">
@@ -305,11 +307,14 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
   `;
 
   const vpEl = container.querySelector(".map-viewport");
+  const spiralCanvas = container.querySelector(".spiral-canvas");
   const camera = container.querySelector(".map-camera");
   const callout = container.querySelector(".map-callout");
   let controller = null;
+  let spiral = null;
 
   const updateCallout = () => {
+    if (spiral) spiral.renderOnce();
     if (!controller || !selectedSlug) {
       callout.hidden = true;
       return;
@@ -339,6 +344,18 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     group: camera,
     viewBox: VIEWBOX,
     onChange: updateCallout
+  });
+  controller.fit(0.82);
+
+  spiral = createSpiralBackdrop({
+    canvas: spiralCanvas,
+    catalog,
+    mode: "halo",
+    getTransform: () => {
+      const p0 = controller.worldToScreen(0, 0);
+      const p1 = controller.worldToScreen(1, 0);
+      return { cx: p0.left, cy: p0.top, pxPerWorld: Math.max(0.05, p1.left - p0.left) };
+    }
   });
 
   if (selectedSlug) {
@@ -379,13 +396,16 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
   });
 
   return {
-    fit: () => controller.fit(0.92),
+    fit: () => controller.fit(0.82),
     zoomBy: (f) => controller.zoomBy(f),
     centerSelected: () => {
-      if (!selectedSlug) return controller.fit(0.92);
+      if (!selectedSlug) return controller.fit(0.82);
       const pos = positions.get(selectedSlug);
       if (pos) controller.centerOn(pos.x, pos.y, 1.55);
     },
-    destroy: () => controller.destroy()
+    destroy: () => {
+      if (spiral) spiral.destroy();
+      controller.destroy();
+    }
   };
 }

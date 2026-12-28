@@ -14,7 +14,18 @@
   cursor: grabbing;
 }
 
+.spiral-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
 .map-svg {
+  position: relative;
+  z-index: 1;
   width: 100%;
   height: 100%;
   display: block;
@@ -27,6 +38,13 @@
   stroke-width: 1.1;
   stroke-dasharray: 2 7;
   opacity: 0.9;
+}
+
+.grafo-perimeter {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.12);
+  stroke-width: 1;
+  stroke-dasharray: 2 6;
 }
 
 .zone-num {
@@ -319,11 +337,11 @@
 
 /* subte schematic specific */
 .subte-band {
-  fill: rgba(255, 255, 255, 0.025);
+  fill: rgba(255, 255, 255, 0.02);
 }
 
 .subte-band--alt {
-  fill: rgba(0, 0, 0, 0.18);
+  fill: rgba(0, 0, 0, 0.14);
 }
 
 .subte-band-label {
@@ -332,7 +350,11 @@
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  fill: rgba(255, 255, 255, 0.5);
+  fill: rgba(241, 238, 231, 0.72);
+  paint-order: stroke fill;
+  stroke: var(--ca-black-dim);
+  stroke-width: 4px;
+  stroke-linejoin: round;
 }
 
 .subte-lane-line {

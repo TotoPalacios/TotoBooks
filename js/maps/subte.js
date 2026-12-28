@@ -2,6 +2,7 @@
 
 import { esc } from "../icons.js";
 import { createViewportController } from "./viewport.js";
+import { createSpiralBackdrop } from "./spiral-bg.js";
 
 const VB_W = 1660;
 const TRUNK_X = 115;
@@ -256,6 +257,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
 
   container.innerHTML = `
     <div class="map-viewport" data-density="${esc(state.densidad)}" data-catalog-size="${catalogSize}">
+      <canvas class="spiral-canvas" aria-hidden="true"></canvas>
       <svg class="map-svg" viewBox="${viewBox.join(" ")}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Mapa esquemático tipo subte de TotoBooks">
         <defs>${defs.join("")}</defs>
         <g class="map-camera">
@@ -284,11 +286,13 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
   `;
 
   const vpEl = container.querySelector(".map-viewport");
+  const spiralCanvas = container.querySelector(".spiral-canvas");
   const camera = container.querySelector(".map-camera");
   const callout = container.querySelector(".map-callout");
   const miniSvg = container.querySelector(".plano-minimap__svg");
   const miniFrame = container.querySelector(".plano-minimap__frame");
   let controller = null;
+  const spiral = createSpiralBackdrop({ canvas: spiralCanvas, catalog, mode: "backdrop" });
 
   const updateOverlays = (vr) => {
     if (miniFrame && vr) {
@@ -387,6 +391,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
       if (pos) controller.centerOn(pos.x, pos.y, 1.45);
     },
     destroy: () => {
+      spiral.destroy();
       miniSvg.removeEventListener("pointerdown", onMiniDown);
       window.removeEventListener("pointermove", onMiniMove);
       window.removeEventListener("pointerup", onMiniUp);
