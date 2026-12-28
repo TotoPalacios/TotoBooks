@@ -392,7 +392,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
       if (dimmed) classes.push("is-dimmed");
 
       const isCrossLine = !singleMode && !rawParent.isOrigin && rawParent.line !== book.line;
-      const sw = isPath ? 4.2 : singleMode ? (isLineTrunk ? 3.6 : 2.9) : isLineTrunk ? 2.8 : isCrossLine ? 1.15 : book.status === "por-leer" ? 1.25 : 1.75;
+      const sw = isPath ? (singleMode ? 4.8 : 4.2) : singleMode ? (isLineTrunk ? 4.4 : 3.6) : isLineTrunk ? 2.8 : isCrossLine ? 1.15 : book.status === "por-leer" ? 1.25 : 1.75;
       const op = isPath ? 0.98 : singleMode ? (isLineTrunk ? 0.96 : 0.88) : isLineTrunk ? 0.88 : isCrossLine ? 0.22 : 0.62;
       return `<path class="${classes.join(" ")}" d="${arcSpokePath(a, b)}" stroke="${esc(color)}" stroke-width="${sw}" opacity="${op}"/>`;
     })
@@ -546,7 +546,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
       const dy = singleMode ? -12 : inward ? -8 : book.zone === 1 ? 13 : book.zone === 2 ? -9 : 4;
       labelEl = `
         <g transform="rotate(${textAngle.toFixed(1)})">
-          <text class="station-node__label" x="${dx}" y="${dy}" text-anchor="${anchor}">${esc(shortTitle(book.title))}</text>
+          <text class="station-node__label" x="${dx}" y="${dy}" text-anchor="${anchor}">${esc(singleMode ? book.title : shortTitle(book.title))}</text>
           ${book.status === "por-leer" ? `<text class="station-node__sublabel" x="${dx}" y="${dy + 11}" text-anchor="${anchor}">POR LEER</text>` : ""}
         </g>
       `;
