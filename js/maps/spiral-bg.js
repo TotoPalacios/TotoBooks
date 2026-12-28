@@ -90,8 +90,8 @@ export function createSpiralBackdrop({ canvas, catalog, mode = "backdrop", getTr
       cx = tr.cx;
       cy = tr.cy;
       pxPerWorld = Math.max(0.05, tr.pxPerWorld);
-      // stay strictly outside HUB_RADIUS (768) + disc + short-name labels (~815)
-      startRadius = 862;
+      // stay strictly outside PERIMETER_RADIUS (746) around HUB_RADIUS (682) discs
+      startRadius = 770;
       ringSpacing = 64;
       charArc = 24;
       fontPx = Math.max(8, Math.min(18, 25 * pxPerWorld));

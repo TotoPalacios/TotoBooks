@@ -6,12 +6,13 @@ import { createSpiralBackdrop } from "./spiral-bg.js";
 
 const ZONE_RADII = {
   0: 0,
-  1: 235,
-  2: 405,
-  3: 560,
-  4: 685
+  1: 205,
+  2: 355,
+  3: 495,
+  4: 625
 };
-const HUB_RADIUS = 768;
+const HUB_RADIUS = 682;
+const PERIMETER_RADIUS = 746;
 const VIEWBOX = [-900, -900, 1800, 1800];
 
 function polarToXY(r, angleDeg) {
@@ -329,7 +330,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
   // subtle tinted 344-degree sector wedge in single-line mode (16-degree notch at 12 o'clock)
   let sectorSvg = "";
   if (singleMode) {
-    const sectorR = 742;
+    const sectorR = HUB_RADIUS - 28;
     const pStart = polarToXY(sectorR, 8);
     const pEnd = polarToXY(sectorR, 352);
     sectorSvg = `<path class="grafo-focus-sector" d="M 0 0 L ${pStart.x.toFixed(1)} ${pStart.y.toFixed(1)} A ${sectorR} ${sectorR} 0 1 1 ${pEnd.x.toFixed(1)} ${pEnd.y.toFixed(1)} Z" fill="${esc(activeLine.hex)}"/>`;
@@ -342,16 +343,18 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
       <text class="zone-num" x="0" y="${-(r - 18)}" text-anchor="middle">${z}</text>
       ${singleMode ? "" : `<text class="zone-num" x="0" y="${r + 16}" text-anchor="middle">${z}</text>`}
     `;
-  }).join("") + `<circle class="grafo-perimeter" cx="0" cy="0" r="842"/>`;
+  }).join("")
+    + `<circle class="grafo-hub-ring" cx="0" cy="0" r="${HUB_RADIUS}"/>`
+    + `<circle class="grafo-perimeter" cx="0" cy="0" r="${PERIMETER_RADIUS}"/>`;
 
-  // faint radial guide spokes in full-network mode only
+  // subtle radial guide spokes tying every category cleanly to its disc on the circle
   const lineSpokesSvg = singleMode
     ? ""
     : catalog.lines.map((line) => {
       const angle = lineAngles.get(line.code);
-      const p1 = polarToXY(ZONE_RADII[1] - 40, angle);
-      const p2 = polarToXY(HUB_RADIUS - 28, angle);
-      return `<line x1="${p1.x.toFixed(1)}" y1="${p1.y.toFixed(1)}" x2="${p2.x.toFixed(1)}" y2="${p2.y.toFixed(1)}" stroke="${esc(line.hex)}" stroke-width="1" opacity="0.1"/>`;
+      const p1 = polarToXY(ZONE_RADII[1] - 34, angle);
+      const p2 = polarToXY(HUB_RADIUS - 24, angle);
+      return `<line x1="${p1.x.toFixed(1)}" y1="${p1.y.toFixed(1)}" x2="${p2.x.toFixed(1)}" y2="${p2.y.toFixed(1)}" stroke="${esc(line.hex)}" stroke-width="1.2" opacity="0.18"/>`;
     }).join("");
 
   // edges
@@ -661,7 +664,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     viewBox: VIEWBOX,
     onChange: updateCallout
   });
-  controller.fit(0.82);
+  controller.fit(0.9);
 
   spiral = createSpiralBackdrop({
     canvas: spiralCanvas,
@@ -738,10 +741,10 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
   });
 
   return {
-    fit: () => controller.fit(0.82),
+    fit: () => controller.fit(0.9),
     zoomBy: (f) => controller.zoomBy(f),
     centerSelected: () => {
-      if (!selectedSlug) return controller.fit(0.82);
+      if (!selectedSlug) return controller.fit(0.9);
       const pos = positions.get(selectedSlug);
       if (pos) controller.centerOn(pos.x, pos.y, 1.55);
     },
