@@ -178,7 +178,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
       const a = positions.get(prev.slug);
       const b = positions.get(curr.slug);
       const line = catalog.getLineForBook(curr);
-      const color = line?.hex || "#ff9100";
+      const color = line?.hex || "#e31b23";
       const d = prev.isOrigin ? trunkToEntryPath(a, b) : chamferPath(a, b);
       if (curr.walkGap) {
         const maskId = `subte-walk-${i}`;
@@ -239,7 +239,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
         <circle class="station-node__halo" r="${r + 7}"/>
         <circle class="station-node__hit" r="20"/>
         <circle class="station-node__ring" r="${r}" fill="${esc(fill)}" stroke="${esc(color)}" stroke-width="${sw}" ${strokeDash}/>
-        ${book.isOrigin ? `<circle r="4.5" fill="#ff9100"/>` : ""}
+        ${book.isOrigin ? `<circle r="4.5" fill="#e31b23"/>` : ""}
         <text class="station-node__label" x="0" y="${labelY}" text-anchor="middle">${esc(labelText)}</text>
         ${comboSvg}
       </g>

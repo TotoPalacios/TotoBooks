@@ -20,7 +20,7 @@ export function mountRutasIndex({ root, catalog, store }) {
         const core = route.stops.filter((s) => !s.optionalDetour);
         const done = core.filter((s) => store.state.readBooks.has(s.bookSlug)).length;
         return `
-          <a class="route-card" style="--line-color:${esc(line?.hex || "#ff9100")}" href="#/rutas/${esc(route.slug)}">
+          <a class="route-card" style="--line-color:${esc(line?.hex || "#e31b23")}" href="#/rutas/${esc(route.slug)}">
             <div class="route-card__head">
               ${lineDiscHtml(line, "line-disc--sm")}
               <span class="zone-pill">${following ? `Siguiendo · ${done}/${core.length}` : `${core.length} paradas`}</span>
@@ -90,7 +90,7 @@ export function mountRutaDetail({ root, catalog, store, slug }) {
       const bLine = catalog.getLineForBook(book);
       const isRead = store.state.readBooks.has(book.slug);
       return `
-        <article class="route-stop ${stop.optionalDetour ? "route-stop--detour" : ""}" style="--line-color:${esc(bLine?.hex || "#ff9100")}" id="stop-${esc(book.slug)}">
+        <article class="route-stop ${stop.optionalDetour ? "route-stop--detour" : ""}" style="--line-color:${esc(bLine?.hex || "#e31b23")}" id="stop-${esc(book.slug)}">
           <div class="route-stop__num">${idx + 1}</div>
           <div style="display:flex;flex-direction:column;gap:0.35rem;">
             <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.4rem;">
@@ -116,11 +116,11 @@ export function mountRutaDetail({ root, catalog, store, slug }) {
     root.innerHTML = `
       ${siteHeaderHtml({ catalog, state: store.state, activePage: "rutas" })}
       <main class="page-shell">
-        <div class="page-hero page-hero--line" style="--line-color:${esc(line?.hex || "#ff9100")}">
+        <div class="page-hero page-hero--line" style="--line-color:${esc(line?.hex || "#e31b23")}">
           <div class="line-header-flex">
             ${lineDiscHtml(line, "line-disc--xl")}
             <div>
-              <span class="page-eyebrow" style="color:${esc(line?.hex || "#ff9100")};">${esc(route.kind)} · ${doneCore} de ${core.length} leídos${detours.length ? ` · Desvío ${doneDetours}/${detours.length}` : ""}</span>
+              <span class="page-eyebrow" style="color:${esc(line?.hex || "#e31b23")};">${esc(route.kind)} · ${doneCore} de ${core.length} leídos${detours.length ? ` · Desvío ${doneDetours}/${detours.length}` : ""}</span>
               <h1 class="page-title">${esc(route.title)}</h1>
             </div>
           </div>

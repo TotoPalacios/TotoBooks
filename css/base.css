@@ -251,7 +251,7 @@ code {
   color: var(--ca-white);
 }
 
-/* primary action with signature orange corner dot */
+/* primary action with signature red corner dot */
 .sign-btn--brass {
   border-color: rgba(255, 255, 255, 0.16);
   background: var(--ca-black);

@@ -33,7 +33,7 @@ export function mountLibro({ root, catalog, store, slug }) {
 
   function render() {
     const line = catalog.getLineForBook(book);
-    const color = line?.hex || "#ff9100";
+    const color = line?.hex || "#e31b23";
     const isRead = store.state.readBooks.has(book.slug);
     const parent = book.from ? catalog.booksBySlug.get(book.from) : null;
     const children = catalog.childrenBySlug.get(book.slug) || [];

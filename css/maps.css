@@ -90,7 +90,7 @@
   stroke-linejoin: round;
   stroke-dasharray: 1 1;
   stroke-dashoffset: 0;
-  filter: drop-shadow(0 0 6px color-mix(in srgb, var(--trace-color, #ff9100) 45%, transparent));
+  filter: drop-shadow(0 0 6px color-mix(in srgb, var(--trace-color, #e31b23) 45%, transparent));
   animation: routeTrace calc(var(--dur-route) / var(--n, 1)) var(--ease-out-expo)
     calc(var(--dur-route) / var(--n, 1) * var(--i, 0)) backwards;
 }

@@ -2,7 +2,7 @@
 
 import { esc } from "../icons.js";
 
-export function routeStripSvg({ catalog, stops, readBooks = new Set(), color = "#ff9100", width = 460, height = 64 }) {
+export function routeStripSvg({ catalog, stops, readBooks = new Set(), color = "#e31b23", width = 460, height = 64 }) {
   if (!stops || !stops.length) return "";
   const padX = 28;
   const cy = Math.round(height * 0.5);
@@ -46,7 +46,7 @@ export function routeStripSvg({ catalog, stops, readBooks = new Set(), color = "
 
 export function bookBannerStripSvg({ catalog, book, parent, children, readBooks = new Set() }) {
   const line = catalog.getLineForBook(book);
-  const color = line?.hex || "#ff9100";
+  const color = line?.hex || "#e31b23";
   const nodes = [];
 
   if (parent) {

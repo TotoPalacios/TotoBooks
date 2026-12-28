@@ -3,6 +3,6 @@
   <rect x="4" y="4" width="56" height="56" rx="7" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
   <circle cx="32" cy="32" r="20" fill="none" stroke="#f1eee7" stroke-width="3.5" stroke-dasharray="4 4"/>
   <circle cx="32" cy="32" r="11" fill="#232323" stroke="#f1eee7" stroke-width="4"/>
-  <circle cx="32" cy="32" r="4.5" fill="#ff9100"/>
-  <path d="M32 8v10M32 46v10M8 32h10M46 32h10" stroke="#ff9100" stroke-width="3" stroke-linecap="square"/>
+  <circle cx="32" cy="32" r="4.5" fill="#e31b23"/>
+  <path d="M32 8v10M32 46v10M8 32h10M46 32h10" stroke="#e31b23" stroke-width="3" stroke-linecap="square"/>
 </svg>
