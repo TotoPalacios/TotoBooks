@@ -217,13 +217,15 @@
   opacity: 0;
 }
 
-.map-viewport[data-density="media"] .station-node[data-tier="imperdible"] .station-node__label,
 .map-viewport[data-density="media"] .station-node:hover .station-node__label,
 .map-viewport[data-density="media"] .station-node:focus-visible .station-node__label,
 .map-viewport[data-density="media"] .station-node.is-selected .station-node__label,
 .map-viewport[data-density="media"] .station-node.is-origin .station-node__label,
 .map-viewport[data-density="media"] .station-node.is-path .station-node__label,
-.map-viewport[data-catalog-size="compact"][data-density="media"] .station-node__label {
+.map-viewport[data-catalog-size="compact"][data-density="media"] .station-node__label,
+.map-viewport[data-density="media"][data-zoom-tier="detail"] .station-node[data-tier="imperdible"] .station-node__label,
+.map-viewport[data-density="media"][data-filtered-line="true"] .station-node[data-tier="imperdible"] .station-node__label,
+.map-viewport[data-density="media"][data-catalog-size="compact"] .station-node[data-tier="imperdible"] .station-node__label {
   opacity: 1;
 }
 

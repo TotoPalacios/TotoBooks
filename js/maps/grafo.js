@@ -6,10 +6,10 @@ import { createSpiralBackdrop } from "./spiral-bg.js";
 
 const ZONE_RADII = {
   0: 0,
-  1: 185,
-  2: 345,
-  3: 500,
-  4: 640
+  1: 235,
+  2: 405,
+  3: 560,
+  4: 685
 };
 const HUB_RADIUS = 768;
 const VIEWBOX = [-900, -900, 1800, 1800];
@@ -63,7 +63,7 @@ function computeGrafoLayout(catalog) {
     const angle = (baseAngle + offset + 360) % 360;
 
     const baseR = ZONE_RADII[book.zone] ?? 300;
-    const rowGap = book.zone === 1 ? 26 : 30;
+    const rowGap = book.zone === 1 ? 32 : 34;
     const r = baseR + (row - (rows - 1) / 2) * rowGap;
     const { x, y } = polarToXY(r, angle);
     positions.set(book.slug, { x, y, r, angle });
@@ -94,19 +94,19 @@ function transferArcPath(a, b) {
 }
 
 function nodeRadius(book) {
-  if (book.isOrigin) return 15;
-  if (book.tier === "imperdible") return 9.5;
-  if (book.tier === "recomendado") return 7.8;
-  if (book.tier === "por-leer") return 7.4;
-  return 6.6;
+  if (book.isOrigin) return 14;
+  if (book.tier === "imperdible") return 7.4;
+  if (book.tier === "recomendado") return 5.4;
+  if (book.tier === "por-leer") return 5.2;
+  return 4.3;
 }
 
 function nodeStrokeWidth(book) {
-  if (book.isOrigin) return 4;
-  if (book.tier === "imperdible") return 3.8;
-  if (book.tier === "recomendado") return 2.4;
-  if (book.tier === "por-leer") return 2.2;
-  return 1.5;
+  if (book.isOrigin) return 3.6;
+  if (book.tier === "imperdible") return 2.8;
+  if (book.tier === "recomendado") return 1.8;
+  if (book.tier === "por-leer") return 1.6;
+  return 1.2;
 }
 
 function shortTitle(title) {
@@ -167,8 +167,9 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
       if (book.status === "por-leer") classes.push("edge-base--wish");
       else if (book.walkGap) classes.push("edge-base--gap");
       if (dimmed) classes.push("is-dimmed");
-      const sw = isPath ? 3.5 : book.status === "por-leer" ? 1.8 : 2.2;
-      return `<path class="${classes.join(" ")}" d="${radialEdgePath(a, b)}" stroke="${esc(color)}" stroke-width="${sw}" opacity="${isPath ? 0.95 : 0.72}"/>`;
+      const sw = isPath ? 3.5 : state.activeLineSlug ? 1.85 : book.status === "por-leer" ? 1.05 : 1.25;
+      const op = isPath ? 0.96 : state.activeLineSlug ? 0.8 : 0.34;
+      return `<path class="${classes.join(" ")}" d="${radialEdgePath(a, b)}" stroke="${esc(color)}" stroke-width="${sw}" opacity="${op}"/>`;
     })
     .join("");
 
@@ -300,8 +301,9 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
   }).join("");
 
   const catalogSize = catalog.books.length <= 24 ? "compact" : "large";
+  const filteredLine = state.activeLineSlug ? "true" : "false";
   container.innerHTML = `
-    <div class="map-viewport" data-density="${esc(state.densidad)}" data-catalog-size="${catalogSize}">
+    <div class="map-viewport" data-density="${esc(state.densidad)}" data-catalog-size="${catalogSize}" data-filtered-line="${filteredLine}" data-zoom-tier="overview">
       <canvas class="spiral-canvas" aria-hidden="true"></canvas>
       <svg class="map-svg" viewBox="${VIEWBOX.join(" ")}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Mapa radial de lecturas TotoBooks">
         <defs>${defs.join("")}</defs>
@@ -328,6 +330,12 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
 
   const updateCallout = () => {
     if (spiral) spiral.renderOnce();
+    if (controller) {
+      const p0 = controller.worldToScreen(0, 0);
+      const p1 = controller.worldToScreen(1, 0);
+      const pxPerWorld = p1.left - p0.left;
+      vpEl.dataset.zoomTier = pxPerWorld >= 0.72 ? "detail" : "overview";
+    }
     if (!controller || !selectedSlug) {
       callout.hidden = true;
       return;
