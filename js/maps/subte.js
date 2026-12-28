@@ -4,15 +4,23 @@ import { esc } from "../icons.js";
 import { createViewportController } from "./viewport.js";
 import { createSpiralBackdrop } from "./spiral-bg.js";
 
-const VB_W = 1660;
-const TRUNK_X = 115;
-const ZONE_X = {
-  1: 370,
-  2: 710,
-  3: 1060,
-  4: 1410
+const VB_W = 1920;
+const TRUNK_X = 292;
+const TRUNK_W = 24;
+const ZONE_BOUNDS = {
+  1: [370, 730],
+  2: [730, 1090],
+  3: [1090, 1450],
+  4: [1450, 1810]
 };
-const LANE_TOP = 166;
+const LANE_TOP = 176;
+const SUB_TRACK_GAP = 38;
+
+function subTrackForBook(book) {
+  if (book.tier === "imperdible") return 0;
+  if (book.tier === "recomendado") return -1;
+  return 1;
+}
 
 function computeSubteLayout(catalog, laneGap) {
   const laneY = new Map();
@@ -20,10 +28,12 @@ function computeSubteLayout(catalog, laneGap) {
     laneY.set(line.code, LANE_TOP + i * laneGap);
   });
 
+  // group by (line, zone, subtrack) so parallel tracks stay razor-straight
   const groups = new Map();
   for (const book of catalog.books) {
     if (book.isOrigin) continue;
-    const key = `${book.line}:${book.zone}`;
+    const row = subTrackForBook(book);
+    const key = `${book.line}:${book.zone}:${row}`;
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(book);
   }
@@ -33,69 +43,107 @@ function computeSubteLayout(catalog, laneGap) {
 
   const positions = new Map();
   const midY = LANE_TOP + ((catalog.lines.length - 1) * laneGap) / 2;
-  positions.set(catalog.origin.slug, { x: TRUNK_X, y: midY, laneY: midY, sibIdx: 0 });
+  const trunkRight = TRUNK_X + TRUNK_W / 2;
+  positions.set(catalog.origin.slug, { x: TRUNK_X, y: midY, laneY: midY, row: 0, isOrigin: true });
+
+  const lineMaxX = new Map();
+  const featuredByLine = new Set();
+
+  for (const line of catalog.lines) {
+    const candidates = catalog.getBooksForLine(line.code, false)
+      .sort((a, b) => {
+        const tierRank = (bk) => (bk.tier === "imperdible" ? 0 : bk.tier === "recomendado" ? 1 : 2);
+        return a.zone - b.zone || tierRank(a) - tierRank(b) || a.title.localeCompare(b.title, "es");
+      });
+    if (candidates.length) featuredByLine.add(candidates[0].slug);
+    lineMaxX.set(line.code, ZONE_BOUNDS[1][0] + 120);
+  }
 
   for (const book of catalog.books) {
     if (book.isOrigin) continue;
     const ly = laneY.get(book.line) ?? midY;
-    const list = groups.get(`${book.line}:${book.zone}`) || [book];
+    const row = subTrackForBook(book);
+    const list = groups.get(`${book.line}:${book.zone}:${row}`) || [book];
     const idx = list.indexOf(book);
     const n = list.length;
-    const xBase = ZONE_X[book.zone] ?? 600;
+    const [zStart, zEnd] = ZONE_BOUNDS[book.zone] || ZONE_BOUNDS[1];
+    const pad = 42;
+    const usableW = Math.max(0, zEnd - zStart - pad * 2);
 
-    // pack dense (line, zone) groups inside the 280px zone band without spilling
-    const rows = n > 14 ? 3 : n > 5 ? 2 : 1;
-    const row = idx % rows;
-    const cols = Math.ceil((n - row) / rows);
-    const col = Math.floor(idx / rows);
-    const xStep = cols <= 1 ? 0 : Math.min(82, 276 / (cols - 1));
-    const xSpread = (col - (cols - 1) / 2) * xStep;
-    const yStep = rows <= 1 ? 0 : Math.min(24, (laneGap - 28) / (rows - 1));
-    const yOffset = rows === 1 && n > 1
-      ? (idx % 2 === 0 ? -16 : 16)
-      : (row - (rows - 1) / 2) * yStep;
-    positions.set(book.slug, { x: xBase + xSpread, y: ly + yOffset, laneY: ly, sibIdx: idx });
+    // place single stations near zone center; spread multiples evenly inside the zone
+    let x;
+    if (n === 1) {
+      x = (zStart + zEnd) / 2;
+    } else {
+      x = zStart + pad + (idx / (n - 1)) * usableW;
+    }
+    const y = ly + row * SUB_TRACK_GAP;
+    positions.set(book.slug, { x, y, laneY: ly, row, sibIdx: idx });
+
+    const prevMax = lineMaxX.get(book.line) ?? trunkRight;
+    if (x > prevMax) lineMaxX.set(book.line, x);
   }
 
-  return { laneY, positions, midY };
+  return { laneY, positions, midY, lineMaxX, featuredByLine };
 }
 
-function chamferPath(a, b) {
+function smoothMetroPath(a, b) {
   const dx = b.x - a.x;
   const dy = b.y - a.y;
   if (Math.abs(dy) < 1) {
     return `M ${a.x.toFixed(1)} ${a.y.toFixed(1)} L ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
   }
-  const bend = Math.min(Math.abs(dy), Math.abs(dx) * 0.45);
-  const signX = dx >= 0 ? 1 : -1;
-  const midX = a.x + signX * Math.max(20, Math.abs(dx) * 0.25);
-  const diagX = midX + signX * bend;
-  return `M ${a.x.toFixed(1)} ${a.y.toFixed(1)} L ${midX.toFixed(1)} ${a.y.toFixed(1)} L ${diagX.toFixed(1)} ${b.y.toFixed(1)} L ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
+  // rounded S-curve keeps parallel horizontal tracks clean
+  const cX = Math.max(24, Math.min(84, Math.abs(dx) * 0.42));
+  const midX = (a.x + b.x) / 2;
+  if (Math.abs(dx) < 36) {
+    const cx1 = a.x + (dx >= 0 ? 18 : -18);
+    const cx2 = b.x - (dx >= 0 ? 18 : -18);
+    return `M ${a.x.toFixed(1)} ${a.y.toFixed(1)} C ${cx1.toFixed(1)} ${a.y.toFixed(1)}, ${cx2.toFixed(1)} ${b.y.toFixed(1)}, ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
+  }
+  const c1x = midX - (dx >= 0 ? cX : -cX);
+  const c2x = midX + (dx >= 0 ? cX : -cX);
+  return `M ${a.x.toFixed(1)} ${a.y.toFixed(1)} L ${c1x.toFixed(1)} ${a.y.toFixed(1)} C ${midX.toFixed(1)} ${a.y.toFixed(1)}, ${midX.toFixed(1)} ${b.y.toFixed(1)}, ${c2x.toFixed(1)} ${b.y.toFixed(1)} L ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
 }
 
-function trunkToEntryPath(originPos, entryPos) {
-  // leave KM 0 along the vertical trunk, then chamfer horizontally into the line lane
-  const elbowY = entryPos.y;
-  return `M ${originPos.x.toFixed(1)} ${originPos.y.toFixed(1)} L ${originPos.x.toFixed(1)} ${elbowY.toFixed(1)} L ${entryPos.x.toFixed(1)} ${entryPos.y.toFixed(1)}`;
+function trunkToEntryPath(entryPos) {
+  // exit straight horizontally from the right edge of the hollow KM 0 pill trunk
+  const x0 = TRUNK_X + TRUNK_W / 2;
+  return `M ${x0.toFixed(1)} ${entryPos.y.toFixed(1)} L ${entryPos.x.toFixed(1)} ${entryPos.y.toFixed(1)}`;
 }
 
 function nodeRadius(book) {
-  if (book.isOrigin) return 15;
-  if (book.tier === "imperdible") return 9.5;
-  if (book.tier === "recomendado") return 7.8;
-  if (book.tier === "por-leer") return 7.4;
-  return 6.6;
+  if (book.isOrigin) return 10;
+  if (book.tier === "imperdible") return 8.2;
+  if (book.tier === "recomendado") return 6.4;
+  if (book.tier === "por-leer") return 5.8;
+  return 5.0;
 }
 
 function shortTitle(title) {
-  return title.length > 18 ? `${title.slice(0, 16)}...` : title;
+  return title.length > 22 ? `${title.slice(0, 20)}...` : title;
+}
+
+function wrapLineName(name) {
+  if (name.length <= 18) return [name];
+  const words = name.split(" ");
+  let l1 = "";
+  let l2 = "";
+  for (const w of words) {
+    if (!l1 || (l1 + " " + w).length <= 18) {
+      l1 = l1 ? `${l1} ${w}` : w;
+    } else {
+      l2 = l2 ? `${l2} ${w}` : w;
+    }
+  }
+  return l2 ? [l1, l2] : [l1];
 }
 
 export function renderSubteMap({ container, catalog, state, onSelectBook, onSelectLine }) {
-  const laneGap = catalog.lines.length <= 5 ? 128 : 104;
-  const vbH = Math.max(760, LANE_TOP + (catalog.lines.length - 1) * laneGap + 150);
+  const laneGap = catalog.lines.length <= 5 ? 160 : 148;
+  const vbH = Math.max(820, LANE_TOP + (catalog.lines.length - 1) * laneGap + 150);
   const viewBox = [0, 0, VB_W, vbH];
-  const { laneY, positions } = computeSubteLayout(catalog, laneGap);
+  const { laneY, positions, lineMaxX, featuredByLine } = computeSubteLayout(catalog, laneGap);
   const selectedSlug = state.selectedBookSlug;
   const pathBooks = selectedSlug ? catalog.getPathFromOrigin(selectedSlug) : [];
   const pathSlugs = new Set(pathBooks.map((b) => b.slug));
@@ -110,40 +158,69 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
     if (catalog.matchesFilters(book, state)) activeFilterSet.add(book.slug);
   }
 
-  // zone vertical bands seated well above Line A
-  const bandRanges = [
-    { z: 1, x: 205, w: 335, title: "ZONA 1 · ENTRADA" },
-    { z: 2, x: 540, w: 345, title: "ZONA 2 · RECORRIDO" },
-    { z: 3, x: 885, w: 350, title: "ZONA 3 · PROFUNDIDAD" },
-    { z: 4, x: 1235, w: 365, title: "ZONA 4 · ESPECIALISTA" }
+  // translucent zone bands + crisp vertical dashed dividers
+  const bandMeta = [
+    { z: 1, title: "ZONA 1 · ENTRADA" },
+    { z: 2, title: "ZONA 2 · RECORRIDO" },
+    { z: 3, title: "ZONA 3 · PROFUNDIDAD" },
+    { z: 4, title: "ZONA 4 · ESPECIALISTA" }
   ];
-  const bandsSvg = bandRanges.map((b, i) => `
-    <rect class="subte-band ${i % 2 === 1 ? "subte-band--alt" : ""}" x="${b.x}" y="44" width="${b.w}" height="${vbH - 94}"/>
-    <text class="subte-band-label" x="${b.x + 18}" y="78">${esc(b.title)}</text>
-  `).join("");
+  const bandsSvg = bandMeta.map((b, i) => {
+    const [x0, x1] = ZONE_BOUNDS[b.z];
+    const w = x1 - x0;
+    const divider = i > 0
+      ? `<line class="subte-zone-divider" x1="${x0}" y1="68" x2="${x0}" y2="${vbH - 52}"/>`
+      : "";
+    return `
+      <rect class="subte-band ${i % 2 === 1 ? "subte-band--alt" : ""}" x="${x0}" y="68" width="${w}" height="${vbH - 120}"/>
+      ${divider}
+      <text class="subte-band-label" x="${x0 + 18}" y="94">${esc(b.title)}</text>
+    `;
+  }).join("");
 
-  // faint horizontal lane guides and left-edge line discs
+  // left-side line names + discs, 3 faint horizontal sub-track rails, and right terminus discs
+  const trunkRight = TRUNK_X + TRUNK_W / 2;
   const lanesSvg = catalog.lines.map((line) => {
     const y = laneY.get(line.code);
     const isActive = state.activeLineSlug === line.slug;
     const dimmed = state.activeLineSlug && !isActive;
+    const maxX = Math.min(1820, (lineMaxX.get(line.code) ?? ZONE_BOUNDS[1][0] + 120) + 48);
+    const nameLines = wrapLineName(line.name.toUpperCase());
+    const nameSvg = nameLines.length === 1
+      ? `<text class="subte-line-name" x="214" y="${y}" text-anchor="end" dominant-baseline="central">${esc(nameLines[0])}</text>`
+      : `<text class="subte-line-name" x="214" y="${y - 8}" text-anchor="end" dominant-baseline="central">${esc(nameLines[0])}</text>
+         <text class="subte-line-name" x="214" y="${y + 8}" text-anchor="end" dominant-baseline="central">${esc(nameLines[1])}</text>`;
+
     return `
       <g class="line-hub ${isActive ? "is-active" : ""} ${dimmed ? "is-dimmed" : ""}" data-line-slug="${esc(line.slug)}" role="button" tabindex="0" aria-label="Filtrar línea ${esc(line.code)}: ${esc(line.name)}">
-        <line class="subte-lane-line" x1="${TRUNK_X}" y1="${y}" x2="1580" y2="${y}" stroke="${esc(line.hex)}" stroke-width="2" stroke-dasharray="4 8"/>
-        <circle class="line-hub__disc" cx="56" cy="${y}" r="20" fill="${esc(line.hex)}" stroke="${isActive ? "#f1eee7" : "#191919"}" stroke-width="${isActive ? 3.5 : 2}"/>
-        <text class="line-hub__code" x="56" y="${y}">${esc(line.code)}</text>
+        <line class="subte-subtrack" x1="${trunkRight}" y1="${y - SUB_TRACK_GAP}" x2="${maxX - 18}" y2="${y - SUB_TRACK_GAP}" stroke="${esc(line.hex)}" stroke-width="1.2"/>
+        <line class="subte-subtrack subte-subtrack--main" x1="${trunkRight}" y1="${y}" x2="${maxX - 18}" y2="${y}" stroke="${esc(line.hex)}" stroke-width="2.4"/>
+        <line class="subte-subtrack" x1="${trunkRight}" y1="${y + SUB_TRACK_GAP}" x2="${maxX - 18}" y2="${y + SUB_TRACK_GAP}" stroke="${esc(line.hex)}" stroke-width="1.2"/>
+        ${nameSvg}
+        <circle class="line-hub__disc" cx="246" cy="${y}" r="18" fill="${esc(line.hex)}" stroke="${isActive ? "#f1eee7" : "#191919"}" stroke-width="${isActive ? 3.5 : 2}"/>
+        <text class="line-hub__code" x="246" y="${y}">${esc(line.code)}</text>
+        <circle class="subte-terminus-disc" cx="${maxX}" cy="${y}" r="13" fill="${esc(line.hex)}" stroke="#191919" stroke-width="2" opacity="${dimmed ? 0.25 : 0.92}"/>
+        <text class="subte-terminus-code" x="${maxX}" y="${y}" opacity="${dimmed ? 0.25 : 1}">${esc(line.code)}</text>
       </g>
     `;
   }).join("");
 
-  // central vertical KM 0 trunk spine
-  const topLaneY = LANE_TOP;
-  const botLaneY = LANE_TOP + (catalog.lines.length - 1) * laneGap;
+  // double-outlined vertical hollow pill trunk representing KM 0
+  const topLaneY = LANE_TOP - SUB_TRACK_GAP - 22;
+  const botLaneY = LANE_TOP + (catalog.lines.length - 1) * laneGap + SUB_TRACK_GAP + 22;
+  const trunkH = botLaneY - topLaneY;
+  const originBook = catalog.origin;
+  const originLabel = `KM 0 · ${originBook.title.toUpperCase()}`;
   const trunkSvg = `
-    <line x1="${TRUNK_X}" y1="${topLaneY}" x2="${TRUNK_X}" y2="${botLaneY}" stroke="#f1eee7" stroke-width="5" opacity="0.22"/>
+    <g class="subte-trunk ${selectedSlug === originBook.slug ? "is-selected" : ""}" data-book-slug="${esc(originBook.slug)}" role="button" tabindex="0" aria-label="Kilómetro 0: ${esc(originBook.title)}">
+      <text class="subte-trunk-label" x="${TRUNK_X + TRUNK_W / 2}" y="${topLaneY - 22}" text-anchor="end">${esc(originLabel)}</text>
+      <rect x="${TRUNK_X - TRUNK_W / 2}" y="${topLaneY}" width="${TRUNK_W}" height="${trunkH}" rx="${TRUNK_W / 2}" fill="#191919" stroke="#f1eee7" stroke-width="2.6"/>
+      <rect x="${TRUNK_X - 4}" y="${topLaneY + 8}" width="8" height="${trunkH - 16}" rx="4" fill="none" stroke="rgba(241,238,231,0.45)" stroke-width="1.3"/>
+      <circle cx="${TRUNK_X}" cy="${topLaneY + 12}" r="3.4" fill="#e31b23"/>
+    </g>
   `;
 
-  // edges
+  // edges (cross-line jumps stay subtle so horizontal lanes stay crisp)
   const baseEdgesSvg = catalog.books
     .filter((b) => !b.isOrigin && b.from)
     .map((book) => {
@@ -153,7 +230,8 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
       const b = positions.get(book.slug);
       const line = catalog.getLineForBook(book);
       const color = line?.hex || "#f1eee7";
-      const d = parent.isOrigin ? trunkToEntryPath(a, b) : chamferPath(a, b);
+      const isCrossLine = !parent.isOrigin && parent.line !== book.line;
+      const d = parent.isOrigin ? trunkToEntryPath(b) : smoothMetroPath(a, b);
       const key = `${parent.slug}->${book.slug}`;
       const isPath = pathEdgeKeys.has(key);
       const matches = activeFilterSet.has(book.slug);
@@ -162,8 +240,9 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
       if (book.status === "por-leer") classes.push("edge-base--wish");
       else if (book.walkGap) classes.push("edge-base--gap");
       if (dimmed) classes.push("is-dimmed");
-      const sw = isPath ? 4.2 : book.status === "por-leer" ? 2.2 : 3;
-      return `<path class="${classes.join(" ")}" d="${d}" stroke="${esc(color)}" stroke-width="${sw}" opacity="${isPath ? 1 : 0.78}"/>`;
+      const sw = isPath ? 4.2 : isCrossLine ? 1.4 : book.status === "por-leer" ? 1.8 : 2.6;
+      const op = isPath ? 1 : isCrossLine ? 0.24 : state.activeLineSlug ? 0.92 : 0.72;
+      return `<path class="${classes.join(" ")}" d="${d}" stroke="${esc(color)}" stroke-width="${sw}" opacity="${op}"/>`;
     })
     .join("");
 
@@ -179,7 +258,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
       const b = positions.get(curr.slug);
       const line = catalog.getLineForBook(curr);
       const color = line?.hex || "#e31b23";
-      const d = prev.isOrigin ? trunkToEntryPath(a, b) : chamferPath(a, b);
+      const d = prev.isOrigin ? trunkToEntryPath(b) : smoothMetroPath(a, b);
       if (curr.walkGap) {
         const maskId = `subte-walk-${i}`;
         defs.push(`
@@ -194,57 +273,51 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
     }
   }
 
-  // stations + compact transfer pills
-  const nodesSvg = catalog.books.map((book) => {
-    const pos = positions.get(book.slug);
-    const line = catalog.getLineForBook(book);
-    const color = line?.hex || "#f1eee7";
-    const isRead = state.readBooks.has(book.slug);
-    const isSelected = selectedSlug === book.slug;
-    const isPath = pathSlugs.has(book.slug);
-    const matches = activeFilterSet.has(book.slug);
-    const dimmed = (selectedSlug && !isPath) || (hasFilter && !matches && !isPath);
+  // stations (origin is drawn as the vertical hollow pill trunk above)
+  const nodesSvg = catalog.books
+    .filter((b) => !b.isOrigin)
+    .map((book) => {
+      const pos = positions.get(book.slug);
+      const line = catalog.getLineForBook(book);
+      const color = line?.hex || "#f1eee7";
+      const isRead = state.readBooks.has(book.slug);
+      const isSelected = selectedSlug === book.slug;
+      const isPath = pathSlugs.has(book.slug);
+      const isFeatured = featuredByLine.has(book.slug);
+      const matches = activeFilterSet.has(book.slug);
+      const dimmed = (selectedSlug && !isPath) || (hasFilter && !matches && !isPath);
 
-    const r = nodeRadius(book);
-    const sw = book.isOrigin ? 4 : book.tier === "imperdible" ? 3.8 : 2.5;
-    const strokeDash = book.status === "por-leer" && !isRead ? 'stroke-dasharray="4 3"' : "";
-    const fill = isRead ? color : "#191919";
+      const r = nodeRadius(book);
+      const sw = book.tier === "imperdible" ? 3.2 : book.tier === "recomendado" ? 2.2 : 1.7;
+      const strokeDash = book.status === "por-leer" && !isRead ? 'stroke-dasharray="3.5 2.5"' : "";
+      const fill = isRead ? color : "#191919";
 
-    const classes = ["station-node"];
-    if (book.isOrigin) classes.push("is-origin");
-    if (isSelected) classes.push("is-selected");
-    if (isPath) classes.push("is-path");
-    if (dimmed) classes.push("is-dimmed");
+      const classes = ["station-node"];
+      if (isSelected) classes.push("is-selected");
+      if (isPath) classes.push("is-path");
+      if (isFeatured) classes.push("is-featured");
+      if (dimmed) classes.push("is-dimmed");
 
-    // compact transfer chips next to interchange nodes
-    const combos = (!book.isOrigin && Array.isArray(book.combinations) ? book.combinations : []).slice(0, 2);
-    const comboSvg = combos.map((code, ci) => {
-      const cLine = catalog.linesByCode.get(code);
-      if (!cLine) return "";
-      const bx = -10 + ci * 18;
-      const by = r + 7;
+      const labelAbove = (pos.sibIdx ?? 0) % 2 === 0;
+      const labelY = labelAbove ? -(r + 10) : r + 17;
+      const labelText = shortTitle(book.title);
+      // interchange tick marks on imperdible nodes with cross-line links
+      const hasCombo = Array.isArray(book.combinations) && book.combinations.length > 0;
+      const comboTick = hasCombo && book.tier === "imperdible"
+        ? `<path d="M 0 ${-(r + 3.5)} L 0 ${-(r + 0.5)} M 0 ${r + 0.5} L 0 ${r + 3.5}" stroke="#f1eee7" stroke-width="2" opacity="0.85"/>`
+        : "";
+
       return `
-        <g class="transfer-badge" transform="translate(${bx} ${by})">
-          <rect width="15" height="12" fill="${esc(cLine.hex)}"/>
-          <text x="7.5" y="6.2">${esc(code)}</text>
+        <g class="${classes.join(" ")}" transform="translate(${pos.x.toFixed(1)} ${pos.y.toFixed(1)})" data-book-slug="${esc(book.slug)}" data-tier="${esc(book.tier)}" role="button" tabindex="0" aria-label="${esc(book.title)} - ${esc(book.author)}">
+          <circle class="station-node__halo" r="${r + 7}"/>
+          <circle class="station-node__hit" r="18"/>
+          ${comboTick}
+          <circle class="station-node__ring" r="${r}" fill="${esc(fill)}" stroke="${esc(isRead || book.tier === "imperdible" ? "#f1eee7" : color)}" stroke-width="${sw}" ${strokeDash}/>
+          ${book.tier === "imperdible" && !isRead ? `<circle r="${Math.max(2, r - 4.2)}" fill="${esc(color)}" opacity="0.28"/>` : ""}
+          <text class="station-node__label" x="0" y="${labelY}" text-anchor="middle">${esc(labelText)}</text>
         </g>
       `;
     }).join("");
-
-    const labelY = book.isOrigin ? -24 : -(r + 10);
-    const labelText = book.isOrigin ? `KM 0 · ${shortTitle(book.title).toUpperCase()}` : shortTitle(book.title);
-
-    return `
-      <g class="${classes.join(" ")}" transform="translate(${pos.x.toFixed(1)} ${pos.y.toFixed(1)})" data-book-slug="${esc(book.slug)}" data-tier="${esc(book.tier)}" role="button" tabindex="0" aria-label="${esc(book.title)} - ${esc(book.author)}">
-        <circle class="station-node__halo" r="${r + 7}"/>
-        <circle class="station-node__hit" r="20"/>
-        <circle class="station-node__ring" r="${r}" fill="${esc(fill)}" stroke="${esc(color)}" stroke-width="${sw}" ${strokeDash}/>
-        ${book.isOrigin ? `<circle r="4.5" fill="#e31b23"/>` : ""}
-        <text class="station-node__label" x="0" y="${labelY}" text-anchor="middle">${esc(labelText)}</text>
-        ${comboSvg}
-      </g>
-    `;
-  }).join("");
 
   // minimap geometry
   const miniPaths = catalog.books
@@ -255,27 +328,28 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
       const a = positions.get(parent.slug);
       const b = positions.get(book.slug);
       const color = catalog.getLineForBook(book)?.hex || "#f1eee7";
-      const d = parent.isOrigin ? trunkToEntryPath(a, b) : chamferPath(a, b);
-      return `<path d="${d}" fill="none" stroke="${esc(color)}" stroke-width="10" opacity="0.82"/>`;
+      const d = parent.isOrigin ? trunkToEntryPath(b) : smoothMetroPath(a, b);
+      return `<path d="${d}" fill="none" stroke="${esc(color)}" stroke-width="10" opacity="${!parent.isOrigin && parent.line !== book.line ? 0.25 : 0.85}"/>`;
     })
     .join("");
 
   const catalogSize = catalog.books.length <= 24 ? "compact" : "large";
+  const filteredLine = state.activeLineSlug ? "true" : "false";
   const lineRangeLabel = catalog.lines.length
     ? `${catalog.lines[0].code}-${catalog.lines[catalog.lines.length - 1].code}`
     : "";
 
   container.innerHTML = `
-    <div class="map-viewport" data-density="${esc(state.densidad)}" data-catalog-size="${catalogSize}">
+    <div class="map-viewport" data-density="${esc(state.densidad)}" data-catalog-size="${catalogSize}" data-filtered-line="${filteredLine}" data-zoom-tier="overview">
       <canvas class="spiral-canvas" aria-hidden="true"></canvas>
       <svg class="map-svg" viewBox="${viewBox.join(" ")}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Mapa esquemático tipo subte de TotoBooks">
         <defs>${defs.join("")}</defs>
         <g class="map-camera">
           ${bandsSvg}
-          ${trunkSvg}
           ${lanesSvg}
           ${baseEdgesSvg}
           ${traceSvg.join("")}
+          ${trunkSvg}
           ${nodesSvg}
         </g>
       </svg>
@@ -288,7 +362,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
       </div>
       <svg class="plano-minimap__svg" viewBox="${viewBox.join(" ")}" preserveAspectRatio="xMidYMid meet">
         <rect x="0" y="0" width="${VB_W}" height="${vbH}" fill="#191919"/>
-        <line x1="${TRUNK_X}" y1="${topLaneY}" x2="${TRUNK_X}" y2="${botLaneY}" stroke="#f1eee7" stroke-width="14" opacity="0.28"/>
+        <rect x="${TRUNK_X - TRUNK_W / 2}" y="${topLaneY}" width="${TRUNK_W}" height="${trunkH}" rx="${TRUNK_W / 2}" fill="none" stroke="#f1eee7" stroke-width="10" opacity="0.55"/>
         ${miniPaths}
         <rect class="plano-minimap__frame" x="0" y="0" width="${VB_W}" height="${vbH}"/>
       </svg>
@@ -305,6 +379,12 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
   const spiral = createSpiralBackdrop({ canvas: spiralCanvas, catalog, mode: "backdrop" });
 
   const updateOverlays = (vr) => {
+    if (controller) {
+      const p0 = controller.worldToScreen(0, 0);
+      const p1 = controller.worldToScreen(1, 0);
+      const pxPerWorld = p1.left - p0.left;
+      vpEl.dataset.zoomTier = pxPerWorld >= 0.68 ? "detail" : "overview";
+    }
     if (miniFrame && vr) {
       miniFrame.setAttribute("x", String(Math.max(0, vr.x)));
       miniFrame.setAttribute("y", String(Math.max(0, vr.y)));

@@ -222,9 +222,10 @@
 .map-viewport[data-density="media"] .station-node.is-selected .station-node__label,
 .map-viewport[data-density="media"] .station-node.is-origin .station-node__label,
 .map-viewport[data-density="media"] .station-node.is-path .station-node__label,
+.map-viewport[data-density="media"] .station-node.is-featured .station-node__label,
 .map-viewport[data-catalog-size="compact"][data-density="media"] .station-node__label,
-.map-viewport[data-density="media"][data-zoom-tier="detail"] .station-node[data-tier="imperdible"] .station-node__label,
-.map-viewport[data-density="media"][data-filtered-line="true"] .station-node[data-tier="imperdible"] .station-node__label,
+.map-viewport[data-density="media"][data-zoom-tier="detail"] .station-node[data-tier="imperdible"]:not(.is-dimmed) .station-node__label,
+.map-viewport[data-density="media"][data-filtered-line="true"] .station-node[data-tier="imperdible"]:not(.is-dimmed) .station-node__label,
 .map-viewport[data-density="media"][data-catalog-size="compact"] .station-node[data-tier="imperdible"] .station-node__label {
   opacity: 1;
 }
@@ -363,6 +364,68 @@
 .subte-lane-line {
   fill: none;
   opacity: 0.18;
+}
+
+.subte-zone-divider {
+  stroke: rgba(241, 238, 231, 0.22);
+  stroke-width: 1.4;
+  stroke-dasharray: 4 7;
+  pointer-events: none;
+}
+
+.subte-subtrack {
+  fill: none;
+  opacity: 0.16;
+  pointer-events: none;
+}
+
+.subte-subtrack--main {
+  opacity: 0.34;
+}
+
+.subte-line-name {
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  fill: var(--ca-paper);
+  paint-order: stroke fill;
+  stroke: var(--ca-black-dim);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.subte-terminus-code {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  fill: var(--ca-black);
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+}
+
+.subte-trunk {
+  cursor: pointer;
+}
+
+.subte-trunk:focus-visible rect:first-of-type {
+  stroke: var(--ca-accent);
+  stroke-width: 3.4;
+}
+
+.subte-trunk-label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  fill: var(--ca-paper);
+  paint-order: stroke fill;
+  stroke: var(--ca-black-dim);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+  pointer-events: none;
 }
 
 .transfer-badge rect {
