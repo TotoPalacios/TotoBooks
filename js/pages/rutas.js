@@ -40,7 +40,7 @@ export function mountRutasIndex({ root, catalog, store }) {
         <div class="page-hero">
           <span class="page-eyebrow">Itinerarios armados</span>
           <h1 class="page-title">Rutas de lectura</h1>
-          <p class="page-lead">Combinaciones pensadas para llegar de un punto a otro sin perderse entre 50 libros. Seguí la que te sirva y tu avance aparece en el panel del mapa.</p>
+          <p class="page-lead">Combinaciones pensadas para llegar de un punto a otro sin perderse entre los ${catalog.books.length} libros de la red. Seguí la que te sirva y tu avance aparece en el panel del mapa.</p>
         </div>
         ${groups}
       </main>

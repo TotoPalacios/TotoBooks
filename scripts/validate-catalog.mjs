@@ -42,7 +42,7 @@ for (const line of lines || []) {
 
 const validStatuses = new Set(["recomendado", "por-leer"]);
 const validTiers = new Set(["imperdible", "recomendado", "curioso", "por-leer"]);
-const validFormats = new Set(["Libro", "Ensayo", "Paper"]);
+const validFormats = new Set(["Libro", "Ensayo", "Paper", "Cuento", "Historieta"]);
 const bookSlugs = new Set();
 const booksBySlug = new Map();
 

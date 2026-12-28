@@ -242,14 +242,30 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     // orient labels slightly away from the spoke and flip on left hemisphere so text stays upright
     let labelEl = "";
     if (book.isOrigin) {
-      labelEl = `<text class="station-node__label" x="0" y="29" text-anchor="middle">KM 0 · FICCIONES</text>`;
+      const upper = book.title.toUpperCase();
+      let line1 = upper;
+      let line2 = "";
+      if (upper.length > 18) {
+        const mid = upper.lastIndexOf(" ", Math.ceil(upper.length / 2) + 3);
+        if (mid > 0) {
+          line1 = upper.slice(0, mid);
+          line2 = upper.slice(mid + 1);
+        }
+      }
+      labelEl = `
+        <text class="station-node__label" x="0" y="30" text-anchor="middle">KM 0</text>
+        <text class="station-node__label" x="0" y="45" text-anchor="middle">${esc(line1)}</text>
+        ${line2 ? `<text class="station-node__label" x="0" y="60" text-anchor="middle">${esc(line2)}</text>` : ""}
+      `;
     } else {
       const normAngle = (pos.angle + 360) % 360;
       const isLeft = normAngle > 180;
       const textAngle = isLeft ? normAngle - 270 : normAngle - 90;
-      const anchor = isLeft ? "end" : "start";
-      const dx = isLeft ? -(r + 8) : (r + 8);
-      const dy = book.zone === 4 ? -6 : 4;
+      const inward = book.zone === 4;
+      const placeLeft = inward ? !isLeft : isLeft;
+      const anchor = placeLeft ? "end" : "start";
+      const dx = placeLeft ? -(r + 8) : (r + 8);
+      const dy = inward ? -8 : 4;
       labelEl = `
         <g transform="rotate(${textAngle.toFixed(1)})">
           <text class="station-node__label" x="${dx}" y="${dy}" text-anchor="${anchor}">${esc(shortTitle(book.title))}</text>
@@ -269,8 +285,9 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     `;
   }).join("");
 
+  const catalogSize = catalog.books.length <= 24 ? "compact" : "large";
   container.innerHTML = `
-    <div class="map-viewport" data-density="${esc(state.densidad)}">
+    <div class="map-viewport" data-density="${esc(state.densidad)}" data-catalog-size="${catalogSize}">
       <svg class="map-svg" viewBox="${VIEWBOX.join(" ")}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Mapa radial de lecturas TotoBooks">
         <defs>${defs.join("")}</defs>
         <g class="map-camera">

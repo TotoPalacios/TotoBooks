@@ -8,7 +8,7 @@ Mapa interactivo de los libros que recomiendo y los libros que me gustaría leer
 ## Qué incluye
 
 - **Tres vistas del mapa:**
-  - **Grafo:** mapa radial alrededor de `KM 0 · Ficciones`, con 4 zonas concéntricas y 8 líneas (`A-H`).
+  - **Grafo:** mapa radial alrededor de `KM 0 · La riqueza de las naciones`, con 4 zonas concéntricas y 5 líneas (`A-E`).
   - **Subte:** plano esquemático horizontal con carriles por línea, bifurcaciones a 45 grados y minimapa `PLANO` interactivo.
   - **Árbol:** recorrido guiado por preguntas para elegir línea, entrada y siguientes lecturas.
 - **Filtros y progreso local:** buscador con autocompletado, filtros por nivel (`Imperdible`, `Muy bueno`, `Para chusmear`, `Por leer`), botón `"Lo leí"` y rutas seguidas guardadas en `localStorage`.

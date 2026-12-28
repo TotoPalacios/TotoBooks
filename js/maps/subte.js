@@ -3,7 +3,7 @@
 import { esc } from "../icons.js";
 import { createViewportController } from "./viewport.js";
 
-const VIEWBOX = [0, 0, 1660, 1060];
+const VB_W = 1660;
 const TRUNK_X = 115;
 const ZONE_X = {
   1: 370,
@@ -12,12 +12,11 @@ const ZONE_X = {
   4: 1410
 };
 const LANE_TOP = 166;
-const LANE_GAP = 104;
 
-function computeSubteLayout(catalog) {
+function computeSubteLayout(catalog, laneGap) {
   const laneY = new Map();
   catalog.lines.forEach((line, i) => {
-    laneY.set(line.code, LANE_TOP + i * LANE_GAP);
+    laneY.set(line.code, LANE_TOP + i * laneGap);
   });
 
   const groups = new Map();
@@ -32,7 +31,7 @@ function computeSubteLayout(catalog) {
   }
 
   const positions = new Map();
-  const midY = LANE_TOP + ((catalog.lines.length - 1) * LANE_GAP) / 2;
+  const midY = LANE_TOP + ((catalog.lines.length - 1) * laneGap) / 2;
   positions.set(catalog.origin.slug, { x: TRUNK_X, y: midY, laneY: midY, sibIdx: 0 });
 
   for (const book of catalog.books) {
@@ -82,7 +81,10 @@ function shortTitle(title) {
 }
 
 export function renderSubteMap({ container, catalog, state, onSelectBook, onSelectLine }) {
-  const { laneY, positions } = computeSubteLayout(catalog);
+  const laneGap = catalog.lines.length <= 5 ? 128 : 104;
+  const vbH = Math.max(760, LANE_TOP + (catalog.lines.length - 1) * laneGap + 150);
+  const viewBox = [0, 0, VB_W, vbH];
+  const { laneY, positions } = computeSubteLayout(catalog, laneGap);
   const selectedSlug = state.selectedBookSlug;
   const pathBooks = selectedSlug ? catalog.getPathFromOrigin(selectedSlug) : [];
   const pathSlugs = new Set(pathBooks.map((b) => b.slug));
@@ -105,7 +107,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
     { z: 4, x: 1235, w: 365, title: "ZONA 4 · ESPECIALISTA" }
   ];
   const bandsSvg = bandRanges.map((b, i) => `
-    <rect class="subte-band ${i % 2 === 1 ? "subte-band--alt" : ""}" x="${b.x}" y="44" width="${b.w}" height="960"/>
+    <rect class="subte-band ${i % 2 === 1 ? "subte-band--alt" : ""}" x="${b.x}" y="44" width="${b.w}" height="${vbH - 94}"/>
     <text class="subte-band-label" x="${b.x + 18}" y="78">${esc(b.title)}</text>
   `).join("");
 
@@ -125,7 +127,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
 
   // central vertical KM 0 trunk spine
   const topLaneY = LANE_TOP;
-  const botLaneY = LANE_TOP + (catalog.lines.length - 1) * LANE_GAP;
+  const botLaneY = LANE_TOP + (catalog.lines.length - 1) * laneGap;
   const trunkSvg = `
     <line x1="${TRUNK_X}" y1="${topLaneY}" x2="${TRUNK_X}" y2="${botLaneY}" stroke="#f4efe4" stroke-width="5" opacity="0.22"/>
   `;
@@ -219,7 +221,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
     }).join("");
 
     const labelY = book.isOrigin ? -24 : -(r + 10);
-    const labelText = book.isOrigin ? "KM 0 · FICCIONES" : shortTitle(book.title);
+    const labelText = book.isOrigin ? `KM 0 · ${shortTitle(book.title).toUpperCase()}` : shortTitle(book.title);
 
     return `
       <g class="${classes.join(" ")}" transform="translate(${pos.x.toFixed(1)} ${pos.y.toFixed(1)})" data-book-slug="${esc(book.slug)}" data-tier="${esc(book.tier)}" role="button" tabindex="0" aria-label="${esc(book.title)} - ${esc(book.author)}">
@@ -247,9 +249,14 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
     })
     .join("");
 
+  const catalogSize = catalog.books.length <= 24 ? "compact" : "large";
+  const lineRangeLabel = catalog.lines.length
+    ? `${catalog.lines[0].code}-${catalog.lines[catalog.lines.length - 1].code}`
+    : "";
+
   container.innerHTML = `
-    <div class="map-viewport" data-density="${esc(state.densidad)}">
-      <svg class="map-svg" viewBox="${VIEWBOX.join(" ")}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Mapa esquemático tipo subte de TotoBooks">
+    <div class="map-viewport" data-density="${esc(state.densidad)}" data-catalog-size="${catalogSize}">
+      <svg class="map-svg" viewBox="${viewBox.join(" ")}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Mapa esquemático tipo subte de TotoBooks">
         <defs>${defs.join("")}</defs>
         <g class="map-camera">
           ${bandsSvg}
@@ -265,13 +272,13 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
     <div class="plano-minimap" aria-label="Minimapa del subte">
       <div class="plano-minimap__head">
         <span>Plano</span>
-        <span>A-H</span>
+        <span>${esc(lineRangeLabel)}</span>
       </div>
-      <svg class="plano-minimap__svg" viewBox="${VIEWBOX.join(" ")}" preserveAspectRatio="xMidYMid meet">
-        <rect x="0" y="0" width="1660" height="1060" fill="#081110"/>
+      <svg class="plano-minimap__svg" viewBox="${viewBox.join(" ")}" preserveAspectRatio="xMidYMid meet">
+        <rect x="0" y="0" width="${VB_W}" height="${vbH}" fill="#081110"/>
         <line x1="${TRUNK_X}" y1="${topLaneY}" x2="${TRUNK_X}" y2="${botLaneY}" stroke="#f4efe4" stroke-width="14" opacity="0.28"/>
         ${miniPaths}
-        <rect class="plano-minimap__frame" x="0" y="0" width="1660" height="1060"/>
+        <rect class="plano-minimap__frame" x="0" y="0" width="${VB_W}" height="${vbH}"/>
       </svg>
     </div>
   `;
@@ -287,8 +294,8 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
     if (miniFrame && vr) {
       miniFrame.setAttribute("x", String(Math.max(0, vr.x)));
       miniFrame.setAttribute("y", String(Math.max(0, vr.y)));
-      miniFrame.setAttribute("width", String(Math.min(1660, Math.max(80, vr.width))));
-      miniFrame.setAttribute("height", String(Math.min(1060, Math.max(60, vr.height))));
+      miniFrame.setAttribute("width", String(Math.min(VB_W, Math.max(80, vr.width))));
+      miniFrame.setAttribute("height", String(Math.min(vbH, Math.max(60, vr.height))));
     }
     if (!controller || !selectedSlug) {
       callout.hidden = true;
@@ -317,7 +324,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
   controller = createViewportController({
     container: vpEl,
     group: camera,
-    viewBox: VIEWBOX,
+    viewBox,
     onChange: updateOverlays
   });
 
@@ -329,8 +336,8 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
   let miniDragging = false;
   const panFromMiniEvent = (e) => {
     const r = miniSvg.getBoundingClientRect();
-    const wx = ((e.clientX - r.left) / r.width) * 1660;
-    const wy = ((e.clientY - r.top) / r.height) * 1060;
+    const wx = ((e.clientX - r.left) / r.width) * VB_W;
+    const wy = ((e.clientY - r.top) / r.height) * vbH;
     controller.centerOn(wx, wy);
   };
   const onMiniDown = (e) => {

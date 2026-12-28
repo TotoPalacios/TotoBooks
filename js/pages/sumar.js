@@ -20,7 +20,7 @@ export function mountSumar({ root, catalog, store }) {
     status: "por-leer",
     tier: "por-leer",
     zone: 2,
-    from: "ficciones",
+    from: catalog.origin.slug,
     isbn: "",
     personalNote: "",
     synopsis: ""
@@ -95,7 +95,7 @@ export function mountSumar({ root, catalog, store }) {
           <div class="form-grid">
             <div class="field field--full">
               <label for="f-title">Título</label>
-              <input id="f-title" name="title" type="text" placeholder="Ej: Gödel, Escher, Bach">
+              <input id="f-title" name="title" type="text" placeholder="Ej: Camino de servidumbre">
             </div>
             <div class="field">
               <label for="f-author">Autor</label>
@@ -179,7 +179,7 @@ export function mountSumar({ root, catalog, store }) {
   const copyBtn = root.querySelector("#copy-json-btn");
   const tierSel = root.querySelector("#f-tier");
   const dupSlot = root.querySelector("#dup-slot");
-  form.querySelector("#f-from").value = "ficciones";
+  form.querySelector("#f-from").value = catalog.origin.slug;
 
   function sync() {
     if (draft.status === "por-leer") {
