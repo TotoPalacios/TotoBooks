@@ -25,8 +25,10 @@ function polarToXY(r, angleDeg) {
 function computeGrafoLayout(catalog) {
   const lineAngles = new Map();
   const step = 360 / catalog.lines.length;
+  // half-step offset keeps spokes clear of the 0/180 deg zone numerals
+  const angleStart = catalog.lines.length === 12 ? step / 2 : 22.5;
   catalog.lines.forEach((line, i) => {
-    lineAngles.set(line.code, i * step + 22.5);
+    lineAngles.set(line.code, i * step + angleStart);
   });
 
   const groups = new Map();
@@ -42,16 +44,27 @@ function computeGrafoLayout(catalog) {
 
   const positions = new Map();
   positions.set(catalog.origin.slug, { x: 0, y: 0, r: 0, angle: 0 });
+  const maxWedge = Math.min(24, step * 0.78);
 
   for (const book of catalog.books) {
     if (book.isOrigin) continue;
     const baseAngle = lineAngles.get(book.line) ?? 0;
     const list = groups.get(`${book.line}:${book.zone}`) || [book];
     const idx = list.indexOf(book);
-    const spread = list.length === 1 ? 0 : Math.min(20, 32 / list.length);
-    const offset = (idx - (list.length - 1) / 2) * spread;
+    const n = list.length;
+
+    // split dense clusters into concentric sub-rows inside the zone band
+    const rows = n > 14 ? 3 : n > 6 ? 2 : 1;
+    const row = idx % rows;
+    const rowCount = Math.ceil((n - row) / rows);
+    const col = Math.floor(idx / rows);
+    const spread = rowCount <= 1 ? 0 : Math.min(maxWedge / (rowCount - 1), 16);
+    const offset = (col - (rowCount - 1) / 2) * spread;
     const angle = (baseAngle + offset + 360) % 360;
-    const r = ZONE_RADII[book.zone] ?? 300;
+
+    const baseR = ZONE_RADII[book.zone] ?? 300;
+    const rowGap = book.zone === 1 ? 26 : 30;
+    const r = baseR + (row - (rows - 1) / 2) * rowGap;
     const { x, y } = polarToXY(r, angle);
     positions.set(book.slug, { x, y, r, angle });
   }

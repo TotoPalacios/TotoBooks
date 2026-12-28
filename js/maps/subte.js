@@ -40,10 +40,20 @@ function computeSubteLayout(catalog, laneGap) {
     const ly = laneY.get(book.line) ?? midY;
     const list = groups.get(`${book.line}:${book.zone}`) || [book];
     const idx = list.indexOf(book);
-    // stagger siblings horizontally and vertically for crisp 45-degree forks without label overlap
+    const n = list.length;
     const xBase = ZONE_X[book.zone] ?? 600;
-    const xSpread = list.length === 1 ? 0 : idx * 145 - ((list.length - 1) * 145) / 2;
-    const yOffset = list.length === 1 ? 0 : (idx % 2 === 0 ? -24 : 24);
+
+    // pack dense (line, zone) groups inside the 280px zone band without spilling
+    const rows = n > 14 ? 3 : n > 5 ? 2 : 1;
+    const row = idx % rows;
+    const cols = Math.ceil((n - row) / rows);
+    const col = Math.floor(idx / rows);
+    const xStep = cols <= 1 ? 0 : Math.min(82, 276 / (cols - 1));
+    const xSpread = (col - (cols - 1) / 2) * xStep;
+    const yStep = rows <= 1 ? 0 : Math.min(24, (laneGap - 28) / (rows - 1));
+    const yOffset = rows === 1 && n > 1
+      ? (idx % 2 === 0 ? -16 : 16)
+      : (row - (rows - 1) / 2) * yStep;
     positions.set(book.slug, { x: xBase + xSpread, y: ly + yOffset, laneY: ly, sibIdx: idx });
   }
 

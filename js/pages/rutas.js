@@ -6,7 +6,12 @@ import { esc, lineDiscHtml, statusBadgeHtml, ticketIcon } from "../icons.js";
 
 export function mountRutasIndex({ root, catalog, store }) {
   function render() {
-    const groups = ["Objetivo", "Recorrido"].map((kind) => {
+    const kindTitles = {
+      Objetivo: "Por objetivo",
+      Corriente: "Por corriente",
+      Recorrido: "Por recorrido"
+    };
+    const groups = ["Objetivo", "Corriente", "Recorrido"].map((kind) => {
       const list = catalog.routes.filter((r) => r.kind === kind);
       if (!list.length) return "";
       const cards = list.map((route) => {
@@ -28,7 +33,7 @@ export function mountRutasIndex({ root, catalog, store }) {
       }).join("");
       return `
         <section class="routes-group">
-          <h2 class="routes-group__title">${kind === "Objetivo" ? "Por objetivo" : "Por recorrido"}</h2>
+          <h2 class="routes-group__title">${kindTitles[kind] || esc(kind)}</h2>
           <div class="routes-grid">${cards}</div>
         </section>
       `;

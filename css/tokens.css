@@ -47,12 +47,16 @@
   /* semantic map line inks kept intact for catalog routes */
   --ink-a: #38bdf8;
   --ink-b: #fb7185;
-  --ink-c: #f5b841;
-  --ink-d: #fb923c;
-  --ink-e: #4ade80;
-  --ink-f: #a3e635;
-  --ink-g: #2dd4bf;
-  --ink-h: #f4a28c;
+  --ink-c: #2dd4bf;
+  --ink-d: #f5b841;
+  --ink-e: #c084fc;
+  --ink-f: #fb923c;
+  --ink-g: #4ade80;
+  --ink-h: #a3e635;
+  --ink-i: #60a5fa;
+  --ink-j: #e879f9;
+  --ink-k: #22d3ee;
+  --ink-l: #f4a28c;
   --ink-km0: #f1eee7;
 
   /* typography */
