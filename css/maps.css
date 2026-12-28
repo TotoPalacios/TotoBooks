@@ -285,6 +285,109 @@
   pointer-events: none;
 }
 
+/* single-line focus mode in Grafo */
+.grafo-focus-sector {
+  opacity: 0.095;
+  pointer-events: none;
+}
+
+.grafo-combo-chip text {
+  font-family: var(--font-mono);
+  font-size: 7.5px;
+  font-weight: 700;
+  fill: var(--ca-black);
+  pointer-events: none;
+}
+
+.map-camera.is-focus-enter {
+  animation: grafoFocusIn 0.34s var(--ease-out-expo) both;
+}
+
+@keyframes grafoFocusIn {
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.grafo-focus-banner {
+  --line-color: var(--ca-accent);
+  position: absolute;
+  top: var(--space-4);
+  left: var(--space-4);
+  z-index: var(--z-hud);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.72rem;
+  max-width: calc(100% - 20rem);
+  padding: 0.56rem 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-left: 3px solid var(--line-color);
+  border-radius: var(--radius-8);
+  background: var(--hud-bg);
+  box-shadow: var(--shadow-hud);
+  animation: branchGrow 0.32s var(--ease-out-expo) both;
+}
+
+.grafo-focus-banner__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+  min-width: 0;
+}
+
+.grafo-focus-banner__name {
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.1;
+  color: var(--ca-white);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.grafo-focus-banner__meta {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.58);
+}
+
+.grafo-focus-banner__back {
+  flex-shrink: 0;
+  padding: 0.42rem 0.7rem;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: var(--radius-4);
+  background: rgba(255, 255, 255, 0.04);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ca-paper);
+  transition: background-color var(--dur-fast), border-color var(--dur-fast), color var(--dur-fast);
+}
+
+.grafo-focus-banner__back:hover,
+.grafo-focus-banner__back:focus-visible {
+  background: var(--ca-paper);
+  border-color: var(--ca-paper);
+  color: var(--ca-black);
+}
+
+.map-viewport[data-single-line="true"][data-density="media"] .station-node:not(.is-origin):not(.is-selected):not(.is-path) .station-node__label {
+  opacity: 0;
+}
+
+.map-viewport[data-single-line="true"][data-density="media"][data-zoom-tier="detail"] .station-node:not(.is-dimmed) .station-node__label {
+  opacity: 1;
+}
+
 /* floating tooltip inside SVG map */
 .map-callout {
   --line-color: var(--ca-accent);

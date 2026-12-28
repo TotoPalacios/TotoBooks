@@ -126,7 +126,9 @@ export function mountExplorer({ root, catalog, store }) {
       btn.classList.toggle("is-active", active);
       btn.setAttribute("aria-pressed", String(active));
     });
-    tipEl.textContent = VIEW_TIPS[s.vista] || VIEW_TIPS.grafo;
+    tipEl.textContent = s.vista === "grafo" && s.activeLineSlug
+      ? "Estás viendo una sola línea. Tocá su disco o «Ver todo el mapa» para volver."
+      : VIEW_TIPS[s.vista] || VIEW_TIPS.grafo;
 
     const vp = stageEl.querySelector(".map-viewport");
     if (vp) vp.dataset.density = s.densidad;

@@ -86,6 +86,75 @@ function computeGrafoLayout(catalog) {
   return { lineAngles, positions, anchorByLine, featuredByLine };
 }
 
+// dedicated 344-degree radial layout when a single line is focused in Grafo
+function computeSingleLineLayout(catalog, activeLine) {
+  const lineBooks = catalog.getBooksForLine(activeLine.code, false);
+  const inLine = new Set(lineBooks.map((b) => b.slug));
+  const children = new Map();
+  children.set(catalog.origin.slug, []);
+  for (const b of lineBooks) children.set(b.slug, []);
+
+  for (const b of lineBooks) {
+    const parentSlug = b.from && inLine.has(b.from) ? b.from : catalog.origin.slug;
+    children.get(parentSlug).push(b);
+  }
+  for (const [, list] of children) {
+    list.sort((a, b) => a.zone - b.zone || a.title.localeCompare(b.title, "es"));
+  }
+
+  const weights = new Map();
+  const calcWeight = (slug) => {
+    const kids = children.get(slug) || [];
+    if (!kids.length) {
+      weights.set(slug, 1);
+      return 1;
+    }
+    let sum = 0;
+    for (const k of kids) sum += calcWeight(k.slug);
+    const w = Math.max(1, sum);
+    weights.set(slug, w);
+    return w;
+  };
+  calcWeight(catalog.origin.slug);
+
+  const positions = new Map();
+  positions.set(catalog.origin.slug, { x: 0, y: 0, r: 0, angle: 0 });
+
+  // leave a clean 16-degree notch around 12 o'clock for zone numerals 1..4
+  const assignAngles = (parentSlug, startDeg, endDeg) => {
+    const kids = children.get(parentSlug) || [];
+    if (!kids.length) return;
+    const totalW = kids.reduce((acc, k) => acc + (weights.get(k.slug) || 1), 0);
+    let cursor = startDeg;
+
+    kids.forEach((book, idx) => {
+      const span = ((endDeg - startDeg) * (weights.get(book.slug) || 1)) / totalW;
+      const midAngle = cursor + span / 2;
+      const baseR = ZONE_RADII[book.zone] ?? 300;
+      // gently alternate radius when many siblings pack tightly in a narrow slice
+      const rOffset = span < 7.5 ? ((idx % 3) - 1) * 20 : span < 12 ? (idx % 2 === 0 ? -12 : 12) : 0;
+      const r = baseR + rOffset;
+      const { x, y } = polarToXY(r, midAngle);
+      positions.set(book.slug, { x, y, r, angle: midAngle });
+      assignAngles(book.slug, cursor, cursor + span);
+      cursor += span;
+    });
+  };
+
+  assignAngles(catalog.origin.slug, 14, 346);
+
+  const featuredByLine = new Set();
+  const topCandidates = [...lineBooks].sort((a, b) => {
+    const tierRank = (bk) => (bk.tier === "imperdible" ? 0 : bk.tier === "recomendado" ? 1 : 2);
+    return tierRank(a) - tierRank(b) || a.zone - b.zone || a.title.localeCompare(b.title, "es");
+  });
+  for (const bk of topCandidates.slice(0, 6)) {
+    if (bk.tier === "imperdible" || featuredByLine.size < 2) featuredByLine.add(bk.slug);
+  }
+
+  return { positions, lineBooks, inLine, featuredByLine };
+}
+
 // concentric circular arc at parent radius, then straight radial spoke to child
 function arcSpokePath(a, b) {
   if (!a || !b) return "";
@@ -143,7 +212,18 @@ function shortTitle(title) {
 }
 
 export function renderGrafoMap({ container, catalog, state, onSelectBook, onSelectLine }) {
-  const { lineAngles, positions, anchorByLine, featuredByLine } = computeGrafoLayout(catalog);
+  const activeLine = state.activeLineSlug ? catalog.linesBySlug.get(state.activeLineSlug) : null;
+  const singleMode = Boolean(activeLine);
+
+  const fullLayout = singleMode ? null : computeGrafoLayout(catalog);
+  const singleLayout = singleMode ? computeSingleLineLayout(catalog, activeLine) : null;
+
+  const lineAngles = fullLayout?.lineAngles || new Map();
+  const positions = singleMode ? singleLayout.positions : fullLayout.positions;
+  const anchorByLine = fullLayout?.anchorByLine || new Map();
+  const featuredByLine = singleMode ? singleLayout.featuredByLine : fullLayout.featuredByLine;
+  const visibleBooks = singleMode ? [catalog.origin, ...singleLayout.lineBooks] : catalog.books;
+
   const selectedSlug = state.selectedBookSlug;
   const pathBooks = selectedSlug ? catalog.getPathFromOrigin(selectedSlug) : [];
   const pathSlugs = new Set(pathBooks.map((b) => b.slug));
@@ -152,12 +232,21 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     pathEdgeKeys.add(`${pathBooks[i - 1].slug}->${pathBooks[i].slug}`);
   }
 
-  const hasFilter = Boolean(state.activeLineSlug || state.query.trim() || state.activeTiers.size < 4);
+  const hasFilter = Boolean(state.query.trim() || state.activeTiers.size < 4 || (!singleMode && state.activeLineSlug));
   const activeFilterSet = new Set();
-  for (const book of catalog.books) {
+  for (const book of visibleBooks) {
     if (catalog.matchesFilters(book, state)) {
       activeFilterSet.add(book.slug);
     }
+  }
+
+  // subtle tinted 344-degree sector wedge in single-line mode (16-degree notch at 12 o'clock)
+  let sectorSvg = "";
+  if (singleMode) {
+    const sectorR = 742;
+    const pStart = polarToXY(sectorR, 8);
+    const pEnd = polarToXY(sectorR, 352);
+    sectorSvg = `<path class="grafo-focus-sector" d="M 0 0 L ${pStart.x.toFixed(1)} ${pStart.y.toFixed(1)} A ${sectorR} ${sectorR} 0 1 1 ${pEnd.x.toFixed(1)} ${pEnd.y.toFixed(1)} Z" fill="${esc(activeLine.hex)}"/>`;
   }
 
   const zoneRingsSvg = [1, 2, 3, 4].map((z) => {
@@ -165,38 +254,48 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     return `
       <circle class="zone-ring" cx="0" cy="0" r="${r}"/>
       <text class="zone-num" x="0" y="${-(r - 16)}" text-anchor="middle">${z}</text>
-      <text class="zone-num" x="0" y="${r + 14}" text-anchor="middle">${z}</text>
+      ${singleMode ? "" : `<text class="zone-num" x="0" y="${r + 14}" text-anchor="middle">${z}</text>`}
     `;
   }).join("") + `<circle class="grafo-perimeter" cx="0" cy="0" r="842"/>`;
 
-  // faint radial guide spokes terminating at each outer line disc
-  const lineSpokesSvg = catalog.lines.map((line) => {
-    const angle = lineAngles.get(line.code);
-    const p1 = polarToXY(ZONE_RADII[1] - 40, angle);
-    const p2 = polarToXY(HUB_RADIUS - 28, angle);
-    const dimmed = state.activeLineSlug && state.activeLineSlug !== line.slug;
-    return `<line x1="${p1.x.toFixed(1)}" y1="${p1.y.toFixed(1)}" x2="${p2.x.toFixed(1)}" y2="${p2.y.toFixed(1)}" stroke="${esc(line.hex)}" stroke-width="1" opacity="${dimmed ? 0.05 : 0.1}"/>`;
-  }).join("");
+  // faint radial guide spokes in full-network mode only
+  const lineSpokesSvg = singleMode
+    ? ""
+    : catalog.lines.map((line) => {
+      const angle = lineAngles.get(line.code);
+      const p1 = polarToXY(ZONE_RADII[1] - 40, angle);
+      const p2 = polarToXY(HUB_RADIUS - 28, angle);
+      return `<line x1="${p1.x.toFixed(1)}" y1="${p1.y.toFixed(1)}" x2="${p2.x.toFixed(1)}" y2="${p2.y.toFixed(1)}" stroke="${esc(line.hex)}" stroke-width="1" opacity="0.1"/>`;
+    }).join("");
 
-  // only 1 direct radial trunk per line connects to KM 0; other direct children stay on their own zone ring
-  const baseEdgesSvg = catalog.books
+  // edges
+  const baseEdgesSvg = visibleBooks
     .filter((b) => !b.isOrigin && b.from)
     .map((book) => {
-      const parent = catalog.booksBySlug.get(book.from);
-      if (!parent) return "";
+      const rawParent = catalog.booksBySlug.get(book.from);
+      if (!rawParent) return "";
       const line = catalog.getLineForBook(book);
-      const lineAnchor = anchorByLine.get(book.line);
-      const isDirectToCenter = parent.isOrigin;
-      const isLineTrunk = isDirectToCenter && lineAnchor && lineAnchor.slug === book.slug;
+      let effectiveParent = rawParent;
+      let isLineTrunk = false;
 
-      // route non-trunk Zone 1 books along their line's Zone ring instead of adding extra spokes to KM 0
-      const effectiveParent = isDirectToCenter && !isLineTrunk && lineAnchor ? lineAnchor : parent;
+      if (singleMode) {
+        effectiveParent = singleLayout.inLine.has(rawParent.slug) ? rawParent : catalog.origin;
+        isLineTrunk = effectiveParent.isOrigin;
+      } else {
+        const lineAnchor = anchorByLine.get(book.line);
+        const isDirectToCenter = rawParent.isOrigin;
+        isLineTrunk = isDirectToCenter && lineAnchor && lineAnchor.slug === book.slug;
+        if (isDirectToCenter && !isLineTrunk && lineAnchor) {
+          effectiveParent = lineAnchor;
+        }
+      }
+
       const a = positions.get(effectiveParent.slug);
       const b = positions.get(book.slug);
       if (!a || !b) return "";
 
       const color = line?.hex || "#f1eee7";
-      const key = `${parent.slug}->${book.slug}`;
+      const key = `${rawParent.slug}->${book.slug}`;
       const isPath = pathEdgeKeys.has(key);
       const matches = activeFilterSet.has(book.slug);
       const dimmed = (selectedSlug && !isPath) || (hasFilter && !matches && !isPath);
@@ -205,16 +304,16 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
       else if (book.walkGap) classes.push("edge-base--gap");
       if (dimmed) classes.push("is-dimmed");
 
-      const isCrossLine = !parent.isOrigin && parent.line !== book.line;
-      const sw = isPath ? 3.5 : isLineTrunk ? 2.8 : isCrossLine ? 1.15 : book.status === "por-leer" ? 1.25 : 1.75;
-      const op = isPath ? 0.96 : isLineTrunk ? 0.88 : isCrossLine ? 0.22 : state.activeLineSlug ? 0.82 : 0.62;
+      const isCrossLine = !singleMode && !rawParent.isOrigin && rawParent.line !== book.line;
+      const sw = isPath ? 3.5 : singleMode ? (isLineTrunk ? 2.4 : 1.9) : isLineTrunk ? 2.8 : isCrossLine ? 1.15 : book.status === "por-leer" ? 1.25 : 1.75;
+      const op = isPath ? 0.96 : singleMode ? (isLineTrunk ? 0.92 : 0.78) : isLineTrunk ? 0.88 : isCrossLine ? 0.22 : 0.62;
       return `<path class="${classes.join(" ")}" d="${arcSpokePath(a, b)}" stroke="${esc(color)}" stroke-width="${sw}" opacity="${op}"/>`;
     })
     .join("");
 
-  // subtle cross-line combination arcs when a line or book matches
+  // subtle cross-line combination arcs when a book is selected in full-network mode
   const transferEdges = [];
-  if (selectedSlug) {
+  if (!singleMode && selectedSlug) {
     const sel = catalog.booksBySlug.get(selectedSlug);
     if (sel && Array.isArray(sel.combinations)) {
       const pA = positions.get(sel.slug);
@@ -236,8 +335,9 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     for (let i = 1; i < pathBooks.length; i += 1) {
       const prev = pathBooks[i - 1];
       const curr = pathBooks[i];
-      const a = positions.get(prev.slug);
+      const a = positions.get(prev.slug) || (singleMode ? positions.get(catalog.origin.slug) : null);
       const b = positions.get(curr.slug);
+      if (!a || !b) continue;
       const line = catalog.getLineForBook(curr);
       const color = line?.hex || "#e31b23";
       const d = arcSpokePath(a, b);
@@ -255,25 +355,35 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     }
   }
 
-  // outer clickable line discs
-  const hubsSvg = catalog.lines.map((line) => {
-    const angle = lineAngles.get(line.code);
-    const p = polarToXY(HUB_RADIUS, angle);
-    const isActive = state.activeLineSlug === line.slug;
-    const dimmed = state.activeLineSlug && !isActive;
-    const labelY = p.y > 0 ? p.y + 39 : p.y - 34;
-    return `
-      <g class="line-hub ${isActive ? "is-active" : ""} ${dimmed ? "is-dimmed" : ""}" data-line-slug="${esc(line.slug)}" role="button" tabindex="0" aria-label="Filtrar línea ${esc(line.code)}: ${esc(line.name)}">
-        <circle class="line-hub__disc" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="22" fill="${esc(line.hex)}" stroke="${isActive ? "#ffffff" : "#191919"}" stroke-width="${isActive ? 3.5 : 2}"/>
-        <text class="line-hub__code" x="${p.x.toFixed(1)}" y="${p.y.toFixed(1)}">${esc(line.code)}</text>
-        <text class="line-hub__name" x="${p.x.toFixed(1)}" y="${labelY.toFixed(1)}" text-anchor="middle">${esc(line.shortName)}</text>
-      </g>
-    `;
-  }).join("");
+  // outer clickable line discs (all 12 in overview, or 1 bottom-center disc at 6 o'clock in single-line mode)
+  const hubsSvg = singleMode
+    ? (() => {
+      const p = polarToXY(HUB_RADIUS, 180);
+      return `
+        <g class="line-hub is-active" data-line-slug="${esc(activeLine.slug)}" role="button" tabindex="0" aria-label="Volver a toda la red desde línea ${esc(activeLine.code)}">
+          <circle class="line-hub__disc" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="22" fill="${esc(activeLine.hex)}" stroke="#ffffff" stroke-width="3.5"/>
+          <text class="line-hub__code" x="${p.x.toFixed(1)}" y="${p.y.toFixed(1)}">${esc(activeLine.code)}</text>
+          <text class="line-hub__name" x="${p.x.toFixed(1)}" y="${(p.y + 40).toFixed(1)}" text-anchor="middle">${esc(activeLine.name)}</text>
+        </g>
+      `;
+    })()
+    : catalog.lines.map((line) => {
+      const angle = lineAngles.get(line.code);
+      const p = polarToXY(HUB_RADIUS, angle);
+      const labelY = p.y > 0 ? p.y + 39 : p.y - 34;
+      return `
+        <g class="line-hub" data-line-slug="${esc(line.slug)}" role="button" tabindex="0" aria-label="Filtrar línea ${esc(line.code)}: ${esc(line.name)}">
+          <circle class="line-hub__disc" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="22" fill="${esc(line.hex)}" stroke="#191919" stroke-width="2"/>
+          <text class="line-hub__code" x="${p.x.toFixed(1)}" y="${p.y.toFixed(1)}">${esc(line.code)}</text>
+          <text class="line-hub__name" x="${p.x.toFixed(1)}" y="${labelY.toFixed(1)}" text-anchor="middle">${esc(line.shortName)}</text>
+        </g>
+      `;
+    }).join("");
 
   // stations
-  const nodesSvg = catalog.books.map((book) => {
+  const nodesSvg = visibleBooks.map((book) => {
     const pos = positions.get(book.slug);
+    if (!pos) return "";
     const line = catalog.getLineForBook(book);
     const color = line?.hex || "#f1eee7";
     const isRead = state.readBooks.has(book.slug);
@@ -283,7 +393,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     const matches = activeFilterSet.has(book.slug);
     const dimmed = (selectedSlug && !isPath) || (hasFilter && !matches && !isPath);
 
-    const r = nodeRadius(book);
+    const r = singleMode && !book.isOrigin ? nodeRadius(book) * 1.15 : nodeRadius(book);
     const sw = nodeStrokeWidth(book);
     const strokeDash = book.status === "por-leer" && !isRead ? 'stroke-dasharray="4 3"' : "";
     const fill = isRead ? color : book.isOrigin ? "#232323" : "#191919";
@@ -295,6 +405,22 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     if (isPath) classes.push("is-path");
     if (isFeatured) classes.push("is-featured");
     if (dimmed) classes.push("is-dimmed");
+
+    // compact circular cross-line combination chips in single-line mode
+    let comboChipsSvg = "";
+    if (singleMode && !book.isOrigin && Array.isArray(book.combinations) && book.combinations.length) {
+      comboChipsSvg = book.combinations.slice(0, 3).map((code, ci) => {
+        const cLine = catalog.linesByCode.get(code);
+        if (!cLine) return "";
+        const cx = r + 9 + ci * 13;
+        return `
+          <g class="grafo-combo-chip" transform="translate(${cx.toFixed(1)} 0)">
+            <circle r="5.6" fill="${esc(cLine.hex)}" stroke="#191919" stroke-width="1.4"/>
+            <text x="0" y="0.3" text-anchor="middle" dominant-baseline="central">${esc(code)}</text>
+          </g>
+        `;
+      }).join("");
+    }
 
     // orient labels slightly away from the spoke and flip on left hemisphere so text stays upright
     let labelEl = "";
@@ -338,19 +464,35 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
         <circle class="station-node__ring" r="${r}" fill="${esc(fill)}" stroke="${esc(ringStroke)}" stroke-width="${sw}" ${strokeDash}/>
         ${book.tier === "imperdible" && !book.isOrigin && !isRead ? `<circle r="${Math.max(1.8, r - 4)}" fill="${esc(color)}" opacity="0.32"/>` : ""}
         ${book.isOrigin ? `<circle r="4.5" fill="#e31b23"/>` : ""}
+        ${comboChipsSvg}
         ${labelEl}
       </g>
     `;
   }).join("");
 
-  const catalogSize = catalog.books.length <= 24 ? "compact" : "large";
-  const filteredLine = state.activeLineSlug ? "true" : "false";
+  const focusBannerHtml = singleMode
+    ? `
+      <div class="grafo-focus-banner" style="--line-color:${esc(activeLine.hex)}">
+        <span class="line-disc" style="--line-color:${esc(activeLine.hex)}">${esc(activeLine.code)}</span>
+        <div class="grafo-focus-banner__info">
+          <span class="grafo-focus-banner__name">${esc(activeLine.name)}</span>
+          <span class="grafo-focus-banner__meta">${singleLayout.lineBooks.length} ${singleLayout.lineBooks.length === 1 ? "estación" : "estaciones"}</span>
+        </div>
+        <button class="grafo-focus-banner__back" data-clear-line="1" type="button">Ver todo el mapa ×</button>
+      </div>
+    `
+    : "";
+
+  const catalogSize = visibleBooks.length <= 24 ? "compact" : "large";
+  const filteredLine = singleMode ? "true" : "false";
   container.innerHTML = `
-    <div class="map-viewport" data-density="${esc(state.densidad)}" data-catalog-size="${catalogSize}" data-filtered-line="${filteredLine}" data-zoom-tier="overview">
+    <div class="map-viewport" data-density="${esc(state.densidad)}" data-catalog-size="${catalogSize}" data-filtered-line="${filteredLine}" data-single-line="${singleMode ? "true" : "false"}" data-zoom-tier="overview">
       <canvas class="spiral-canvas" aria-hidden="true"></canvas>
+      ${focusBannerHtml}
       <svg class="map-svg" viewBox="${VIEWBOX.join(" ")}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Mapa radial de lecturas TotoBooks">
         <defs>${defs.join("")}</defs>
-        <g class="map-camera">
+        <g class="map-camera ${singleMode ? "is-focus-enter" : ""}">
+          ${sectorSvg}
           ${zoneRingsSvg}
           ${lineSpokesSvg}
           ${baseEdgesSvg}
@@ -428,7 +570,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
 
   spiral = createSpiralBackdrop({
     canvas: spiralCanvas,
-    catalog,
+    catalog: singleMode ? { books: singleLayout.lineBooks } : catalog,
     mode: "halo",
     getTransform: () => {
       const p0 = controller.worldToScreen(0, 0);
@@ -466,6 +608,10 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
   vpEl.addEventListener("click", (e) => {
     if (controller.wasDragged()) {
       controller.resetDragged();
+      return;
+    }
+    if (e.target.closest("[data-clear-line]")) {
+      onSelectLine(null);
       return;
     }
     const hub = e.target.closest("[data-line-slug]");
