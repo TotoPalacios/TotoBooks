@@ -46,6 +46,20 @@ function computeGrafoLayout(catalog) {
   positions.set(catalog.origin.slug, { x: 0, y: 0, r: 0, angle: 0 });
   const maxWedge = Math.min(24, step * 0.78);
 
+  const anchorByLine = new Map();
+  const featuredByLine = new Set();
+  for (const line of catalog.lines) {
+    const candidates = catalog.getBooksForLine(line.code, false)
+      .sort((a, b) => {
+        const tierRank = (bk) => (bk.tier === "imperdible" ? 0 : bk.tier === "recomendado" ? 1 : 2);
+        return a.zone - b.zone || tierRank(a) - tierRank(b) || a.title.localeCompare(b.title, "es");
+      });
+    if (candidates.length) {
+      anchorByLine.set(line.code, candidates[0]);
+      featuredByLine.add(candidates[0].slug);
+    }
+  }
+
   for (const book of catalog.books) {
     if (book.isOrigin) continue;
     const baseAngle = lineAngles.get(book.line) ?? 0;
@@ -63,26 +77,41 @@ function computeGrafoLayout(catalog) {
     const angle = (baseAngle + offset + 360) % 360;
 
     const baseR = ZONE_RADII[book.zone] ?? 300;
-    const rowGap = book.zone === 1 ? 32 : 34;
+    const rowGap = book.zone === 1 ? 30 : 34;
     const r = baseR + (row - (rows - 1) / 2) * rowGap;
     const { x, y } = polarToXY(r, angle);
     positions.set(book.slug, { x, y, r, angle });
   }
 
-  return { lineAngles, positions };
+  return { lineAngles, positions, anchorByLine, featuredByLine };
 }
 
-function radialEdgePath(a, b) {
+// concentric circular arc at parent radius, then straight radial spoke to child
+function arcSpokePath(a, b) {
   if (!a || !b) return "";
   if (a.r === 0) {
     return `M ${a.x.toFixed(1)} ${a.y.toFixed(1)} L ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
   }
-  // bend gently through the parent's radius or a midpoint radius for clean metro curves
-  const midR = (a.r + b.r) / 2;
   const delta = ((b.angle - a.angle + 540) % 360) - 180;
-  const c1 = polarToXY(midR, a.angle + delta * 0.25);
-  const c2 = polarToXY(midR, b.angle - delta * 0.25);
-  return `M ${a.x.toFixed(1)} ${a.y.toFixed(1)} C ${c1.x.toFixed(1)} ${c1.y.toFixed(1)}, ${c2.x.toFixed(1)} ${c2.y.toFixed(1)}, ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
+  if (Math.abs(delta) < 0.8) {
+    return `M ${a.x.toFixed(1)} ${a.y.toFixed(1)} L ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
+  }
+  const sameRing = Math.abs(b.r - a.r) < 1;
+  const arcR = sameRing ? a.r : Math.max(a.r, Math.min(b.r, a.r + 36));
+  const arcStart = sameRing ? a : polarToXY(arcR, a.angle);
+  const arcEnd = polarToXY(arcR, b.angle);
+  const sweepFlag = delta >= 0 ? 1 : 0;
+  const largeArc = Math.abs(delta) > 180 ? 1 : 0;
+
+  let d = `M ${a.x.toFixed(1)} ${a.y.toFixed(1)}`;
+  if (!sameRing && Math.abs(arcR - a.r) > 0.5) {
+    d += ` L ${arcStart.x.toFixed(1)} ${arcStart.y.toFixed(1)}`;
+  }
+  d += ` A ${arcR.toFixed(1)} ${arcR.toFixed(1)} 0 ${largeArc} ${sweepFlag} ${arcEnd.x.toFixed(1)} ${arcEnd.y.toFixed(1)}`;
+  if (Math.hypot(b.x - arcEnd.x, b.y - arcEnd.y) > 0.5) {
+    d += ` L ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
+  }
+  return d;
 }
 
 function transferArcPath(a, b) {
@@ -114,7 +143,7 @@ function shortTitle(title) {
 }
 
 export function renderGrafoMap({ container, catalog, state, onSelectBook, onSelectLine }) {
-  const { lineAngles, positions } = computeGrafoLayout(catalog);
+  const { lineAngles, positions, anchorByLine, featuredByLine } = computeGrafoLayout(catalog);
   const selectedSlug = state.selectedBookSlug;
   const pathBooks = selectedSlug ? catalog.getPathFromOrigin(selectedSlug) : [];
   const pathSlugs = new Set(pathBooks.map((b) => b.slug));
@@ -146,18 +175,26 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     const p1 = polarToXY(ZONE_RADII[1] - 40, angle);
     const p2 = polarToXY(HUB_RADIUS - 28, angle);
     const dimmed = state.activeLineSlug && state.activeLineSlug !== line.slug;
-    return `<line x1="${p1.x.toFixed(1)}" y1="${p1.y.toFixed(1)}" x2="${p2.x.toFixed(1)}" y2="${p2.y.toFixed(1)}" stroke="${esc(line.hex)}" stroke-width="1" opacity="${dimmed ? 0.06 : 0.14}"/>`;
+    return `<line x1="${p1.x.toFixed(1)}" y1="${p1.y.toFixed(1)}" x2="${p2.x.toFixed(1)}" y2="${p2.y.toFixed(1)}" stroke="${esc(line.hex)}" stroke-width="1" opacity="${dimmed ? 0.05 : 0.1}"/>`;
   }).join("");
 
-  // base edges between parent and child
+  // only 1 direct radial trunk per line connects to KM 0; other direct children stay on their own zone ring
   const baseEdgesSvg = catalog.books
     .filter((b) => !b.isOrigin && b.from)
     .map((book) => {
       const parent = catalog.booksBySlug.get(book.from);
       if (!parent) return "";
-      const a = positions.get(parent.slug);
-      const b = positions.get(book.slug);
       const line = catalog.getLineForBook(book);
+      const lineAnchor = anchorByLine.get(book.line);
+      const isDirectToCenter = parent.isOrigin;
+      const isLineTrunk = isDirectToCenter && lineAnchor && lineAnchor.slug === book.slug;
+
+      // route non-trunk Zone 1 books along their line's Zone ring instead of adding extra spokes to KM 0
+      const effectiveParent = isDirectToCenter && !isLineTrunk && lineAnchor ? lineAnchor : parent;
+      const a = positions.get(effectiveParent.slug);
+      const b = positions.get(book.slug);
+      if (!a || !b) return "";
+
       const color = line?.hex || "#f1eee7";
       const key = `${parent.slug}->${book.slug}`;
       const isPath = pathEdgeKeys.has(key);
@@ -167,9 +204,11 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
       if (book.status === "por-leer") classes.push("edge-base--wish");
       else if (book.walkGap) classes.push("edge-base--gap");
       if (dimmed) classes.push("is-dimmed");
-      const sw = isPath ? 3.5 : state.activeLineSlug ? 1.85 : book.status === "por-leer" ? 1.05 : 1.25;
-      const op = isPath ? 0.96 : state.activeLineSlug ? 0.8 : 0.34;
-      return `<path class="${classes.join(" ")}" d="${radialEdgePath(a, b)}" stroke="${esc(color)}" stroke-width="${sw}" opacity="${op}"/>`;
+
+      const isCrossLine = !parent.isOrigin && parent.line !== book.line;
+      const sw = isPath ? 3.5 : isLineTrunk ? 2.8 : isCrossLine ? 1.15 : book.status === "por-leer" ? 1.25 : 1.75;
+      const op = isPath ? 0.96 : isLineTrunk ? 0.88 : isCrossLine ? 0.22 : state.activeLineSlug ? 0.82 : 0.62;
+      return `<path class="${classes.join(" ")}" d="${arcSpokePath(a, b)}" stroke="${esc(color)}" stroke-width="${sw}" opacity="${op}"/>`;
     })
     .join("");
 
@@ -201,7 +240,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
       const b = positions.get(curr.slug);
       const line = catalog.getLineForBook(curr);
       const color = line?.hex || "#e31b23";
-      const d = radialEdgePath(a, b);
+      const d = arcSpokePath(a, b);
       if (curr.walkGap) {
         const maskId = `grafo-walk-${i}`;
         defs.push(`
@@ -240,6 +279,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     const isRead = state.readBooks.has(book.slug);
     const isSelected = selectedSlug === book.slug;
     const isPath = pathSlugs.has(book.slug);
+    const isFeatured = featuredByLine.has(book.slug);
     const matches = activeFilterSet.has(book.slug);
     const dimmed = (selectedSlug && !isPath) || (hasFilter && !matches && !isPath);
 
@@ -247,11 +287,13 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     const sw = nodeStrokeWidth(book);
     const strokeDash = book.status === "por-leer" && !isRead ? 'stroke-dasharray="4 3"' : "";
     const fill = isRead ? color : book.isOrigin ? "#232323" : "#191919";
+    const ringStroke = isRead || book.isOrigin || book.tier === "imperdible" ? "#f1eee7" : color;
 
     const classes = ["station-node"];
     if (book.isOrigin) classes.push("is-origin");
     if (isSelected) classes.push("is-selected");
     if (isPath) classes.push("is-path");
+    if (isFeatured) classes.push("is-featured");
     if (dimmed) classes.push("is-dimmed");
 
     // orient labels slightly away from the spoke and flip on left hemisphere so text stays upright
@@ -293,7 +335,8 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
       <g class="${classes.join(" ")}" transform="translate(${pos.x.toFixed(1)} ${pos.y.toFixed(1)})" data-book-slug="${esc(book.slug)}" data-tier="${esc(book.tier)}" role="button" tabindex="0" aria-label="${esc(book.title)} - ${esc(book.author)}">
         <circle class="station-node__halo" r="${r + 7}"/>
         <circle class="station-node__hit" r="${Math.max(18, r + 10)}"/>
-        <circle class="station-node__ring" r="${r}" fill="${esc(fill)}" stroke="${esc(color)}" stroke-width="${sw}" ${strokeDash}/>
+        <circle class="station-node__ring" r="${r}" fill="${esc(fill)}" stroke="${esc(ringStroke)}" stroke-width="${sw}" ${strokeDash}/>
+        ${book.tier === "imperdible" && !book.isOrigin && !isRead ? `<circle r="${Math.max(1.8, r - 4)}" fill="${esc(color)}" opacity="0.32"/>` : ""}
         ${book.isOrigin ? `<circle r="4.5" fill="#e31b23"/>` : ""}
         ${labelEl}
       </g>
