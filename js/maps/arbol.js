@@ -27,30 +27,29 @@ export function renderArbolView({ container, catalog, state, onSelectLine, onSel
     `;
 
     if (!activeLine && !selectedBook) {
-      const cards = catalog.lines.map((line) => {
+      const items = catalog.lines.map((line) => {
         const lineBooks = catalog.getBooksForLine(line.code, false).filter(passesMode);
         const rec = lineBooks.filter((b) => b.status === "recomendado").length;
         const wish = lineBooks.filter((b) => b.status === "por-leer").length;
         return `
-          <button class="arbol-line-card" style="--line-color:${esc(line.hex)}" data-pick-line="${esc(line.slug)}">
-            <div class="arbol-line-card__head">
-              ${lineDiscHtml(line, "line-disc--lg")}
-              <span class="zone-pill">${lineBooks.length} ${lineBooks.length === 1 ? "libro" : "libros"}</span>
-            </div>
-            <h2 class="arbol-line-card__title">${esc(line.name)}</h2>
-            <p class="arbol-line-card__desc">${esc(line.description)}</p>
-            <div class="arbol-line-card__stats">${rec} rec. · ${wish} por leer</div>
+          <button class="arbol-tree-item" role="listitem" style="--line-color:${esc(line.hex)}" data-pick-line="${esc(line.slug)}" title="${esc(line.description)} (${rec} rec., ${wish} por leer)">
+            <span class="arbol-tree-item__tick" aria-hidden="true"></span>
+            ${lineDiscHtml(line)}
+            <span class="arbol-tree-item__name">${esc(line.name)}</span>
+            <span class="arbol-tree-item__count">${lineBooks.length}</span>
           </button>
         `;
       }).join("");
 
       bodyHtml = `
-        <div class="arbol-header">
-          <h2 class="arbol-title">¿De qué tenés ganas de leer?</h2>
-          <p class="arbol-lead">Elegí una línea y el mapa te lleva desde los libros de entrada hasta las lecturas más profundas o pendientes.</p>
-          ${modeBar}
+        <div class="arbol-tree-root">
+          <div class="arbol-tree-prompt">
+            <h2 class="arbol-title">¿De qué tenés ganas de leer?</h2>
+            ${modeBar}
+          </div>
+          <div class="arbol-tree-stem" aria-hidden="true"></div>
+          <div class="arbol-tree-list" role="list" aria-label="Líneas de lectura">${items}</div>
         </div>
-        <div class="arbol-lines-grid">${cards}</div>
       `;
     } else if (!selectedBook && activeLine) {
       const lineBooks = catalog.getBooksForLine(activeLine.code, false)
