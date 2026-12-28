@@ -286,17 +286,40 @@
 }
 
 /* single-line focus mode in Grafo */
+.map-viewport[data-single-line="true"] .zone-ring {
+  stroke: rgba(241, 238, 231, 0.3);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 7;
+}
+
+.map-viewport[data-single-line="true"] .zone-num {
+  font-size: 16px;
+  font-weight: 600;
+  fill: rgba(241, 238, 231, 0.68);
+}
+
 .grafo-focus-sector {
-  opacity: 0.095;
+  opacity: 0.11;
   pointer-events: none;
 }
 
 .grafo-combo-chip text {
   font-family: var(--font-mono);
-  font-size: 7.5px;
+  font-size: 10px;
   font-weight: 700;
   fill: var(--ca-black);
   pointer-events: none;
+}
+
+.line-hub__code--focus {
+  font-size: 20px;
+}
+
+.line-hub__name--focus {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  fill: var(--ca-paper);
 }
 
 .map-camera.is-focus-enter {
@@ -380,8 +403,15 @@
   color: var(--ca-black);
 }
 
-.map-viewport[data-single-line="true"][data-density="media"] .station-node:not(.is-origin):not(.is-selected):not(.is-path) .station-node__label {
+/* keep well-spaced featured titles clearly readable in single-line mode */
+.map-viewport[data-single-line="true"][data-density="media"] .station-node:not(.is-origin):not(.is-selected):not(.is-path):not(.is-featured) .station-node__label {
   opacity: 0;
+}
+
+.map-viewport[data-single-line="true"] .station-node__label {
+  font-size: calc(13px * var(--m, 1) / max(0.75, var(--k, 1)));
+  font-weight: 600;
+  fill: var(--ca-white);
 }
 
 .map-viewport[data-single-line="true"][data-density="media"][data-zoom-tier="detail"] .station-node:not(.is-dimmed) .station-node__label {
