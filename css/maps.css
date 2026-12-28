@@ -531,6 +531,7 @@
   align-items: center;
   min-height: min(64vh, 38rem);
   padding: var(--space-3) 0;
+  animation: branchGrow 0.42s var(--ease-out-expo) both;
 }
 
 .arbol-tree-prompt {
