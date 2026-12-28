@@ -336,13 +336,13 @@
 }
 
 /* subte schematic specific */
-/* near-opaque so the spiral backdrop stays out from behind station labels */
+/* translucent enough to keep the spiral motion subtly visible behind readable labels */
 .subte-band {
-  fill: rgba(35, 35, 35, 0.94);
+  fill: rgba(35, 35, 35, 0.66);
 }
 
 .subte-band--alt {
-  fill: rgba(27, 27, 27, 0.94);
+  fill: rgba(25, 25, 25, 0.72);
 }
 
 .subte-band-label {
