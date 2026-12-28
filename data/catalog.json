@@ -1642,6 +1642,36 @@
       "subtitleEs": "Intervencionismo: un análisis económico"
     },
     {
+      "slug": "la-teoria-de-la-eficiencia-dinamica",
+      "title": "La teoría de la eficiencia dinámica",
+      "author": "Jesús Huerta de Soto",
+      "year": 2004,
+      "format": "Ensayo",
+      "pages": 44,
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 3,
+      "line": "E",
+      "combinations": [
+        "F"
+      ],
+      "from": "la-escuela-austriaca-mercado-y-creatividad-empresarial",
+      "personalNote": "Trabajo central de Huerta de Soto elogiado por reemplazar la eficiencia estática paretiana por una eficiencia dinámica ligada directamente a la ética y la creatividad empresarial.",
+      "synopsis": "Huerta de Soto repasa el origen mecánico del criterio de eficiencia estática y propone la eficiencia dinámica basada en la función empresarial, la coordinación social y los principios éticos que la hacen posible.",
+      "takeaways": [
+        "Vincula de forma explícita ciencia económica, teoría institucional y ética.",
+        "Critica el enfoque de equilibrio estático frente a los procesos reales de descubrimiento."
+      ],
+      "tags": [
+        "huerta de soto",
+        "eficiencia dinamica",
+        "etica",
+        "funcion empresarial",
+        "escuela austriaca",
+        "ensayo"
+      ]
+    },
+    {
       "slug": "monopoly-and-competition",
       "title": "Monopoly and Competition (ch. 10 of Man, Economy, and State)",
       "subtitleEs": "Monopolio y competencia",
@@ -1737,6 +1767,40 @@
       ]
     },
     {
+      "slug": "value-and-capital",
+      "title": "Value and Capital: An Inquiry into Some Fundamental Principles of Economic Theory",
+      "subtitleEs": "Valor y capital",
+      "author": "John Hicks",
+      "year": 1939,
+      "format": "Libro",
+      "pages": 368,
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 3,
+      "line": "E",
+      "combinations": [
+        "B"
+      ],
+      "from": "mankiw-principles-of-economics",
+      "walkGap": {
+        "kind": "short",
+        "note": "Clásico fundacional de la microeconomía moderna; ayuda tener nociones de cálculo y equilibrio general."
+      },
+      "personalNote": "Manual clásico de microeconomía y equilibrio general anterior a los libros de texto modernos, clave para entender la teoría del valor y la demanda.",
+      "synopsis": "John Hicks reformula la teoría ordinal del consumidor, los efectos ingreso y sustitución, y el equilibrio general dinámico, sentando las bases de gran parte de la microeconomía del siglo XX.",
+      "takeaways": [
+        "Define herramientas estándar como curvas de indiferencia y descomposición de Hicks.",
+        "Sirve de puente histórico entre los neoclásicos y los manuales actuales."
+      ],
+      "tags": [
+        "john hicks",
+        "microeconomia",
+        "equilibrio general",
+        "teoria del valor",
+        "economia"
+      ]
+    },
+    {
       "slug": "advanced-macroeconomics-an-easy-guide",
       "title": "Advanced Macroeconomics: An Easy Guide",
       "subtitleEs": "Macroeconomía avanzada: una guía accesible",
@@ -1765,6 +1829,41 @@
         "macroeconomia",
         "crecimiento",
         "politica monetaria"
+      ]
+    },
+    {
+      "slug": "capital-and-time",
+      "title": "Capital and Time: A Neo-Austrian Theory",
+      "subtitleEs": "Capital y tiempo",
+      "author": "John Hicks",
+      "year": 1973,
+      "format": "Libro",
+      "pages": 224,
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 4,
+      "line": "E",
+      "combinations": [
+        "B"
+      ],
+      "from": "value-and-capital",
+      "walkGap": {
+        "kind": "long",
+        "note": "Tratado técnico de teoría del capital con enfoque neo-austríaco y procesos de producción en el tiempo."
+      },
+      "personalNote": "Obra destacada de John Hicks donde retoma explícitamente la estructura intertemporal del capital de la tradición austríaca.",
+      "synopsis": "Hicks modeliza la producción como procesos que transforman insumos en bienes finales a través del tiempo, analizando cambios técnicos, salarios, tasas de interés y trayectorias de crecimiento.",
+      "takeaways": [
+        "Tiende un puente formal entre la macroeconomía moderna y la teoría austríaca del capital.",
+        "Pone el tiempo y la secuencia productiva en el centro del análisis."
+      ],
+      "tags": [
+        "john hicks",
+        "capital",
+        "tiempo",
+        "neo-austriaco",
+        "crecimiento",
+        "economia"
       ]
     },
     {
@@ -2140,6 +2239,38 @@
         "rené descartes"
       ],
       "subtitleEs": "Meditaciones metafísicas"
+    },
+    {
+      "slug": "the-theory-of-moral-sentiments",
+      "title": "The Theory of Moral Sentiments",
+      "subtitleEs": "Teoría de los sentimientos morales",
+      "author": "Adam Smith",
+      "year": 1759,
+      "format": "Libro",
+      "pages": 448,
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 2,
+      "line": "F",
+      "combinations": [
+        "E",
+        "G"
+      ],
+      "from": "on-the-shortness-of-life",
+      "personalNote": "Primer gran libro de Adam Smith, indispensable para leer La riqueza de las naciones sin separar la teoría de los mercados de la empatía, la virtud y las normas morales.",
+      "synopsis": "Publicado en 1759, Adam Smith investiga cómo se forman los juicios morales a partir de la simpatía, la conciencia y la figura del espectador imparcial.",
+      "takeaways": [
+        "Completa la visión de Smith sobre el comportamiento humano más allá del interés propio.",
+        "Conecta filosofía moral con instituciones sociales y confianza en el intercambio."
+      ],
+      "tags": [
+        "adam smith",
+        "filosofia moral",
+        "etica",
+        "simpatia",
+        "clasico",
+        "economia"
+      ]
     },
     {
       "slug": "de-finibus",
@@ -2638,6 +2769,68 @@
       ]
     },
     {
+      "slug": "defending-the-undefendable",
+      "title": "Defending the Undefendable",
+      "subtitleEs": "Defendiendo lo indefendible",
+      "author": "Walter E. Block",
+      "year": 1976,
+      "format": "Libro",
+      "pages": 272,
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 2,
+      "line": "G",
+      "combinations": [
+        "E"
+      ],
+      "from": "la-loi",
+      "personalNote": "Clásico provocador del libertarismo moderno que lleva los principios de libertad y propiedad privada a casos límite, citado frecuentemente como punto de quiebre ideológico.",
+      "synopsis": "Walter Block analiza profesiones y conductas impopulares o estigmatizadas para distinguir entre actos inmorales y violaciones reales de derechos, defendiendo la consistencia lógica del principio de no agresión.",
+      "takeaways": [
+        "Usa casos extremos para poner a prueba la coherencia entre ética, ley y libertad económica.",
+        "Distingue entre reprobación moral social y prohibición estatal coercitiva."
+      ],
+      "tags": [
+        "walter block",
+        "libertarismo",
+        "propiedad",
+        "etica",
+        "politica",
+        "economia"
+      ]
+    },
+    {
+      "slug": "die-aera-milei",
+      "title": "Die Ära Milei: Argentiniens neuer Weg",
+      "subtitleEs": "La era Milei: el despertar libertario",
+      "author": "Philipp Bagus",
+      "year": 2024,
+      "format": "Libro",
+      "pages": 264,
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 2,
+      "line": "G",
+      "combinations": [
+        "E"
+      ],
+      "from": "breve-historia-de-los-argentinos",
+      "personalNote": "Análisis reciente escrito originalmente en alemán sobre el fenómeno político e intelectual de Javier Milei y su vínculo con la Escuela Austríaca.",
+      "synopsis": "Philipp Bagus estudia la decadencia económica argentina previa, la batalla cultural que impulsó las ideas libertarias al centro del debate y el programa de reformas orientado a reducir el Estado y frenar la inflación.",
+      "takeaways": [
+        "Contextualiza el giro político argentino desde la óptica de la Escuela Austríaca.",
+        "Conecta política contemporánea, teoría monetaria y estrategia cultural."
+      ],
+      "tags": [
+        "philipp bagus",
+        "milei",
+        "argentina",
+        "escuela austriaca",
+        "politica",
+        "historia reciente"
+      ]
+    },
+    {
       "slug": "el-45",
       "title": "El 45",
       "author": "Félix Luna",
@@ -3010,6 +3203,36 @@
         "joseph campbell"
       ],
       "subtitleEs": "El héroe de las mil caras"
+    },
+    {
+      "slug": "the-journey-of-humanity",
+      "title": "The Journey of Humanity: The Origins of Wealth and Inequality",
+      "subtitleEs": "El viaje de la humanidad",
+      "author": "Oded Galor",
+      "year": 2022,
+      "format": "Libro",
+      "pages": 320,
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 2,
+      "line": "G",
+      "combinations": [
+        "E"
+      ],
+      "from": "sapiens",
+      "personalNote": "Versión accesible de la teoría unificada del crecimiento de Oded Galor, explicando cómo la humanidad salió de milenios de estancamiento hacia la prosperidad moderna.",
+      "synopsis": "Oded Galor recorre la historia económica de largo plazo mostrando el papel de la demografía, el capital humano, la innovación tecnológica, la cultura y la geografía en la riqueza y desigualdad entre países.",
+      "takeaways": [
+        "Integra historia profunda y modelos de crecimiento económico en un relato divulgativo.",
+        "Explica la transición demográfica y el despegue moderno tras la Revolución Industrial."
+      ],
+      "tags": [
+        "oded galor",
+        "crecimiento",
+        "historia economica",
+        "desigualdad",
+        "demografia"
+      ]
     },
     {
       "slug": "the-paranoid-style-in-american-politics",
