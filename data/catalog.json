@@ -31,17 +31,17 @@
   "lines": [
     {
       "code": "A",
-      "slug": "fundamentos",
-      "name": "Fundamentos y herramientas",
-      "shortName": "Fundamentos",
+      "slug": "aprendizaje-y-fundamentos",
+      "name": "Aprendizaje, fundamentos y herramientas",
+      "shortName": "Aprendizaje",
       "colorVar": "--ink-a",
       "hex": "#38bdf8",
-      "description": "Arquitectura de computadoras, Git, C, sistemas operativos, redes y bases prácticas de programación."
+      "description": "Bases prácticas de programación, arquitectura de computadoras, Git, C, sistemas operativos, redes y herramientas esenciales."
     },
     {
       "code": "B",
-      "slug": "matematicas",
-      "name": "Matemáticas y algoritmos",
+      "slug": "bases-matematicas",
+      "name": "Bases matemáticas y algoritmos",
       "shortName": "Matemáticas",
       "colorVar": "--ink-b",
       "hex": "#fb7185",
@@ -49,90 +49,90 @@
     },
     {
       "code": "C",
-      "slug": "sistemas",
-      "name": "Sistemas e información",
-      "shortName": "Sistemas",
+      "slug": "computacion-y-sistemas",
+      "name": "Computación y sistemas de información",
+      "shortName": "Computación",
       "colorVar": "--ink-c",
       "hex": "#2dd4bf",
-      "description": "Teoría de la información, sistemas complejos, criptografía, blockchain y evolución."
+      "description": "Teoría de la información, sistemas complejos, criptografía, blockchain y evolución de sistemas."
     },
     {
       "code": "D",
-      "slug": "economia",
-      "name": "Economía, Finanzas y Política",
-      "shortName": "Economía",
+      "slug": "diseno-y-arquitectura",
+      "name": "Diseño y arquitectura",
+      "shortName": "Diseño",
       "colorVar": "--ink-d",
       "hex": "#f5b841",
-      "description": "Teoría económica clásica y austríaca, dinero y banca, macroeconomía, finanzas, desarrollo y filosofía política."
-    },
-    {
-      "code": "E",
-      "slug": "filosofia",
-      "name": "Filosofía",
-      "shortName": "Filosofía",
-      "colorVar": "--ink-e",
-      "hex": "#c084fc",
-      "description": "Estoicismo, filosofía antigua, ética, epistemología y obras modernas de peso."
-    },
-    {
-      "code": "F",
-      "slug": "historia",
-      "name": "Historia y sociedad",
-      "shortName": "Historia",
-      "colorVar": "--ink-f",
-      "hex": "#fb923c",
-      "description": "Historia argentina y mundial, instituciones, memoria cultural y psicología social."
-    },
-    {
-      "code": "G",
-      "slug": "desarrollo-personal",
-      "name": "Desarrollo personal",
-      "shortName": "Hábitos",
-      "colorVar": "--ink-g",
-      "hex": "#4ade80",
-      "description": "Hábitos, foco, memoria, aprendizaje, toma de decisiones y sesgos cognitivos."
-    },
-    {
-      "code": "H",
-      "slug": "startups",
-      "name": "Startups",
-      "shortName": "Startups",
-      "colorVar": "--ink-h",
-      "hex": "#a3e635",
-      "description": "Producto, validación temprana, crecimiento y errores frecuentes al armar empresas."
-    },
-    {
-      "code": "I",
-      "slug": "oficio",
-      "name": "Oficio y equipos",
-      "shortName": "Oficio",
-      "colorVar": "--ink-i",
-      "hex": "#60a5fa",
-      "description": "Práctica cotidiana de ingeniería de software, comunicación, negociación y trabajo en equipo."
-    },
-    {
-      "code": "J",
-      "slug": "arquitectura",
-      "name": "Diseño y arquitectura",
-      "shortName": "Arquitectura",
-      "colorVar": "--ink-j",
-      "hex": "#e879f9",
       "description": "Patrones de diseño, arquitectura de software, sistemas distribuidos y diseño orientado al dominio."
     },
     {
-      "code": "K",
-      "slug": "ia",
-      "name": "IA y sociedad",
+      "code": "E",
+      "slug": "economia-y-finanzas",
+      "name": "Economía y finanzas",
+      "shortName": "Economía",
+      "colorVar": "--ink-e",
+      "hex": "#c084fc",
+      "description": "Teoría económica clásica y austríaca, dinero y banca, macroeconomía, microeconomía, bonos y desarrollo económico."
+    },
+    {
+      "code": "F",
+      "slug": "filosofia",
+      "name": "Filosofía",
+      "shortName": "Filosofía",
+      "colorVar": "--ink-f",
+      "hex": "#fb923c",
+      "description": "Estoicismo, filosofía antigua, ética, epistemología y grandes obras filosóficas."
+    },
+    {
+      "code": "G",
+      "slug": "gobierno-historia-y-politica",
+      "name": "Gobierno, historia, sociedad y política",
+      "shortName": "Política / Hist.",
+      "colorVar": "--ink-g",
+      "hex": "#4ade80",
+      "description": "Teoría del Estado, libertad e ideologías, historia argentina y mundial, instituciones y psicología social."
+    },
+    {
+      "code": "H",
+      "slug": "habilidades-y-desarrollo",
+      "name": "Habilidades y desarrollo personal",
+      "shortName": "Habilidades",
+      "colorVar": "--ink-h",
+      "hex": "#a3e635",
+      "description": "Hábitos, foco, memoria, ciencia del aprendizaje, toma de decisiones y sesgos cognitivos."
+    },
+    {
+      "code": "I",
+      "slug": "ia-y-sociedad",
+      "name": "Inteligencia artificial y sociedad",
       "shortName": "IA y sociedad",
-      "colorVar": "--ink-k",
-      "hex": "#22d3ee",
+      "colorVar": "--ink-i",
+      "hex": "#60a5fa",
       "description": "Modelos de lenguaje, seguridad en IA, impacto cognitivo y debates sobre automatización."
     },
     {
+      "code": "J",
+      "slug": "jovenes-empresas-y-startups",
+      "name": "Jóvenes empresas y startups",
+      "shortName": "Startups",
+      "colorVar": "--ink-j",
+      "hex": "#e879f9",
+      "description": "Producto, validación temprana, crecimiento y errores frecuentes al armar empresas."
+    },
+    {
+      "code": "K",
+      "slug": "know-how-y-equipos",
+      "name": "Know-how, oficio y equipos",
+      "shortName": "Know-how",
+      "colorVar": "--ink-k",
+      "hex": "#22d3ee",
+      "description": "Oficio cotidiano de ingeniería de software, comunicación, negociación y trabajo en equipo."
+    },
+    {
       "code": "L",
-      "slug": "ficcion",
-      "name": "Ficción y Clásicos",
-      "shortName": "Ficción",
+      "slug": "literatura-y-ficcion",
+      "name": "Literatura, ficción y clásicos",
+      "shortName": "Literatura",
       "colorVar": "--ink-l",
       "hex": "#f4a28c",
       "description": "Ciencia ficción, terror, historietas, cuentos y grandes clásicos de la literatura universal."
@@ -152,9 +152,9 @@
       "zone": 0,
       "line": "KM0",
       "combinations": [
-        "D",
         "E",
-        "K",
+        "F",
+        "I",
         "L"
       ],
       "from": null,
@@ -722,7 +722,7 @@
       "zone": 2,
       "line": "C",
       "combinations": [
-        "J"
+        "D"
       ],
       "from": "blockchain-illustrated-guidebook",
       "personalNote": "Lo recomienda por ser hands-on y explicar bien varios protocolos.",
@@ -828,6 +828,175 @@
       "subtitleEs": "Teoría general de los sistemas"
     },
     {
+      "slug": "dive-into-design-patterns",
+      "title": "Dive Into Design Patterns",
+      "author": "Alexander Shvets",
+      "year": 2021,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 1,
+      "line": "D",
+      "combinations": [],
+      "from": "the-last-question",
+      "personalNote": "Dice que lo consiguió en refactoring.guru y \"no puede dejar de recomendarlo\".",
+      "synopsis": "Libro de Alexander Shvets (refactoring.guru) que explica patrones de diseño y principios de refactoring.",
+      "tags": [
+        "alexander shvets",
+        "arquitectura",
+        "dagerbooks"
+      ]
+    },
+    {
+      "slug": "fundamentals-of-software-architecture",
+      "title": "Fundamentals of Software Architecture",
+      "author": "Mark Richards, Neal Ford",
+      "year": 2020,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 2,
+      "line": "D",
+      "combinations": [],
+      "from": "dive-into-design-patterns",
+      "personalNote": "Es su libro favorito de arquitectura por ser un overview muy concreto, completo y bien escrito.",
+      "synopsis": "Panorama de la arquitectura de software: estilos, características y decisiones, escrito por Richards y Ford con enfoque de ingeniería.",
+      "tags": [
+        "arquitectura",
+        "dagerbooks",
+        "mark richards",
+        "neal ford"
+      ]
+    },
+    {
+      "slug": "head-first-design-patterns",
+      "title": "Head First Design Patterns",
+      "author": "Eric Freeman, Elisabeth Robson",
+      "year": 2004,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 2,
+      "line": "D",
+      "combinations": [],
+      "from": "dive-into-design-patterns",
+      "personalNote": "Más amigable que GoF; recomienda la colección Head First en su conjunto, aunque duda del argumento neurocientífico de la serie.",
+      "synopsis": "Introducción visual y amigable a los patrones de diseño, de la serie Head First.",
+      "tags": [
+        "arquitectura",
+        "dagerbooks",
+        "elisabeth robson",
+        "eric freeman"
+      ]
+    },
+    {
+      "slug": "rest-fielding-dissertation",
+      "title": "Architectural Styles and the Design of Network-based Software Architectures",
+      "author": "Roy T. Fielding",
+      "year": 2000,
+      "format": "Paper",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 3,
+      "line": "D",
+      "combinations": [],
+      "from": "fundamentals-of-software-architecture",
+      "personalNote": "La señala como fuente canónica de REST y sugiere leerla en lugar de videos; explica conceptos del capítulo 5.",
+      "synopsis": "Tesis doctoral de Fielding que define el estilo arquitectónico REST como base de la web.",
+      "tags": [
+        "arquitectura",
+        "dagerbooks",
+        "roy t. fielding"
+      ]
+    },
+    {
+      "slug": "building-microservices",
+      "title": "Building Microservices",
+      "author": "Sam Newman",
+      "year": 2015,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 3,
+      "line": "D",
+      "combinations": [],
+      "from": "fundamentals-of-software-architecture",
+      "personalNote": "Lo recomienda como introducción a los problemas de arquitectura distribuida, con buenas explicaciones de contenedores.",
+      "synopsis": "Guía de Sam Newman para diseñar, desplegar y operar sistemas basados en microservicios.",
+      "tags": [
+        "arquitectura",
+        "dagerbooks",
+        "sam newman"
+      ]
+    },
+    {
+      "slug": "design-patterns-gof",
+      "title": "Design Patterns",
+      "author": "Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides",
+      "year": 1995,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 3,
+      "line": "D",
+      "combinations": [],
+      "from": "head-first-design-patterns",
+      "personalNote": "Lo menciona como el libro de GoF, sin más comentarios, dentro de su bloque de OOP.",
+      "synopsis": "El libro de la \"Banda de los Cuatro\" que cataloga 23 patrones de diseño orientado a objetos.",
+      "tags": [
+        "arquitectura",
+        "dagerbooks",
+        "erich gamma",
+        "john vlissides",
+        "ralph johnson",
+        "richard helm"
+      ],
+      "subtitleEs": "Patrones de diseño"
+    },
+    {
+      "slug": "designing-data-intensive-applications",
+      "title": "Designing Data-Intensive Applications",
+      "author": "Martin Kleppmann",
+      "year": 2017,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 3,
+      "line": "D",
+      "combinations": [
+        "C"
+      ],
+      "from": "fundamentals-of-software-architecture",
+      "personalNote": "Figura en sus notas como recomendación de arquitectura, pero no se encontró mención en las transcripciones revisadas.",
+      "synopsis": "Guía de Kleppmann sobre los principios de sistemas de datos: almacenamiento, replicación, particionado y procesamiento.",
+      "tags": [
+        "arquitectura",
+        "dagerbooks",
+        "martin kleppmann",
+        "sistemas"
+      ]
+    },
+    {
+      "slug": "domain-driven-design",
+      "title": "Domain-Driven Design",
+      "author": "Eric Evans",
+      "year": 2003,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 4,
+      "line": "D",
+      "combinations": [],
+      "from": "building-microservices",
+      "personalNote": "Lo recomienda \"de yapa\" al hablar de microservicios y Bounded Context (que atribuyó a Fowler).",
+      "synopsis": "Eric Evans introduce el diseño guiado por el dominio: lenguaje ubicuo, bounded contexts y modelado estratégico.",
+      "tags": [
+        "arquitectura",
+        "dagerbooks",
+        "eric evans"
+      ]
+    },
+    {
       "slug": "burocracia",
       "title": "Burocracia",
       "subtitleEs": "Bureaucracy",
@@ -839,8 +1008,10 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 1,
-      "line": "D",
-      "combinations": [],
+      "line": "E",
+      "combinations": [
+        "G"
+      ],
       "from": "the-last-question",
       "personalNote": "Lectura directa y concisa para distinguir la gestión orientada a ganancias de la gestión burocrática por reglas, sin quedarse solo en quejas contra el trámite.",
       "synopsis": "Escrito en 1944, Ludwig von Mises contrasta dos métodos de administración: el de la empresa privada guiada por pérdidas y ganancias, y el de la oficina pública regida por presupuestos y normas.",
@@ -866,7 +1037,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 1,
-      "line": "D",
+      "line": "E",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Cita el argumento del vidrio roto de Bastiat contra la redistribución, que también aparece en Hazlitt.",
@@ -887,7 +1058,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 1,
-      "line": "D",
+      "line": "E",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo llama \"hermoso libro tan iluminador\" y remite al capítulo de los fabricantes de velas.",
@@ -908,7 +1079,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 1,
-      "line": "D",
+      "line": "E",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo recomienda como lectura básica de economía y lo cita seguido, sobre todo la idea de la ventana rota; en un video anterior había dicho que le gusta aunque \"no tanto\".",
@@ -931,9 +1102,9 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 1,
-      "line": "D",
+      "line": "E",
       "combinations": [
-        "F"
+        "G"
       ],
       "from": "the-last-question",
       "personalNote": "Pendiente para leer un caso real de desarrollo económico y construcción de Estado contado en primera persona por quien lideró la transformación de Singapur.",
@@ -961,7 +1132,7 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 1,
-      "line": "D",
+      "line": "E",
       "combinations": [
         "C"
       ],
@@ -987,9 +1158,9 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 1,
-      "line": "D",
+      "line": "E",
       "combinations": [
-        "H"
+        "J"
       ],
       "from": "burocracia",
       "personalNote": "Síntesis clara de los principios de la Escuela Austríaca comparados punto por punto con el enfoque neoclásico.",
@@ -998,33 +1169,6 @@
         "huerta de soto",
         "escuela austriaca",
         "funcion empresarial",
-        "economia"
-      ]
-    },
-    {
-      "slug": "la-loi",
-      "title": "La Loi",
-      "subtitleEs": "La ley",
-      "author": "Frédéric Bastiat",
-      "year": 1850,
-      "format": "Ensayo",
-      "pages": 80,
-      "status": "por-leer",
-      "tier": "por-leer",
-      "zone": 1,
-      "line": "D",
-      "combinations": [
-        "E"
-      ],
-      "from": "economic-sophisms",
-      "personalNote": "Panfleto clásico de Bastiat sobre los límites de la ley, la propiedad y el concepto de expolio legal.",
-      "synopsis": "Publicado en 1850, Frédéric Bastiat argumenta que la ley debería proteger la vida, la libertad y la propiedad en lugar de convertirse en un instrumento de redistribución forzada.",
-      "tags": [
-        "bastiat",
-        "la ley",
-        "la loi",
-        "liberalismo",
-        "filosofia politica",
         "economia"
       ]
     },
@@ -1040,10 +1184,10 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 1,
-      "line": "D",
+      "line": "E",
       "combinations": [
-        "E",
-        "F"
+        "F",
+        "G"
       ],
       "from": "the-last-question",
       "personalNote": "Punto de partida de esta biblioteca. Base clásica para entender la división del trabajo, el intercambio y por qué el origen de la riqueza depende de instituciones y mercados.",
@@ -1062,35 +1206,6 @@
       ]
     },
     {
-      "slug": "communist-manifesto",
-      "title": "Manifest der Kommunistischen Partei",
-      "author": "Karl Marx, Friedrich Engels",
-      "year": 1848,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "curioso",
-      "zone": 1,
-      "line": "D",
-      "combinations": [
-        "F"
-      ],
-      "from": "the-last-question",
-      "personalNote": "Dato biográfico de cuándo lo leyó.",
-      "synopsis": "Texto fundacional del comunismo.",
-      "tags": [
-        "dagerbooks",
-        "economia",
-        "friedrich engels",
-        "historia",
-        "karl marx"
-      ],
-      "subtitleEs": "Manifiesto comunista",
-      "walkGap": {
-        "kind": "long",
-        "note": "Engels discute con Dühring dando por sabida la dialéctica; conviene llegar con la base."
-      }
-    },
-    {
       "slug": "money-galbraith",
       "title": "Money: Whence It Came, Where It Went",
       "author": "John Kenneth Galbraith",
@@ -1099,9 +1214,9 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 1,
-      "line": "D",
+      "line": "E",
       "combinations": [
-        "F"
+        "G"
       ],
       "from": "the-last-question",
       "personalNote": "Lo recomienda mucho cuando en un debate sale si la moneda nace con el Estado: «muy lindo libro sobre la historia del dinero», lleno de ejemplos, y con una de las explicaciones más claras de cómo los bancos crean dinero.",
@@ -1119,26 +1234,6 @@
       }
     },
     {
-      "slug": "parasitos-mentales",
-      "title": "Parásitos mentales",
-      "author": "Axel Kaiser",
-      "year": 2023,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "curioso",
-      "zone": 1,
-      "line": "D",
-      "combinations": [],
-      "from": "the-last-question",
-      "personalNote": "Lo empezó a leer y lo resume (memética y siete ideas parasitarias); defiende que el video que reacciona no ataca sus argumentos.",
-      "synopsis": "Ensayo de Axel Kaiser que repasa ideas que, según él, se propagan como parásitos y dañan las sociedades libres.",
-      "tags": [
-        "axel kaiser",
-        "dagerbooks",
-        "economia"
-      ]
-    },
-    {
       "slug": "mankiw-principles-of-economics",
       "title": "Principles of Economics",
       "author": "N. Gregory Mankiw",
@@ -1147,7 +1242,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 1,
-      "line": "D",
+      "line": "E",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo recomienda para quien quiere una noción básica de economía (\"leete Mankiw\"); antes había citado de memoria su ejemplo de bienes públicos.",
@@ -1168,7 +1263,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 1,
-      "line": "D",
+      "line": "E",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Dice que suscribe la idea, pero no manda a leerlo.",
@@ -1191,9 +1286,9 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 1,
-      "line": "D",
+      "line": "E",
       "combinations": [
-        "F"
+        "G"
       ],
       "from": "burocracia",
       "personalNote": "Introducción directa de Rothbard al origen del dinero, el patrón oro, la banca central y la inflación.",
@@ -1215,7 +1310,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "D",
+      "line": "E",
       "combinations": [],
       "from": "mankiw-principles-of-economics",
       "personalNote": "Explica la ley de Malthus (1798) y después la califica de suposición.",
@@ -1228,26 +1323,6 @@
       "subtitleEs": "Ensayo sobre el principio de la población"
     },
     {
-      "slug": "chaos-theory",
-      "title": "Chaos Theory",
-      "author": "Robert P. Murphy",
-      "year": 2002,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 2,
-      "line": "D",
-      "combinations": [],
-      "from": "economics-in-one-lesson",
-      "personalNote": "Recomienda el texto por interesante y breve aunque aclara que el anarquismo todavía no lo convenció.",
-      "synopsis": "Dos ensayos breves (\"Private Law\" y \"Private Defense\") sobre cómo funcionaría un mercado anarcocapitalista de justicia y defensa.",
-      "tags": [
-        "dagerbooks",
-        "economia",
-        "robert p. murphy"
-      ]
-    },
-    {
       "slug": "kobra-effekt",
       "title": "Der Kobra-Effekt",
       "author": "Horst Siebert",
@@ -1256,7 +1331,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 2,
-      "line": "D",
+      "line": "E",
       "combinations": [],
       "from": "mankiw-principles-of-economics",
       "personalNote": "Mirando el mapa en stream dice que le encantó; antes lo había nombrado al leer un artículo sobre el efecto cobra.",
@@ -1269,31 +1344,6 @@
       "subtitleEs": "El efecto cobra"
     },
     {
-      "slug": "for-a-new-liberty",
-      "title": "For a New Liberty",
-      "subtitleEs": "Hacia una nueva libertad: el manifiesto libertario",
-      "author": "Murray N. Rothbard",
-      "year": 1973,
-      "format": "Libro",
-      "pages": 416,
-      "status": "por-leer",
-      "tier": "por-leer",
-      "zone": 2,
-      "line": "D",
-      "combinations": [
-        "E"
-      ],
-      "from": "our-enemy-the-state",
-      "personalNote": "Exposición sistemática del ideario libertario moderno aplicada a derechos de propiedad, educación, moneda, justicia y defensa.",
-      "synopsis": "Rothbard presenta los fundamentos del principio de no agresión y explora cómo funcionarían instituciones voluntarias y de mercado en áreas habitualmente monopolizadas por el Estado.",
-      "tags": [
-        "rothbard",
-        "libertarismo",
-        "filosofia politica",
-        "propiedad"
-      ]
-    },
-    {
       "slug": "forty-centuries-of-wage-and-price-controls",
       "title": "Forty Centuries of Wage and Price Controls: How Not to Fight Inflation",
       "subtitleEs": "Cuarenta siglos de controles de precios y salarios",
@@ -1304,9 +1354,9 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 2,
-      "line": "D",
+      "line": "E",
       "combinations": [
-        "F"
+        "G"
       ],
       "from": "economics-in-one-lesson",
       "personalNote": "Recorrido histórico de cuatro mil años mostrando qué pasó cada vez que los gobiernos intentaron frenar la inflación fijando precios.",
@@ -1328,7 +1378,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 2,
-      "line": "D",
+      "line": "E",
       "combinations": [],
       "from": "economics-in-one-lesson",
       "personalNote": "Le dice a su interlocutor que lo lea y lo cita seguido junto a Capitalismo y libertad, al que considera un libro algo más duro.",
@@ -1341,53 +1391,6 @@
       ]
     },
     {
-      "slug": "from-mutual-aid-to-the-welfare-state",
-      "title": "From Mutual Aid to the Welfare State",
-      "author": "David T. Beito",
-      "year": 2000,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "imperdible",
-      "zone": 2,
-      "line": "D",
-      "combinations": [
-        "F"
-      ],
-      "from": "economics-in-one-lesson",
-      "personalNote": "Lo terminó de leer hace poco, se lo regaló Juli, y lo recomienda en stream; le fascina el caso de la \"lodge practice\", médicos contratados por sociedades de ayuda mutua.",
-      "synopsis": "Historia de las sociedades fraternales de ayuda mutua en Estados Unidos entre 1890 y 1967, y de cómo el estado de bienestar las desplazó.",
-      "tags": [
-        "dagerbooks",
-        "david t. beito",
-        "economia",
-        "historia"
-      ]
-    },
-    {
-      "slug": "imperialism-highest-stage",
-      "title": "Imperialism, the Highest Stage of Capitalism",
-      "author": "Vladimir I. Lenin",
-      "year": 1917,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "curioso",
-      "zone": 2,
-      "line": "D",
-      "combinations": [
-        "F"
-      ],
-      "from": "communist-manifesto",
-      "personalNote": "Dato biográfico: el primer libro de política que leyó en su juventud socialista.",
-      "synopsis": "Lenin analiza el imperialismo como fase del capitalismo.",
-      "tags": [
-        "dagerbooks",
-        "economia",
-        "historia",
-        "vladimir i. lenin"
-      ],
-      "subtitleEs": "El imperialismo, fase superior del capitalismo"
-    },
-    {
       "slug": "in-defense-of-deflation",
       "title": "In Defense of Deflation",
       "subtitleEs": "En defensa de la deflación",
@@ -1398,7 +1401,7 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 2,
-      "line": "D",
+      "line": "E",
       "combinations": [],
       "from": "what-has-government-done-to-our-money",
       "personalNote": "Análisis austríaco que desarma el miedo automático a la caída de precios y distingue entre deflación de crecimiento y contracción crediticia.",
@@ -1408,76 +1411,6 @@
         "deflacion",
         "teoria monetaria",
         "escuela austriaca"
-      ]
-    },
-    {
-      "slug": "marxism-unmasked",
-      "title": "Marxism Unmasked: From Delusion to Destruction",
-      "author": "Ludwig von Mises",
-      "year": 2006,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "curioso",
-      "zone": 2,
-      "line": "D",
-      "combinations": [],
-      "from": "communist-manifesto",
-      "personalNote": "Libro antimarxista que le han recomendado; dice que si querés entender a Marx hay que leer a Marx.",
-      "synopsis": "Conferencias de Ludwig von Mises que critican el marxismo desde la economía austríaca.",
-      "tags": [
-        "dagerbooks",
-        "economia",
-        "ludwig von mises"
-      ],
-      "subtitleEs": "El marxismo desenmascarado"
-    },
-    {
-      "slug": "on-liberty",
-      "title": "On Liberty",
-      "author": "John Stuart Mill",
-      "year": 1859,
-      "format": "Ensayo",
-      "status": "recomendado",
-      "tier": "imperdible",
-      "zone": 2,
-      "line": "D",
-      "combinations": [
-        "E"
-      ],
-      "from": "parasitos-mentales",
-      "personalNote": "Reaccionando a un video sobre liberalismo, lo marca como lectura muy importante y muy interesante para quien quiera estudiar liberalismo.",
-      "synopsis": "Ensayo de Mill que defiende la libertad individual frente al Estado y a la presión social, con el principio del daño como único límite legítimo.",
-      "tags": [
-        "dagerbooks",
-        "economia",
-        "filosofia",
-        "john stuart mill"
-      ],
-      "subtitleEs": "Sobre la libertad"
-    },
-    {
-      "slug": "our-enemy-the-state",
-      "title": "Our Enemy, the State",
-      "subtitleEs": "Nuestro enemigo, el Estado",
-      "author": "Albert Jay Nock",
-      "year": 1935,
-      "format": "Libro",
-      "pages": 128,
-      "status": "por-leer",
-      "tier": "por-leer",
-      "zone": 2,
-      "line": "D",
-      "combinations": [
-        "F"
-      ],
-      "from": "la-loi",
-      "personalNote": "Ensayo político clásico que separa el poder social del poder estatal y analiza la expansión del Estado en Estados Unidos.",
-      "synopsis": "Publicado durante el New Deal, Albert Jay Nock distingue entre gobierno limitado y Estado como aparato de extracción, trazando su crecimiento histórico a expensas de la sociedad civil.",
-      "tags": [
-        "albert jay nock",
-        "estado",
-        "filosofia politica",
-        "liberalismo"
       ]
     },
     {
@@ -1492,7 +1425,7 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 2,
-      "line": "D",
+      "line": "E",
       "combinations": [],
       "from": "burocracia",
       "personalNote": "En la lista para leer como paso intermedio antes de encarar Human Action. Recoge las seis conferencias que Mises dio en Buenos Aires en 1959.",
@@ -1519,7 +1452,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "D",
+      "line": "E",
       "combinations": [],
       "from": "economics-in-one-lesson",
       "personalNote": "La pregunta viene del entrevistador; Dager solo asiente.",
@@ -1542,10 +1475,10 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 2,
-      "line": "D",
+      "line": "E",
       "combinations": [
-        "E",
-        "F"
+        "F",
+        "G"
       ],
       "from": "the-use-of-knowledge-in-society",
       "personalNote": "Última gran obra de Hayek sobre evolución cultural, orden extenso y los límites del constructivismo racionalista.",
@@ -1559,26 +1492,6 @@
       ]
     },
     {
-      "slug": "quest-for-cosmic-justice",
-      "title": "The Quest for Cosmic Justice",
-      "author": "Thomas Sowell",
-      "year": 1999,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 2,
-      "line": "D",
-      "combinations": [],
-      "from": "economics-in-one-lesson",
-      "personalNote": "Lo usa para argumentar contra corregir desigualdades de cuna y dice que Sowell lo articula muy bien.",
-      "synopsis": "Crítica de Sowell a la idea de corregir mediante el Estado todas las desigualdades de cuna o de azar, a la que llama justicia cósmica.",
-      "tags": [
-        "dagerbooks",
-        "economia",
-        "thomas sowell"
-      ]
-    },
-    {
       "slug": "the-road-to-serfdom",
       "title": "The Road to Serfdom",
       "author": "Friedrich A. Hayek",
@@ -1587,8 +1500,10 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "D",
-      "combinations": [],
+      "line": "E",
+      "combinations": [
+        "G"
+      ],
       "from": "economics-in-one-lesson",
       "personalNote": "Aparece entre las lecturas sugeridas de un test político; lo nombra y no recuerda si lo leyó.",
       "synopsis": "Hayek advierte que la planificación económica centralizada lleva, paso a paso, a la pérdida de las libertades políticas.",
@@ -1600,29 +1515,6 @@
       "subtitleEs": "Camino de servidumbre"
     },
     {
-      "slug": "the-struggle-for-liberty",
-      "title": "The Struggle for Liberty",
-      "author": "Ralph Raico",
-      "year": 2004,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 2,
-      "line": "D",
-      "combinations": [
-        "F"
-      ],
-      "from": "economic-sophisms",
-      "personalNote": "Es su \"libro de la semana\" en un stream: una historia liberal del liberalismo, con simpatías austríacas, que estaba leyendo en ese momento.",
-      "synopsis": "Serie de diez conferencias de Ralph Raico (2004, Mises Institute) sobre la historia del liberalismo clásico; en 2025 se publicó como libro editado por Ryan McMaken.",
-      "tags": [
-        "dagerbooks",
-        "economia",
-        "historia",
-        "ralph raico"
-      ]
-    },
-    {
       "slug": "the-use-of-knowledge-in-society",
       "title": "The Use of Knowledge in Society",
       "author": "Friedrich A. Hayek",
@@ -1631,7 +1523,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 2,
-      "line": "D",
+      "line": "E",
       "combinations": [
         "C"
       ],
@@ -1647,99 +1539,6 @@
       "subtitleEs": "El uso del conocimiento en la sociedad"
     },
     {
-      "slug": "the-virtue-of-selfishness",
-      "title": "The Virtue of Selfishness",
-      "author": "Ayn Rand",
-      "year": 1964,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "curioso",
-      "zone": 2,
-      "line": "D",
-      "combinations": [
-        "E"
-      ],
-      "from": "parasitos-mentales",
-      "personalNote": "Un integrante del chat se lo recomendó; no dice haberlo leído.",
-      "synopsis": "Ensayos de Rand que defienden el egoísmo racional como base ética.",
-      "tags": [
-        "ayn rand",
-        "dagerbooks",
-        "economia",
-        "filosofia"
-      ],
-      "subtitleEs": "La virtud del egoísmo"
-    },
-    {
-      "slug": "the-voluntary-city",
-      "title": "The Voluntary City",
-      "author": "David T. Beito, Peter Gordon, Alexander Tabarrok",
-      "year": 2002,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "curioso",
-      "zone": 2,
-      "line": "D",
-      "combinations": [
-        "F"
-      ],
-      "from": "mankiw-principles-of-economics",
-      "personalNote": "Lo está empezando a leer y lo trae a cuento con un plan de privatización municipal: lo presenta como un libro de casos y repasa su primer planteo, que el Estado es ineficiente porque no tiene la información local. Coincide en que muchas cosas de la convivencia entre vecinos se pueden resolver de forma privada y espontánea.",
-      "synopsis": "Compilación de estudios sobre servicios urbanos que suelen asignarse al Estado o al municipio y que, en casos históricos y actuales, resolvieron privados y la organización voluntaria de los vecinos.",
-      "tags": [
-        "alexander tabarrok",
-        "dagerbooks",
-        "david t. beito",
-        "economia",
-        "historia",
-        "peter gordon"
-      ]
-    },
-    {
-      "slug": "theses-on-feuerbach",
-      "title": "Thesen über Feuerbach",
-      "author": "Karl Marx",
-      "year": 1845,
-      "format": "Ensayo",
-      "status": "recomendado",
-      "tier": "curioso",
-      "zone": 2,
-      "line": "D",
-      "combinations": [
-        "E"
-      ],
-      "from": "communist-manifesto",
-      "personalNote": "Cita la tesis 11 sobre Feuerbach de pasada, con ironía.",
-      "synopsis": "Once breves tesis de Karl Marx que critican el materialismo de Feuerbach; la última dice que hay que transformar el mundo.",
-      "tags": [
-        "dagerbooks",
-        "economia",
-        "filosofia",
-        "karl marx"
-      ],
-      "subtitleEs": "Tesis sobre Feuerbach"
-    },
-    {
-      "slug": "anti-duhring",
-      "title": "Anti-Dühring",
-      "author": "Friedrich Engels",
-      "year": 1878,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 3,
-      "line": "D",
-      "combinations": [],
-      "from": "theses-on-feuerbach",
-      "personalNote": "Le sugiere a un interlocutor que, para entender a Marx, lea textos de Engels como este, que escribía más ameno que Marx.",
-      "synopsis": "Obra de Engels que polemiza con Eugen Dühring y expone en forma sistemática la filosofía, la economía política y el socialismo marxistas.",
-      "tags": [
-        "dagerbooks",
-        "economia",
-        "friedrich engels"
-      ]
-    },
-    {
       "slug": "analisis-cuantitativo-de-bonos",
       "title": "Análisis cuantitativo de bonos",
       "author": "Guillermo L. Dumrauf",
@@ -1750,7 +1549,7 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 3,
-      "line": "D",
+      "line": "E",
       "combinations": [],
       "from": "from-third-world-to-first",
       "walkGap": {
@@ -1782,8 +1581,10 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 3,
-      "line": "D",
-      "combinations": [],
+      "line": "E",
+      "combinations": [
+        "G"
+      ],
       "from": "free-to-choose",
       "personalNote": "Lo llama probablemente su libro favorito de Milton Friedman y lo recomienda encarecidamente; lo cita seguido, en particular el prólogo.",
       "synopsis": "Friedman defiende el capitalismo competitivo como condición de la libertad política.",
@@ -1792,51 +1593,6 @@
         "economia",
         "milton friedman"
       ]
-    },
-    {
-      "slug": "democracy-the-god-that-failed",
-      "title": "Democracy: The God That Failed",
-      "author": "Hans-Hermann Hoppe",
-      "year": 2001,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 3,
-      "line": "D",
-      "combinations": [],
-      "from": "chaos-theory",
-      "personalNote": "Lo recomienda como libro interesante pero muy extremista, con argumentos que no le fascinan.",
-      "synopsis": "Hoppe critica la democracia y defiende una alternativa libertaria de orden privado.",
-      "tags": [
-        "dagerbooks",
-        "economia",
-        "hans-hermann hoppe"
-      ],
-      "subtitleEs": "Democracia: el dios que fracasó"
-    },
-    {
-      "slug": "der-begriff-des-politischen",
-      "title": "Der Begriff des Politischen",
-      "author": "Carl Schmitt",
-      "year": 1932,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "curioso",
-      "zone": 3,
-      "line": "D",
-      "combinations": [
-        "E"
-      ],
-      "from": "on-liberty",
-      "personalNote": "Cita del video que reacciona; comenta que Schmitt es ideólogo del nazismo y que le da algo de razón sobre la distinción amigo/enemigo.",
-      "synopsis": "Carl Schmitt define lo político por la distinción entre amigo y enemigo.",
-      "tags": [
-        "carl schmitt",
-        "dagerbooks",
-        "economia",
-        "filosofia"
-      ],
-      "subtitleEs": "El concepto de lo político"
     },
     {
       "slug": "economic-theory-becker",
@@ -1849,7 +1605,7 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 3,
-      "line": "D",
+      "line": "E",
       "combinations": [
         "B"
       ],
@@ -1873,7 +1629,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 3,
-      "line": "D",
+      "line": "E",
       "combinations": [],
       "from": "kobra-effekt",
       "personalNote": "Lo cita como el libro donde Mises describe cómo un poquito de Estado obliga a más Estado.",
@@ -1886,75 +1642,6 @@
       "subtitleEs": "Intervencionismo: un análisis económico"
     },
     {
-      "slug": "huemer-wealth-redistribution",
-      "title": "Is Wealth Redistribution a Rights Violation?",
-      "author": "Michael Huemer",
-      "year": 2017,
-      "format": "Ensayo",
-      "status": "recomendado",
-      "tier": "imperdible",
-      "zone": 3,
-      "line": "D",
-      "combinations": [],
-      "from": "quest-for-cosmic-justice",
-      "personalNote": "Abre un video diciendo que quiere recomendar este ensayo sobre redistribución del ingreso y derechos de propiedad.",
-      "synopsis": "Ensayo en el que Huemer sostiene que la redistribución de la riqueza mediante impuestos viola derechos de propiedad.",
-      "tags": [
-        "dagerbooks",
-        "economia",
-        "michael huemer"
-      ]
-    },
-    {
-      "slug": "leviathan",
-      "title": "Leviathan",
-      "author": "Thomas Hobbes",
-      "year": 1651,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "curioso",
-      "zone": 3,
-      "line": "D",
-      "combinations": [
-        "E"
-      ],
-      "from": "chaos-theory",
-      "personalNote": "Dice que prefiere el \"estado brutal hobbesiano\" como premisa de dónde arranca la humanidad; lo usa como referencia, sin recomendarlo.",
-      "synopsis": "Tratado de Hobbes sobre el estado de naturaleza, el contrato social y la soberanía absoluta como salida a la guerra de todos contra todos.",
-      "tags": [
-        "dagerbooks",
-        "economia",
-        "filosofia",
-        "thomas hobbes"
-      ],
-      "subtitleEs": "Leviatán",
-      "walkGap": {
-        "kind": "long",
-        "note": "Hobbes da la soberanía, pero Agamben suma a Foucault y a Schmitt."
-      }
-    },
-    {
-      "slug": "limitarianism",
-      "title": "Limitarianism: The Case Against Extreme Wealth",
-      "author": "Ingrid Robeyns",
-      "year": 2024,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "curioso",
-      "zone": 3,
-      "line": "D",
-      "combinations": [],
-      "from": "quest-for-cosmic-justice",
-      "personalNote": "Leyó dos capítulos; encuentra interesante la idea pero la critica (límite legal de 10M, problemas de implementación e incentivos).",
-      "synopsis": "Ingrid Robeyns propone fijar un límite máximo a la riqueza individual por razones de justicia y democracia.",
-      "tags": [
-        "dagerbooks",
-        "economia",
-        "ingrid robeyns"
-      ],
-      "subtitleEs": "Limitarismo"
-    },
-    {
       "slug": "monopoly-and-competition",
       "title": "Monopoly and Competition (ch. 10 of Man, Economy, and State)",
       "subtitleEs": "Monopolio y competencia",
@@ -1965,7 +1652,7 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 3,
-      "line": "D",
+      "line": "E",
       "combinations": [],
       "from": "la-escuela-austriaca-mercado-y-creatividad-empresarial",
       "personalNote": "Capítulo clave de Man, Economy, and State donde Rothbard critica la teoría neoclásica de la competencia perfecta y redefine el monopolio.",
@@ -1988,9 +1675,9 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 3,
-      "line": "D",
+      "line": "E",
       "combinations": [
-        "E"
+        "F"
       ],
       "from": "the-fatal-conceit",
       "personalNote": "Tratado centrado en el debate del cálculo económico y por qué la coacción estatal bloquea la creación de información empresarial.",
@@ -2004,32 +1691,6 @@
       ]
     },
     {
-      "slug": "the-ethics-of-liberty",
-      "title": "The Ethics of Liberty",
-      "subtitleEs": "La ética de la libertad",
-      "author": "Murray N. Rothbard",
-      "year": 1982,
-      "format": "Libro",
-      "pages": 368,
-      "status": "por-leer",
-      "tier": "por-leer",
-      "zone": 3,
-      "line": "D",
-      "combinations": [
-        "E"
-      ],
-      "from": "for-a-new-liberty",
-      "personalNote": "Tratado de filosofía política y derecho natural de Rothbard que fundamenta la propiedad, los contratos y la teoría de la pena.",
-      "synopsis": "Partiendo de la tradición iusnaturalista y de la autopropiedad, Rothbard construye una teoría sistemática de la justicia, los derechos individuales y las relaciones entre ciudadanos y Estado.",
-      "tags": [
-        "rothbard",
-        "etica",
-        "derecho natural",
-        "libertad",
-        "filosofia politica"
-      ]
-    },
-    {
       "slug": "the-general-theory",
       "title": "The General Theory of Employment, Interest and Money",
       "author": "John Maynard Keynes",
@@ -2038,7 +1699,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 3,
-      "line": "D",
+      "line": "E",
       "combinations": [],
       "from": "mankiw-principles-of-economics",
       "personalNote": "Lo leyó de adolescente y entendió muy poco.",
@@ -2060,9 +1721,9 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 3,
-      "line": "D",
+      "line": "E",
       "combinations": [
-        "F"
+        "G"
       ],
       "from": "what-has-government-done-to-our-money",
       "personalNote": "Desarrollo en profundidad de la banca de reserva fraccionaria, la creación de dinero bancario y la historia de los bancos centrales.",
@@ -2076,30 +1737,6 @@
       ]
     },
     {
-      "slug": "two-concepts-of-liberty",
-      "title": "Two Concepts of Liberty",
-      "author": "Isaiah Berlin",
-      "year": 1958,
-      "format": "Ensayo",
-      "status": "recomendado",
-      "tier": "curioso",
-      "zone": 3,
-      "line": "D",
-      "combinations": [
-        "E"
-      ],
-      "from": "on-liberty",
-      "personalNote": "Lo cita como fuente y elogia su lucidez, sin pedir que lo lean.",
-      "synopsis": "Ensayo que distingue libertad negativa y positiva.",
-      "tags": [
-        "dagerbooks",
-        "economia",
-        "filosofia",
-        "isaiah berlin"
-      ],
-      "subtitleEs": "Dos conceptos de libertad"
-    },
-    {
       "slug": "advanced-macroeconomics-an-easy-guide",
       "title": "Advanced Macroeconomics: An Easy Guide",
       "subtitleEs": "Macroeconomía avanzada: una guía accesible",
@@ -2110,7 +1747,7 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 4,
-      "line": "D",
+      "line": "E",
       "combinations": [
         "B"
       ],
@@ -2139,9 +1776,11 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 4,
-      "line": "D",
-      "combinations": [],
-      "from": "anti-duhring",
+      "line": "E",
+      "combinations": [
+        "G"
+      ],
+      "from": "mankiw-principles-of-economics",
       "personalNote": "Cita el segundo tomo (discusión sobre Ricardo) de pasada.",
       "synopsis": "Análisis crítico del capitalismo y su economía política.",
       "tags": [
@@ -2161,9 +1800,9 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 4,
-      "line": "D",
+      "line": "E",
       "combinations": [
-        "F"
+        "G"
       ],
       "from": "the-mystery-of-banking",
       "walkGap": {
@@ -2192,9 +1831,9 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 4,
-      "line": "D",
+      "line": "E",
       "combinations": [
-        "E"
+        "F"
       ],
       "from": "six-lessons",
       "walkGap": {
@@ -2225,7 +1864,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 1,
-      "line": "E",
+      "line": "F",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo recomienda porque es corto, autocontenido y sencillo: se lee en una tarde.",
@@ -2246,7 +1885,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 1,
-      "line": "E",
+      "line": "F",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Dice que es buena lectura \"pero hasta ahí\" y le aburre bastante, aunque lo incluye en su bibliografía de estoicismo (recomienda la edición de Gredos).",
@@ -2266,7 +1905,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 1,
-      "line": "E",
+      "line": "F",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Texto corto y \"realmente recomendable\"; sugiere leerlo primero en su bibliografía estoica.",
@@ -2286,7 +1925,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 1,
-      "line": "E",
+      "line": "F",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo recomienda como la mejor opción para quien no está acostumbrado a leer filosofía; identificación del título dudosa.",
@@ -2306,9 +1945,9 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "E",
+      "line": "F",
       "combinations": [
-        "D"
+        "E"
       ],
       "from": "discourse-on-method",
       "personalNote": "Cita la Carta sobre la tolerancia y el Ensayo sobre el entendimiento humano como base de su liberalismo.",
@@ -2332,7 +1971,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 2,
-      "line": "E",
+      "line": "F",
       "combinations": [
         "L"
       ],
@@ -2360,7 +1999,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "E",
+      "line": "F",
       "combinations": [],
       "from": "meditations",
       "personalNote": "Anécdota de Ambrosio leyendo en silencio.",
@@ -2381,7 +2020,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 2,
-      "line": "E",
+      "line": "F",
       "combinations": [],
       "from": "meditations",
       "personalNote": "Dice que no es fácil de leer pero es interesante y buen candidato para estoicismo práctico; recomienda las ediciones de Gredos.",
@@ -2402,7 +2041,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "E",
+      "line": "F",
       "combinations": [],
       "from": "stoicism-a-very-short-introduction",
       "personalNote": "Cita de memoria el ejemplo del médico juzgado por niños sin recordar el diálogo.",
@@ -2426,7 +2065,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 2,
-      "line": "E",
+      "line": "F",
       "combinations": [],
       "from": "stoicism-a-very-short-introduction",
       "personalNote": "Texto muy corto que sugiere leer acompañado de comentario, para entender sus implicancias filosóficas.",
@@ -2446,7 +2085,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 2,
-      "line": "E",
+      "line": "F",
       "combinations": [],
       "from": "on-the-shortness-of-life",
       "personalNote": "Resalta su erudición y buena síntesis del estoicismo; lo ubica entre los mejores textos de Séneca.",
@@ -2466,9 +2105,9 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 2,
-      "line": "E",
+      "line": "F",
       "combinations": [
-        "F"
+        "G"
       ],
       "from": "stoicism-a-very-short-introduction",
       "personalNote": "Sugiere leer solo las secciones sobre los estoicos.",
@@ -2490,7 +2129,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "E",
+      "line": "F",
       "combinations": [],
       "from": "discourse-on-method",
       "personalNote": "Las cita junto al Discurso del método para explicar el genio maligno y el cogito.",
@@ -2511,7 +2150,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 3,
-      "line": "E",
+      "line": "F",
       "combinations": [],
       "from": "hymn-of-cleanthes",
       "personalNote": "Admite que no lo mencionó antes; dice que es muy bueno y con elevada discusión sobre estoicismo y epicureísmo.",
@@ -2532,7 +2171,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 3,
-      "line": "E",
+      "line": "F",
       "combinations": [],
       "from": "confessions-augustine",
       "personalNote": "Usa la idea del dios omnibenevolente castrado e inútil, tanto en su video del Dr. Manhattan como en el de la meritocracia.",
@@ -2553,7 +2192,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 3,
-      "line": "E",
+      "line": "F",
       "combinations": [],
       "from": "gorgias",
       "personalNote": "Comparación de pasada con el estoicismo.",
@@ -2574,7 +2213,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 3,
-      "line": "E",
+      "line": "F",
       "combinations": [],
       "from": "gorgias",
       "personalNote": "Lo cita varias veces como referencia (rey filósofo) en contra del voto calificado; no lo recomienda.",
@@ -2595,7 +2234,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 3,
-      "line": "E",
+      "line": "F",
       "combinations": [],
       "from": "gorgias",
       "personalNote": "Lo llama excelente y una revisión muy interesante del utilitarismo.",
@@ -2616,9 +2255,9 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 4,
-      "line": "E",
+      "line": "F",
       "combinations": [
-        "F"
+        "G"
       ],
       "from": "der-begriff-des-politischen",
       "personalNote": "Usa la categoría como marco filosófico en un video ensayo; no la recomienda.",
@@ -2644,7 +2283,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 4,
-      "line": "E",
+      "line": "F",
       "combinations": [],
       "from": "meditations-on-first-philosophy",
       "personalNote": "Dice que es magnífica pero que jamás la recomendaría a quien se inicia en filosofía.",
@@ -2669,9 +2308,9 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 4,
-      "line": "E",
+      "line": "F",
       "combinations": [
-        "D"
+        "E"
       ],
       "from": "the-republic",
       "personalNote": "Dice que Robeyns cita Las leyes de Platón y comenta que es posterior a La República.",
@@ -2693,7 +2332,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 4,
-      "line": "E",
+      "line": "F",
       "combinations": [],
       "from": "de-finibus",
       "personalNote": "Lo llama brillante, clásico y denso; se consigue en español y conviene leerlo entero.",
@@ -2715,7 +2354,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 1,
-      "line": "F",
+      "line": "G",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Le encantó el tomo 2 y siempre le pareció un excelente libro, aunque admite que Lanata es polémico.",
@@ -2735,7 +2374,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 1,
-      "line": "F",
+      "line": "G",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Es su elección principal: si tuviera que recomendar un libro de historia argentina, sería este.",
@@ -2747,6 +2386,34 @@
       ]
     },
     {
+      "slug": "la-loi",
+      "title": "La Loi",
+      "subtitleEs": "La ley",
+      "author": "Frédéric Bastiat",
+      "year": 1850,
+      "format": "Ensayo",
+      "pages": 80,
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 1,
+      "line": "G",
+      "combinations": [
+        "F",
+        "E"
+      ],
+      "from": "the-last-question",
+      "personalNote": "Panfleto clásico de Bastiat sobre los límites de la ley, la propiedad y el concepto de expolio legal.",
+      "synopsis": "Publicado en 1850, Frédéric Bastiat argumenta que la ley debería proteger la vida, la libertad y la propiedad en lugar de convertirse en un instrumento de redistribución forzada.",
+      "tags": [
+        "bastiat",
+        "la ley",
+        "la loi",
+        "liberalismo",
+        "filosofia politica",
+        "economia"
+      ]
+    },
+    {
       "slug": "basic-laws-of-human-stupidity",
       "title": "Le leggi fondamentali della stupidità umana",
       "author": "Carlo M. Cipolla",
@@ -2755,7 +2422,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 1,
-      "line": "F",
+      "line": "G",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Cita las dos primeras leyes de la estupidez y le dice directamente a la audiencia que lo lea.",
@@ -2768,6 +2435,57 @@
       "subtitleEs": "Las leyes fundamentales de la estupidez humana"
     },
     {
+      "slug": "communist-manifesto",
+      "title": "Manifest der Kommunistischen Partei",
+      "author": "Karl Marx, Friedrich Engels",
+      "year": 1848,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 1,
+      "line": "G",
+      "combinations": [
+        "E"
+      ],
+      "from": "the-last-question",
+      "personalNote": "Dato biográfico de cuándo lo leyó.",
+      "synopsis": "Texto fundacional del comunismo.",
+      "tags": [
+        "dagerbooks",
+        "economia",
+        "friedrich engels",
+        "historia",
+        "karl marx"
+      ],
+      "subtitleEs": "Manifiesto comunista",
+      "walkGap": {
+        "kind": "long",
+        "note": "Engels discute con Dühring dando por sabida la dialéctica; conviene llegar con la base."
+      }
+    },
+    {
+      "slug": "parasitos-mentales",
+      "title": "Parásitos mentales",
+      "author": "Axel Kaiser",
+      "year": 2023,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 1,
+      "line": "G",
+      "combinations": [
+        "E"
+      ],
+      "from": "the-last-question",
+      "personalNote": "Lo empezó a leer y lo resume (memética y siete ideas parasitarias); defiende que el video que reacciona no ataca sus argumentos.",
+      "synopsis": "Ensayo de Axel Kaiser que repasa ideas que, según él, se propagan como parásitos y dañan las sociedades libres.",
+      "tags": [
+        "axel kaiser",
+        "dagerbooks",
+        "economia"
+      ]
+    },
+    {
       "slug": "sapiens",
       "title": "Sapiens",
       "author": "Yuval Noah Harari",
@@ -2776,7 +2494,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 1,
-      "line": "F",
+      "line": "G",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo menciona de pasada: \"buen libro Sapiens, se los recomiendo\".",
@@ -2797,9 +2515,9 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 1,
-      "line": "F",
+      "line": "G",
       "combinations": [
-        "G"
+        "H"
       ],
       "from": "the-last-question",
       "personalNote": "Lo usa en sus videos sobre teorías conspirativas para citar a Brian Keeley y ejemplos de pensamiento conspirativo.",
@@ -2821,7 +2539,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 1,
-      "line": "F",
+      "line": "G",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Se lo dieron en la carrera de filosofía; lo llama \"librazo\", más general e histórico.",
@@ -2842,7 +2560,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 1,
-      "line": "F",
+      "line": "G",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo cita como el libro de 1929 que popularizó el zombi, contexto de White Zombie.",
@@ -2863,7 +2581,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 1,
-      "line": "F",
+      "line": "G",
       "combinations": [
         "C"
       ],
@@ -2886,7 +2604,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 2,
-      "line": "F",
+      "line": "G",
       "combinations": [],
       "from": "breve-historia-de-los-argentinos",
       "personalNote": "Uno de los dos que más le gustan: \"muy lindo libro de historia\".",
@@ -2898,6 +2616,28 @@
       ]
     },
     {
+      "slug": "chaos-theory",
+      "title": "Chaos Theory",
+      "author": "Robert P. Murphy",
+      "year": 2002,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 2,
+      "line": "G",
+      "combinations": [
+        "E"
+      ],
+      "from": "la-loi",
+      "personalNote": "Recomienda el texto por interesante y breve aunque aclara que el anarquismo todavía no lo convenció.",
+      "synopsis": "Dos ensayos breves (\"Private Law\" y \"Private Defense\") sobre cómo funcionaría un mercado anarcocapitalista de justicia y defensa.",
+      "tags": [
+        "dagerbooks",
+        "economia",
+        "robert p. murphy"
+      ]
+    },
+    {
       "slug": "el-45",
       "title": "El 45",
       "author": "Félix Luna",
@@ -2906,7 +2646,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 2,
-      "line": "F",
+      "line": "G",
       "combinations": [],
       "from": "breve-historia-de-los-argentinos",
       "personalNote": "Lo llama \"librazo\" sobre el origen del peronismo.",
@@ -2916,6 +2656,79 @@
         "félix luna",
         "historia"
       ]
+    },
+    {
+      "slug": "for-a-new-liberty",
+      "title": "For a New Liberty",
+      "subtitleEs": "Hacia una nueva libertad: el manifiesto libertario",
+      "author": "Murray N. Rothbard",
+      "year": 1973,
+      "format": "Libro",
+      "pages": 416,
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 2,
+      "line": "G",
+      "combinations": [
+        "F",
+        "E"
+      ],
+      "from": "our-enemy-the-state",
+      "personalNote": "Exposición sistemática del ideario libertario moderno aplicada a derechos de propiedad, educación, moneda, justicia y defensa.",
+      "synopsis": "Rothbard presenta los fundamentos del principio de no agresión y explora cómo funcionarían instituciones voluntarias y de mercado en áreas habitualmente monopolizadas por el Estado.",
+      "tags": [
+        "rothbard",
+        "libertarismo",
+        "filosofia politica",
+        "propiedad"
+      ]
+    },
+    {
+      "slug": "from-mutual-aid-to-the-welfare-state",
+      "title": "From Mutual Aid to the Welfare State",
+      "author": "David T. Beito",
+      "year": 2000,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 2,
+      "line": "G",
+      "combinations": [
+        "E"
+      ],
+      "from": "la-loi",
+      "personalNote": "Lo terminó de leer hace poco, se lo regaló Juli, y lo recomienda en stream; le fascina el caso de la \"lodge practice\", médicos contratados por sociedades de ayuda mutua.",
+      "synopsis": "Historia de las sociedades fraternales de ayuda mutua en Estados Unidos entre 1890 y 1967, y de cómo el estado de bienestar las desplazó.",
+      "tags": [
+        "dagerbooks",
+        "david t. beito",
+        "economia",
+        "historia"
+      ]
+    },
+    {
+      "slug": "imperialism-highest-stage",
+      "title": "Imperialism, the Highest Stage of Capitalism",
+      "author": "Vladimir I. Lenin",
+      "year": 1917,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 2,
+      "line": "G",
+      "combinations": [
+        "E"
+      ],
+      "from": "communist-manifesto",
+      "personalNote": "Dato biográfico: el primer libro de política que leyó en su juventud socialista.",
+      "synopsis": "Lenin analiza el imperialismo como fase del capitalismo.",
+      "tags": [
+        "dagerbooks",
+        "economia",
+        "historia",
+        "vladimir i. lenin"
+      ],
+      "subtitleEs": "El imperialismo, fase superior del capitalismo"
     },
     {
       "slug": "jerusalem-the-biography",
@@ -2928,9 +2741,9 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 2,
-      "line": "F",
+      "line": "G",
       "combinations": [
-        "E"
+        "F"
       ],
       "from": "the-greeks-kitto",
       "personalNote": "Biografía narrativa de tres mil años de historia de Jerusalén a través de imperios, religiones y conflictos.",
@@ -2954,10 +2767,10 @@
       "status": "por-leer",
       "tier": "por-leer",
       "zone": 2,
-      "line": "F",
+      "line": "G",
       "combinations": [
         "L",
-        "E"
+        "F"
       ],
       "from": "jerusalem-the-biography",
       "personalNote": "Ensayo a cuatro manos sobre cómo la continuidad cultural judía se transmitió sobre todo a través de textos, preguntas y lectura.",
@@ -2980,7 +2793,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 2,
-      "line": "F",
+      "line": "G",
       "combinations": [],
       "from": "breve-historia-de-los-argentinos",
       "personalNote": "Lo recomienda como lectura que \"te hace hervir la sangre\", aclarando que tiene sesgo.",
@@ -2992,6 +2805,29 @@
       ]
     },
     {
+      "slug": "marxism-unmasked",
+      "title": "Marxism Unmasked: From Delusion to Destruction",
+      "author": "Ludwig von Mises",
+      "year": 2006,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 2,
+      "line": "G",
+      "combinations": [
+        "E"
+      ],
+      "from": "communist-manifesto",
+      "personalNote": "Libro antimarxista que le han recomendado; dice que si querés entender a Marx hay que leer a Marx.",
+      "synopsis": "Conferencias de Ludwig von Mises que critican el marxismo desde la economía austríaca.",
+      "tags": [
+        "dagerbooks",
+        "economia",
+        "ludwig von mises"
+      ],
+      "subtitleEs": "El marxismo desenmascarado"
+    },
+    {
       "slug": "obedience-to-authority",
       "title": "Obedience to Authority",
       "author": "Stanley Milgram",
@@ -3000,9 +2836,9 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 2,
-      "line": "F",
+      "line": "G",
       "combinations": [
-        "G"
+        "H"
       ],
       "from": "basic-laws-of-human-stupidity",
       "personalNote": "Lo recomienda como lectura breve e interesante sobre obediencia, junto a Eichmann en Jerusalén; distingue el paper original del libro más largo.",
@@ -3016,6 +2852,31 @@
       "subtitleEs": "Obediencia a la autoridad: un punto de vista experimental"
     },
     {
+      "slug": "on-liberty",
+      "title": "On Liberty",
+      "author": "John Stuart Mill",
+      "year": 1859,
+      "format": "Ensayo",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 2,
+      "line": "G",
+      "combinations": [
+        "F",
+        "E"
+      ],
+      "from": "parasitos-mentales",
+      "personalNote": "Reaccionando a un video sobre liberalismo, lo marca como lectura muy importante y muy interesante para quien quiera estudiar liberalismo.",
+      "synopsis": "Ensayo de Mill que defiende la libertad individual frente al Estado y a la presión social, con el principio del daño como único límite legítimo.",
+      "tags": [
+        "dagerbooks",
+        "economia",
+        "filosofia",
+        "john stuart mill"
+      ],
+      "subtitleEs": "Sobre la libertad"
+    },
+    {
       "slug": "operacion-masacre",
       "title": "Operación Masacre",
       "author": "Rodolfo Walsh",
@@ -3024,7 +2885,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 2,
-      "line": "F",
+      "line": "G",
       "combinations": [],
       "from": "los-argentinos-lanata",
       "personalNote": "Dice que es \"bastante lindo como libro\" y que da inicio al género del periodismo histórico.",
@@ -3036,6 +2897,31 @@
       ]
     },
     {
+      "slug": "our-enemy-the-state",
+      "title": "Our Enemy, the State",
+      "subtitleEs": "Nuestro enemigo, el Estado",
+      "author": "Albert Jay Nock",
+      "year": 1935,
+      "format": "Libro",
+      "pages": 128,
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 2,
+      "line": "G",
+      "combinations": [
+        "E"
+      ],
+      "from": "la-loi",
+      "personalNote": "Ensayo político clásico que separa el poder social del poder estatal y analiza la expansión del Estado en Estados Unidos.",
+      "synopsis": "Publicado durante el New Deal, Albert Jay Nock distingue entre gobierno limitado y Estado como aparato de extracción, trazando su crecimiento histórico a expensas de la sociedad civil.",
+      "tags": [
+        "albert jay nock",
+        "estado",
+        "filosofia politica",
+        "liberalismo"
+      ]
+    },
+    {
       "slug": "politics-in-china",
       "title": "Politics in China",
       "author": "William A. Joseph",
@@ -3044,7 +2930,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 2,
-      "line": "F",
+      "line": "G",
       "combinations": [],
       "from": "sapiens",
       "personalNote": "Hacía rato que no recomendaba un libro, y este es de China, uno de esos temas sobre los que siempre dice que le gustaría saber más. Lo leyó y lo escuchó como audiolibro durante un par de semanas y le pareció muy bueno, en especial el ensayo sobre Mao. Avisa que es denso, académico y de 600 y pico de páginas, y que al ser ensayos sueltos repiten recaps.",
@@ -3064,7 +2950,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 2,
-      "line": "F",
+      "line": "G",
       "combinations": [],
       "from": "the-greeks-kitto",
       "personalNote": "Es su libro favorito sobre Grecia desde chico: lo leyó unas cinco veces y perdió su copia física.",
@@ -3084,9 +2970,9 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "F",
+      "line": "G",
       "combinations": [
-        "D"
+        "E"
       ],
       "from": "breve-historia-de-los-argentinos",
       "personalNote": "Comenta de pasada que hace poco estuvo estudiándolos.",
@@ -3110,7 +2996,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "F",
+      "line": "G",
       "combinations": [
         "L"
       ],
@@ -3134,7 +3020,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "F",
+      "line": "G",
       "combinations": [],
       "from": "suspicious-minds",
       "personalNote": "Cita a Hofstadter como uno de los primeros autores en hablar del estilo conspiranoico.",
@@ -3155,9 +3041,9 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "F",
+      "line": "G",
       "combinations": [
-        "G"
+        "H"
       ],
       "from": "suspicious-minds",
       "personalNote": "Lo cita en su video sobre teorías conspirativas para explicar por qué la gente cree en ellas.",
@@ -3172,6 +3058,126 @@
       ]
     },
     {
+      "slug": "quest-for-cosmic-justice",
+      "title": "The Quest for Cosmic Justice",
+      "author": "Thomas Sowell",
+      "year": 1999,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 2,
+      "line": "G",
+      "combinations": [
+        "E"
+      ],
+      "from": "parasitos-mentales",
+      "personalNote": "Lo usa para argumentar contra corregir desigualdades de cuna y dice que Sowell lo articula muy bien.",
+      "synopsis": "Crítica de Sowell a la idea de corregir mediante el Estado todas las desigualdades de cuna o de azar, a la que llama justicia cósmica.",
+      "tags": [
+        "dagerbooks",
+        "economia",
+        "thomas sowell"
+      ]
+    },
+    {
+      "slug": "the-struggle-for-liberty",
+      "title": "The Struggle for Liberty",
+      "author": "Ralph Raico",
+      "year": 2004,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 2,
+      "line": "G",
+      "combinations": [
+        "E"
+      ],
+      "from": "la-loi",
+      "personalNote": "Es su \"libro de la semana\" en un stream: una historia liberal del liberalismo, con simpatías austríacas, que estaba leyendo en ese momento.",
+      "synopsis": "Serie de diez conferencias de Ralph Raico (2004, Mises Institute) sobre la historia del liberalismo clásico; en 2025 se publicó como libro editado por Ryan McMaken.",
+      "tags": [
+        "dagerbooks",
+        "economia",
+        "historia",
+        "ralph raico"
+      ]
+    },
+    {
+      "slug": "the-virtue-of-selfishness",
+      "title": "The Virtue of Selfishness",
+      "author": "Ayn Rand",
+      "year": 1964,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 2,
+      "line": "G",
+      "combinations": [
+        "F",
+        "E"
+      ],
+      "from": "parasitos-mentales",
+      "personalNote": "Un integrante del chat se lo recomendó; no dice haberlo leído.",
+      "synopsis": "Ensayos de Rand que defienden el egoísmo racional como base ética.",
+      "tags": [
+        "ayn rand",
+        "dagerbooks",
+        "economia",
+        "filosofia"
+      ],
+      "subtitleEs": "La virtud del egoísmo"
+    },
+    {
+      "slug": "the-voluntary-city",
+      "title": "The Voluntary City",
+      "author": "David T. Beito, Peter Gordon, Alexander Tabarrok",
+      "year": 2002,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 2,
+      "line": "G",
+      "combinations": [
+        "E"
+      ],
+      "from": "from-mutual-aid-to-the-welfare-state",
+      "personalNote": "Lo está empezando a leer y lo trae a cuento con un plan de privatización municipal: lo presenta como un libro de casos y repasa su primer planteo, que el Estado es ineficiente porque no tiene la información local. Coincide en que muchas cosas de la convivencia entre vecinos se pueden resolver de forma privada y espontánea.",
+      "synopsis": "Compilación de estudios sobre servicios urbanos que suelen asignarse al Estado o al municipio y que, en casos históricos y actuales, resolvieron privados y la organización voluntaria de los vecinos.",
+      "tags": [
+        "alexander tabarrok",
+        "dagerbooks",
+        "david t. beito",
+        "economia",
+        "historia",
+        "peter gordon"
+      ]
+    },
+    {
+      "slug": "theses-on-feuerbach",
+      "title": "Thesen über Feuerbach",
+      "author": "Karl Marx",
+      "year": 1845,
+      "format": "Ensayo",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 2,
+      "line": "G",
+      "combinations": [
+        "F",
+        "E"
+      ],
+      "from": "communist-manifesto",
+      "personalNote": "Cita la tesis 11 sobre Feuerbach de pasada, con ironía.",
+      "synopsis": "Once breves tesis de Karl Marx que critican el materialismo de Feuerbach; la última dice que hay que transformar el mundo.",
+      "tags": [
+        "dagerbooks",
+        "economia",
+        "filosofia",
+        "karl marx"
+      ],
+      "subtitleEs": "Tesis sobre Feuerbach"
+    },
+    {
       "slug": "tragedy-and-hope",
       "title": "Tragedy and Hope: A History of the World in Our Time",
       "author": "Carroll Quigley",
@@ -3180,7 +3186,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "F",
+      "line": "G",
       "combinations": [],
       "from": "suspicious-minds",
       "personalNote": "Lo cita al analizar al profesor Jiang, que lo usa para sostener una narrativa sobre banqueros internacionales; lo nombra sin recomendarlo.",
@@ -3193,6 +3199,28 @@
       "subtitleEs": "Tragedia y esperanza"
     },
     {
+      "slug": "anti-duhring",
+      "title": "Anti-Dühring",
+      "author": "Friedrich Engels",
+      "year": 1878,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 3,
+      "line": "G",
+      "combinations": [
+        "E"
+      ],
+      "from": "theses-on-feuerbach",
+      "personalNote": "Le sugiere a un interlocutor que, para entender a Marx, lea textos de Engels como este, que escribía más ameno que Marx.",
+      "synopsis": "Obra de Engels que polemiza con Eugen Dühring y expone en forma sistemática la filosofía, la economía política y el socialismo marxistas.",
+      "tags": [
+        "dagerbooks",
+        "economia",
+        "friedrich engels"
+      ]
+    },
+    {
       "slug": "democracy-in-america",
       "title": "De la démocratie en Amérique",
       "author": "Alexis de Tocqueville",
@@ -3201,9 +3229,9 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 3,
-      "line": "F",
+      "line": "G",
       "combinations": [
-        "D"
+        "E"
       ],
       "from": "the-federalist-papers",
       "personalNote": "Menciona a Tocqueville y su famoso libro sobre la democracia en América.",
@@ -3217,6 +3245,54 @@
       "subtitleEs": "La democracia en América"
     },
     {
+      "slug": "democracy-the-god-that-failed",
+      "title": "Democracy: The God That Failed",
+      "author": "Hans-Hermann Hoppe",
+      "year": 2001,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 3,
+      "line": "G",
+      "combinations": [
+        "E"
+      ],
+      "from": "chaos-theory",
+      "personalNote": "Lo recomienda como libro interesante pero muy extremista, con argumentos que no le fascinan.",
+      "synopsis": "Hoppe critica la democracia y defiende una alternativa libertaria de orden privado.",
+      "tags": [
+        "dagerbooks",
+        "economia",
+        "hans-hermann hoppe"
+      ],
+      "subtitleEs": "Democracia: el dios que fracasó"
+    },
+    {
+      "slug": "der-begriff-des-politischen",
+      "title": "Der Begriff des Politischen",
+      "author": "Carl Schmitt",
+      "year": 1932,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 3,
+      "line": "G",
+      "combinations": [
+        "F",
+        "E"
+      ],
+      "from": "on-liberty",
+      "personalNote": "Cita del video que reacciona; comenta que Schmitt es ideólogo del nazismo y que le da algo de razón sobre la distinción amigo/enemigo.",
+      "synopsis": "Carl Schmitt define lo político por la distinción entre amigo y enemigo.",
+      "tags": [
+        "carl schmitt",
+        "dagerbooks",
+        "economia",
+        "filosofia"
+      ],
+      "subtitleEs": "El concepto de lo político"
+    },
+    {
       "slug": "dialogue-aux-enfers",
       "title": "Dialogue aux enfers entre Machiavel et Montesquieu",
       "author": "Maurice Joly",
@@ -3225,9 +3301,9 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 3,
-      "line": "F",
+      "line": "G",
       "combinations": [
-        "E"
+        "F"
       ],
       "from": "the-federalist-papers",
       "personalNote": "Lo describe como la obra de un abogado francés que los Protocolos plagiaron casi por completo, sin dar el título.",
@@ -3249,9 +3325,9 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 3,
-      "line": "F",
+      "line": "G",
       "combinations": [
-        "E"
+        "F"
       ],
       "from": "obedience-to-authority",
       "personalNote": "Lo llama \"librazo\" y lo vincula con Milgram: tras leerlo concluye que Eichmann no era un simple autómata.",
@@ -3265,6 +3341,28 @@
       "subtitleEs": "Eichmann en Jerusalén: un estudio acerca de la banalidad del mal"
     },
     {
+      "slug": "huemer-wealth-redistribution",
+      "title": "Is Wealth Redistribution a Rights Violation?",
+      "author": "Michael Huemer",
+      "year": 2017,
+      "format": "Ensayo",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 3,
+      "line": "G",
+      "combinations": [
+        "E"
+      ],
+      "from": "quest-for-cosmic-justice",
+      "personalNote": "Abre un video diciendo que quiere recomendar este ensayo sobre redistribución del ingreso y derechos de propiedad.",
+      "synopsis": "Ensayo en el que Huemer sostiene que la redistribución de la riqueza mediante impuestos viola derechos de propiedad.",
+      "tags": [
+        "dagerbooks",
+        "economia",
+        "michael huemer"
+      ]
+    },
+    {
       "slug": "la-comunidad-organizada",
       "title": "La comunidad organizada",
       "author": "Juan Domingo Perón",
@@ -3273,9 +3371,9 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 3,
-      "line": "F",
+      "line": "G",
       "combinations": [
-        "D"
+        "E"
       ],
       "from": "el-45",
       "personalNote": "Lo estaba leyendo y critica su retórica del \"bien común\".",
@@ -3296,7 +3394,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 3,
-      "line": "F",
+      "line": "G",
       "combinations": [],
       "from": "breve-historia-contemporanea-de-la-argentina",
       "personalNote": "Lo leyó en la universidad; \"interesante\", algo sesgado hacia la izquierda pero valioso.",
@@ -3308,6 +3406,58 @@
       ]
     },
     {
+      "slug": "leviathan",
+      "title": "Leviathan",
+      "author": "Thomas Hobbes",
+      "year": 1651,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 3,
+      "line": "G",
+      "combinations": [
+        "F",
+        "E"
+      ],
+      "from": "chaos-theory",
+      "personalNote": "Dice que prefiere el \"estado brutal hobbesiano\" como premisa de dónde arranca la humanidad; lo usa como referencia, sin recomendarlo.",
+      "synopsis": "Tratado de Hobbes sobre el estado de naturaleza, el contrato social y la soberanía absoluta como salida a la guerra de todos contra todos.",
+      "tags": [
+        "dagerbooks",
+        "economia",
+        "filosofia",
+        "thomas hobbes"
+      ],
+      "subtitleEs": "Leviatán",
+      "walkGap": {
+        "kind": "long",
+        "note": "Hobbes da la soberanía, pero Agamben suma a Foucault y a Schmitt."
+      }
+    },
+    {
+      "slug": "limitarianism",
+      "title": "Limitarianism: The Case Against Extreme Wealth",
+      "author": "Ingrid Robeyns",
+      "year": 2024,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 3,
+      "line": "G",
+      "combinations": [
+        "E"
+      ],
+      "from": "quest-for-cosmic-justice",
+      "personalNote": "Leyó dos capítulos; encuentra interesante la idea pero la critica (límite legal de 10M, problemas de implementación e incentivos).",
+      "synopsis": "Ingrid Robeyns propone fijar un límite máximo a la riqueza individual por razones de justicia y democracia.",
+      "tags": [
+        "dagerbooks",
+        "economia",
+        "ingrid robeyns"
+      ],
+      "subtitleEs": "Limitarismo"
+    },
+    {
       "slug": "revolucion-y-guerra",
       "title": "Revolución y guerra: formación de una élite dirigente en la Argentina criolla",
       "author": "Tulio Halperín Donghi",
@@ -3316,7 +3466,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 3,
-      "line": "F",
+      "line": "G",
       "combinations": [],
       "from": "breve-historia-contemporanea-de-la-argentina",
       "personalNote": "Lo nombra pero dice que es más difícil y para especialistas; recomienda más a Félix Luna.",
@@ -3332,6 +3482,58 @@
       }
     },
     {
+      "slug": "the-ethics-of-liberty",
+      "title": "The Ethics of Liberty",
+      "subtitleEs": "La ética de la libertad",
+      "author": "Murray N. Rothbard",
+      "year": 1982,
+      "format": "Libro",
+      "pages": 368,
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 3,
+      "line": "G",
+      "combinations": [
+        "F",
+        "E"
+      ],
+      "from": "for-a-new-liberty",
+      "personalNote": "Tratado de filosofía política y derecho natural de Rothbard que fundamenta la propiedad, los contratos y la teoría de la pena.",
+      "synopsis": "Partiendo de la tradición iusnaturalista y de la autopropiedad, Rothbard construye una teoría sistemática de la justicia, los derechos individuales y las relaciones entre ciudadanos y Estado.",
+      "tags": [
+        "rothbard",
+        "etica",
+        "derecho natural",
+        "libertad",
+        "filosofia politica"
+      ]
+    },
+    {
+      "slug": "two-concepts-of-liberty",
+      "title": "Two Concepts of Liberty",
+      "author": "Isaiah Berlin",
+      "year": 1958,
+      "format": "Ensayo",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 3,
+      "line": "G",
+      "combinations": [
+        "F",
+        "E"
+      ],
+      "from": "on-liberty",
+      "personalNote": "Lo cita como fuente y elogia su lucidez, sin pedir que lo lean.",
+      "synopsis": "Ensayo que distingue libertad negativa y positiva.",
+      "tags": [
+        "dagerbooks",
+        "economia",
+        "filosofia",
+        "isaiah berlin"
+      ],
+      "subtitleEs": "Dos conceptos de libertad"
+    },
+    {
       "slug": "12-rules-for-life",
       "title": "12 Rules for Life",
       "author": "Jordan B. Peterson",
@@ -3340,7 +3542,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 1,
-      "line": "G",
+      "line": "H",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo recomienda pese a que Peterson le parece \"medio chanta\": es conciso y varias reglas son buenas; complementa a Hábitos atómicos.",
@@ -3361,7 +3563,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 1,
-      "line": "G",
+      "line": "H",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Es el único libro de autoayuda que recomendaría honestamente; lo ubica primero en su lista y lo regaló a su pareja.",
@@ -3382,7 +3584,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 1,
-      "line": "G",
+      "line": "H",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Cita un paper de la Universidad de Texas sobre el celular en el escritorio, el bolsillo u otra habitación; el título se infiere de la descripción.",
@@ -3405,7 +3607,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 1,
-      "line": "G",
+      "line": "H",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo ve como un manual de supervivencia académica muy útil; el autor exacto lo duda pero lo recomienda para estudiar.",
@@ -3425,7 +3627,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 1,
-      "line": "G",
+      "line": "H",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo considera de los mejores del género: \"muy buen libro\", excelente complemento para evitar distracciones.",
@@ -3446,7 +3648,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 1,
-      "line": "G",
+      "line": "H",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo menciona junto a Deep Work como \"realmente muy bueno\" sin estar seguro del título.",
@@ -3467,7 +3669,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 1,
-      "line": "G",
+      "line": "H",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo pone en el nivel más alto por costo-beneficio: se lee en 45 minutos y es excelente.",
@@ -3487,8 +3689,10 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 1,
-      "line": "G",
-      "combinations": [],
+      "line": "H",
+      "combinations": [
+        "A"
+      ],
       "from": "the-last-question",
       "personalNote": "Chiste sobre el título; sin recomendación.",
       "synopsis": "Guía clásica sobre lectura analítica.",
@@ -3509,9 +3713,9 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 1,
-      "line": "G",
+      "line": "H",
       "combinations": [
-        "E"
+        "F"
       ],
       "from": "the-last-question",
       "personalNote": "Dice que lo leyó pero que no es tan bueno: es más una lista de falacias y de cómo detectarlas y utilizarlas.",
@@ -3532,7 +3736,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 1,
-      "line": "G",
+      "line": "H",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo ubica en el nivel más alto: le ayudó con la ansiedad social y lo recomienda como lectura de habilidades blandas.",
@@ -3553,7 +3757,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 1,
-      "line": "G",
+      "line": "H",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "En un stream lo pone en el nivel medio (\"cringe\" pero con una enseñanza útil); en el video de autoayuda lo recomienda sin nombrarlo.",
@@ -3574,7 +3778,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 1,
-      "line": "G",
+      "line": "H",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Cita el experimento de Wason de 1960 para explicar el sesgo de confirmación, sin nombrar el título.",
@@ -3594,7 +3798,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 1,
-      "line": "G",
+      "line": "H",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Cita el experimento de las palomas supersticiosas de Skinner en el video sobre Mr. Nobody, sin dar el título.",
@@ -3614,7 +3818,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 1,
-      "line": "G",
+      "line": "H",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo ubica en el nivel medio: presentación cringe pero deja cosas copadas si hacés multitasking a diario.",
@@ -3635,9 +3839,9 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 1,
-      "line": "G",
+      "line": "H",
       "combinations": [
-        "E"
+        "F"
       ],
       "from": "the-last-question",
       "personalNote": "Lo leyó esa semana y lo elogia espontáneamente: \"muy lindo libro, me pareció hermoso\".",
@@ -3659,8 +3863,10 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 1,
-      "line": "G",
-      "combinations": [],
+      "line": "H",
+      "combinations": [
+        "A"
+      ],
       "from": "the-last-question",
       "personalNote": "Lo llama un libro muy copado y práctico, del que aprendió las distintas formas de memoria; lo cita en dos videos.",
       "synopsis": "Libro práctico sobre cómo funciona la memoria, por qué fallamos al recordar y qué hacer para mejorarla.",
@@ -3680,9 +3886,9 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 1,
-      "line": "G",
+      "line": "H",
       "combinations": [
-        "I"
+        "K"
       ],
       "from": "the-last-question",
       "personalNote": "Lo ubica como buen libro de debate: enseña cómo debate Hasan, periodista famoso por hablar rápido y debatir bien (a veces de mala fe), e incluye un apartado sobre cómo presentar en público.",
@@ -3703,7 +3909,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "G",
+      "line": "H",
       "combinations": [],
       "from": "mans-search-for-meaning",
       "personalNote": "Usa el concepto de mito de la maldad pura de Baumeister en su video sobre teorías conspirativas.",
@@ -3723,7 +3929,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 2,
-      "line": "G",
+      "line": "H",
       "combinations": [
         "B"
       ],
@@ -3747,8 +3953,10 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "G",
-      "combinations": [],
+      "line": "H",
+      "combinations": [
+        "A"
+      ],
       "from": "college-success",
       "personalNote": "Lo estaba leyendo para investigar un video de estudio.",
       "synopsis": "Aplica la ciencia del aprendizaje (práctica de recuperación) a la enseñanza.",
@@ -3772,9 +3980,9 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 2,
-      "line": "G",
+      "line": "H",
       "combinations": [
-        "K"
+        "I"
       ],
       "from": "brain-drain-smartphone",
       "personalNote": "Lo recomienda bastante (\"buen libro\") y lo usa como fuente en varios videos sobre IA y atención, por los ejemplos de transferencia de habilidades a la máquina.",
@@ -3796,7 +4004,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 3,
-      "line": "G",
+      "line": "H",
       "combinations": [],
       "from": "powerful-teaching",
       "personalNote": "Muestra el paper de 2006 y dice \"muy buen paper, lo recomiendo\"; también menciona uno de 2011 de Karpicke (título exacto inferido).",
@@ -3817,7 +4025,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 3,
-      "line": "G",
+      "line": "H",
       "combinations": [
         "B"
       ],
@@ -3833,563 +4041,6 @@
       "subtitleEs": "El cisne negro"
     },
     {
-      "slug": "the-lean-startup",
-      "title": "The Lean Startup",
-      "author": "Eric Ries",
-      "year": 2011,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 1,
-      "line": "H",
-      "combinations": [],
-      "from": "the-last-question",
-      "personalNote": "Dice que es muy bueno pero que es el obvio que todos recomiendan.",
-      "synopsis": "Eric Ries propone construir startups con ciclos cortos de experimentación (construir-medir-aprender) en lugar de planificar en cascada.",
-      "tags": [
-        "dagerbooks",
-        "eric ries",
-        "startups"
-      ],
-      "subtitleEs": "El método Lean Startup"
-    },
-    {
-      "slug": "the-startup-playbook",
-      "title": "The Startup Playbook",
-      "author": "David S. Kidder",
-      "year": 2013,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 1,
-      "line": "H",
-      "combinations": [],
-      "from": "the-last-question",
-      "personalNote": "Es el tercero de su lista de libros de emprendimiento que le gustaron bastante.",
-      "synopsis": "Entrevistas a fundadores de startups de rápido crecimiento con lecciones prácticas, de David Kidder.",
-      "tags": [
-        "dagerbooks",
-        "david s. kidder",
-        "startups"
-      ]
-    },
-    {
-      "slug": "the-unfair-advantage",
-      "title": "The Unfair Advantage",
-      "author": "Ash Ali, Hasan Kubba",
-      "year": 2020,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 1,
-      "line": "H",
-      "combinations": [],
-      "from": "the-last-question",
-      "personalNote": "Dice que no le gusta tanto como libro (\"muy bro empresario\") pero la idea general está buena; lo menciona como honorífico.",
-      "synopsis": "Ali y Kubba sostienen que cada persona tiene ventajas injustas (contactos, aptitudes, circunstancias) que puede usar para emprender.",
-      "tags": [
-        "ash ali",
-        "dagerbooks",
-        "hasan kubba",
-        "startups"
-      ]
-    },
-    {
-      "slug": "how-to-fuck-up-your-startup",
-      "title": "How to F*ck Up Your Startup",
-      "author": "Kim Hvidkjaer",
-      "year": 2022,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 2,
-      "line": "H",
-      "combinations": [],
-      "from": "the-lean-startup",
-      "personalNote": "Le gusta porque se centra en el fracaso (sin sesgo de supervivencia) y lo recomienda para emprender.",
-      "synopsis": "Kim Hvidkjaer analiza las causas por las que fracasan la mayoría de las startups y cómo evitarlas.",
-      "tags": [
-        "dagerbooks",
-        "kim hvidkjaer",
-        "startups"
-      ]
-    },
-    {
-      "slug": "therac-25-accidents",
-      "title": "An Investigation of the Therac-25 Accidents",
-      "author": "Nancy G. Leveson, Clark S. Turner",
-      "year": 1993,
-      "format": "Paper",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 1,
-      "line": "I",
-      "combinations": [
-        "K"
-      ],
-      "from": "the-last-question",
-      "personalNote": "En su video sobre el bug fatal del Therac-25 muestra el paper y dice que es buenísimo y que se puede leer sobre el tema.",
-      "synopsis": "Análisis de los accidentes del acelerador médico Therac-25, cuyos errores de software causaron sobredosis de radiación mortales.",
-      "tags": [
-        "clark s. turner",
-        "dagerbooks",
-        "ia",
-        "nancy g. leveson",
-        "oficio"
-      ],
-      "walkGap": {
-        "kind": "long",
-        "note": "El paper habla de RL y recompensas; conviene saber qué son antes."
-      }
-    },
-    {
-      "slug": "dont-call-yourself-a-programmer",
-      "title": "Don't Call Yourself A Programmer",
-      "author": "Patrick McKenzie",
-      "year": 2011,
-      "format": "Ensayo",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 1,
-      "line": "I",
-      "combinations": [],
-      "from": "the-last-question",
-      "personalNote": "Lo lee entero y lo comenta en stream; termina diciendo que le pareció copado, interesante y divertido.",
-      "synopsis": "Ensayo de consejos de carrera para programadores que insiste en que el valor está en generar ingresos para la empresa, no solo en escribir código.",
-      "tags": [
-        "dagerbooks",
-        "oficio",
-        "patrick mckenzie"
-      ]
-    },
-    {
-      "slug": "getting-to-yes",
-      "title": "Getting to Yes: Negotiating Agreement Without Giving In",
-      "author": "Roger Fisher, William Ury",
-      "year": 1981,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "curioso",
-      "zone": 1,
-      "line": "I",
-      "combinations": [],
-      "from": "the-last-question",
-      "personalNote": "Lo menciona al leer un artículo de McKenzie y agrega que aprender a negociar es importantísimo.",
-      "synopsis": "Método de Fisher y Ury para negociar acuerdos basados en intereses y no en posiciones.",
-      "tags": [
-        "dagerbooks",
-        "oficio",
-        "roger fisher",
-        "william ury"
-      ],
-      "subtitleEs": "Sí, de acuerdo"
-    },
-    {
-      "slug": "how-to-present-to-absolutely-anyone",
-      "title": "How to Present to Absolutely Anyone",
-      "author": "Mark Rhodes",
-      "year": 2018,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 1,
-      "line": "I",
-      "combinations": [
-        "G"
-      ],
-      "from": "the-last-question",
-      "personalNote": "Lo recomienda en su video de soft skills para quien es el técnico del equipo: tras dar un pitch a un cliente reconoció varias trampas que menciona el libro, y dice que ayuda con el nerviosismo.",
-      "synopsis": "Guía de Mark Rhodes para hablar en público y presentar con confianza en cualquier situación.",
-      "tags": [
-        "dagerbooks",
-        "desarrollo-personal",
-        "mark rhodes",
-        "oficio"
-      ]
-    },
-    {
-      "slug": "joel-on-software",
-      "title": "Joel on Software",
-      "author": "Joel Spolsky",
-      "year": 2004,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "imperdible",
-      "zone": 1,
-      "line": "I",
-      "combinations": [],
-      "from": "the-last-question",
-      "personalNote": "Expresa \"amor eterno\" por su estilo irreverente; lo recomienda para liderazgo y trato con personas.",
-      "synopsis": "Ensayos de Joel Spolsky sobre desarrollo de software, gestión de equipos y la industria.",
-      "tags": [
-        "dagerbooks",
-        "joel spolsky",
-        "oficio"
-      ]
-    },
-    {
-      "slug": "never-eat-alone",
-      "title": "Never Eat Alone",
-      "author": "Keith Ferrazzi",
-      "year": 2005,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "curioso",
-      "zone": 1,
-      "line": "I",
-      "combinations": [],
-      "from": "the-last-question",
-      "personalNote": "Lo menciona al leer un artículo de McKenzie que dice que quizás valga la pena leerlo.",
-      "synopsis": "Keith Ferrazzi explica cómo construir una red de contactos profesionales basada en generosidad y relaciones genuinas.",
-      "tags": [
-        "dagerbooks",
-        "keith ferrazzi",
-        "oficio"
-      ]
-    },
-    {
-      "slug": "soft-skills",
-      "title": "Soft Skills",
-      "author": "John Z. Sonmez",
-      "year": 2015,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "imperdible",
-      "zone": 1,
-      "line": "I",
-      "combinations": [],
-      "from": "the-last-question",
-      "personalNote": "Es su libro favorito de gestión de carrera y freelancing: \"librazo\" con mucha data, aunque se vuelve denso.",
-      "synopsis": "John Sonmez cubre carrera, productividad, marca personal y finanzas para desarrolladores.",
-      "tags": [
-        "dagerbooks",
-        "john z. sonmez",
-        "oficio"
-      ]
-    },
-    {
-      "slug": "youre-not-listening",
-      "title": "You're Not Listening",
-      "author": "Kate Murphy",
-      "year": 2020,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "curioso",
-      "zone": 1,
-      "line": "I",
-      "combinations": [
-        "G"
-      ],
-      "from": "the-last-question",
-      "personalNote": "Aparece en su lista de lecturas de habilidades blandas en Reddit.",
-      "synopsis": "Kate Murphy explica por qué escuchamos mal y cómo escuchar mejor.",
-      "tags": [
-        "dagerbooks",
-        "desarrollo-personal",
-        "kate murphy",
-        "oficio"
-      ],
-      "subtitleEs": "No me estás escuchando"
-    },
-    {
-      "slug": "clean-code",
-      "title": "Clean Code",
-      "author": "Robert C. Martin",
-      "year": 2008,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 2,
-      "line": "I",
-      "combinations": [],
-      "from": "joel-on-software",
-      "personalNote": "Le sigue pareciendo lindo si no se dogmatiza y se atiende a las ideas más que a los ejemplos, que son bastante malos.",
-      "synopsis": "Robert C. Martin presenta principios y prácticas para escribir código legible y mantenible.",
-      "tags": [
-        "dagerbooks",
-        "oficio",
-        "robert c. martin"
-      ],
-      "subtitleEs": "Código limpio"
-    },
-    {
-      "slug": "peopleware",
-      "title": "Peopleware",
-      "author": "Tom DeMarco, Timothy Lister",
-      "year": 1987,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 2,
-      "line": "I",
-      "combinations": [],
-      "from": "joel-on-software",
-      "personalNote": "Lo recomienda para habilidades blandas y gestión de proyectos de software, junto a Joel on Software.",
-      "synopsis": "Clásico de DeMarco y Lister sobre que los problemas de los proyectos de software son sobre todo humanos.",
-      "tags": [
-        "dagerbooks",
-        "oficio",
-        "timothy lister",
-        "tom demarco"
-      ]
-    },
-    {
-      "slug": "the-corrosion-of-character",
-      "title": "The Corrosion of Character",
-      "author": "Richard Sennett",
-      "year": 1998,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "curioso",
-      "zone": 2,
-      "line": "I",
-      "combinations": [
-        "G"
-      ],
-      "from": "dont-call-yourself-a-programmer",
-      "personalNote": "Referencia neutral sobre mercados laborales flexibles.",
-      "synopsis": "Sennett estudia los efectos del trabajo flexible sobre el carácter.",
-      "tags": [
-        "dagerbooks",
-        "desarrollo-personal",
-        "oficio",
-        "richard sennett"
-      ],
-      "subtitleEs": "La corrosión del carácter"
-    },
-    {
-      "slug": "the-mythical-man-month",
-      "title": "The Mythical Man-Month",
-      "author": "Frederick P. Brooks Jr.",
-      "year": 1975,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 2,
-      "line": "I",
-      "combinations": [],
-      "from": "joel-on-software",
-      "personalNote": "Recomienda en especial el ensayo (sobrecarga de comunicación al crecer el equipo), útil al organizar equipos, y le interesa el libro completo.",
-      "synopsis": "Colección de ensayos de Brooks sobre gestión de proyectos de software; su tesis central es que sumar gente a un proyecto atrasado lo atrasa más.",
-      "tags": [
-        "dagerbooks",
-        "frederick p. brooks jr.",
-        "oficio"
-      ],
-      "subtitleEs": "El mítico hombre-mes: ensayos sobre ingeniería de software"
-    },
-    {
-      "slug": "the-pragmatic-programmer",
-      "title": "The Pragmatic Programmer",
-      "author": "Andrew Hunt, David Thomas",
-      "year": 1999,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 2,
-      "line": "I",
-      "combinations": [],
-      "from": "dont-call-yourself-a-programmer",
-      "personalNote": "Lo ve como clásico y lectura para ser mejor líder/profesional; insiste en la edición del 20.º aniversario por un error en la explicación de DRY de la original.",
-      "synopsis": "Consejos prácticos de Hunt y Thomas sobre oficio, diseño y hábitos para ser mejor programador.",
-      "tags": [
-        "andrew hunt",
-        "dagerbooks",
-        "david thomas",
-        "oficio"
-      ],
-      "subtitleEs": "El programador pragmático"
-    },
-    {
-      "slug": "refactoring",
-      "title": "Refactoring",
-      "author": "Martin Fowler",
-      "year": 1999,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 3,
-      "line": "I",
-      "combinations": [],
-      "from": "clean-code",
-      "personalNote": "Lo menciona al responder por libros genéricos de buenas prácticas y dice que es un buen libro si andás buscando ese tipo de libros.",
-      "synopsis": "Catálogo de técnicas para mejorar el diseño de código existente sin cambiar su comportamiento.",
-      "tags": [
-        "dagerbooks",
-        "martin fowler",
-        "oficio"
-      ]
-    },
-    {
-      "slug": "dive-into-design-patterns",
-      "title": "Dive Into Design Patterns",
-      "author": "Alexander Shvets",
-      "year": 2021,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "imperdible",
-      "zone": 1,
-      "line": "J",
-      "combinations": [],
-      "from": "the-last-question",
-      "personalNote": "Dice que lo consiguió en refactoring.guru y \"no puede dejar de recomendarlo\".",
-      "synopsis": "Libro de Alexander Shvets (refactoring.guru) que explica patrones de diseño y principios de refactoring.",
-      "tags": [
-        "alexander shvets",
-        "arquitectura",
-        "dagerbooks"
-      ]
-    },
-    {
-      "slug": "fundamentals-of-software-architecture",
-      "title": "Fundamentals of Software Architecture",
-      "author": "Mark Richards, Neal Ford",
-      "year": 2020,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "imperdible",
-      "zone": 2,
-      "line": "J",
-      "combinations": [],
-      "from": "dive-into-design-patterns",
-      "personalNote": "Es su libro favorito de arquitectura por ser un overview muy concreto, completo y bien escrito.",
-      "synopsis": "Panorama de la arquitectura de software: estilos, características y decisiones, escrito por Richards y Ford con enfoque de ingeniería.",
-      "tags": [
-        "arquitectura",
-        "dagerbooks",
-        "mark richards",
-        "neal ford"
-      ]
-    },
-    {
-      "slug": "head-first-design-patterns",
-      "title": "Head First Design Patterns",
-      "author": "Eric Freeman, Elisabeth Robson",
-      "year": 2004,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 2,
-      "line": "J",
-      "combinations": [],
-      "from": "dive-into-design-patterns",
-      "personalNote": "Más amigable que GoF; recomienda la colección Head First en su conjunto, aunque duda del argumento neurocientífico de la serie.",
-      "synopsis": "Introducción visual y amigable a los patrones de diseño, de la serie Head First.",
-      "tags": [
-        "arquitectura",
-        "dagerbooks",
-        "elisabeth robson",
-        "eric freeman"
-      ]
-    },
-    {
-      "slug": "rest-fielding-dissertation",
-      "title": "Architectural Styles and the Design of Network-based Software Architectures",
-      "author": "Roy T. Fielding",
-      "year": 2000,
-      "format": "Paper",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 3,
-      "line": "J",
-      "combinations": [],
-      "from": "fundamentals-of-software-architecture",
-      "personalNote": "La señala como fuente canónica de REST y sugiere leerla en lugar de videos; explica conceptos del capítulo 5.",
-      "synopsis": "Tesis doctoral de Fielding que define el estilo arquitectónico REST como base de la web.",
-      "tags": [
-        "arquitectura",
-        "dagerbooks",
-        "roy t. fielding"
-      ]
-    },
-    {
-      "slug": "building-microservices",
-      "title": "Building Microservices",
-      "author": "Sam Newman",
-      "year": 2015,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 3,
-      "line": "J",
-      "combinations": [],
-      "from": "fundamentals-of-software-architecture",
-      "personalNote": "Lo recomienda como introducción a los problemas de arquitectura distribuida, con buenas explicaciones de contenedores.",
-      "synopsis": "Guía de Sam Newman para diseñar, desplegar y operar sistemas basados en microservicios.",
-      "tags": [
-        "arquitectura",
-        "dagerbooks",
-        "sam newman"
-      ]
-    },
-    {
-      "slug": "design-patterns-gof",
-      "title": "Design Patterns",
-      "author": "Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides",
-      "year": 1995,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "curioso",
-      "zone": 3,
-      "line": "J",
-      "combinations": [],
-      "from": "head-first-design-patterns",
-      "personalNote": "Lo menciona como el libro de GoF, sin más comentarios, dentro de su bloque de OOP.",
-      "synopsis": "El libro de la \"Banda de los Cuatro\" que cataloga 23 patrones de diseño orientado a objetos.",
-      "tags": [
-        "arquitectura",
-        "dagerbooks",
-        "erich gamma",
-        "john vlissides",
-        "ralph johnson",
-        "richard helm"
-      ],
-      "subtitleEs": "Patrones de diseño"
-    },
-    {
-      "slug": "designing-data-intensive-applications",
-      "title": "Designing Data-Intensive Applications",
-      "author": "Martin Kleppmann",
-      "year": 2017,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "curioso",
-      "zone": 3,
-      "line": "J",
-      "combinations": [
-        "C"
-      ],
-      "from": "fundamentals-of-software-architecture",
-      "personalNote": "Figura en sus notas como recomendación de arquitectura, pero no se encontró mención en las transcripciones revisadas.",
-      "synopsis": "Guía de Kleppmann sobre los principios de sistemas de datos: almacenamiento, replicación, particionado y procesamiento.",
-      "tags": [
-        "arquitectura",
-        "dagerbooks",
-        "martin kleppmann",
-        "sistemas"
-      ]
-    },
-    {
-      "slug": "domain-driven-design",
-      "title": "Domain-Driven Design",
-      "author": "Eric Evans",
-      "year": 2003,
-      "format": "Libro",
-      "status": "recomendado",
-      "tier": "recomendado",
-      "zone": 4,
-      "line": "J",
-      "combinations": [],
-      "from": "building-microservices",
-      "personalNote": "Lo recomienda \"de yapa\" al hablar de microservicios y Bounded Context (que atribuyó a Fowler).",
-      "synopsis": "Eric Evans introduce el diseño guiado por el dominio: lenguaje ubicuo, bounded contexts y modelado estratégico.",
-      "tags": [
-        "arquitectura",
-        "dagerbooks",
-        "eric evans"
-      ]
-    },
-    {
       "slug": "ai-2027",
       "title": "AI 2027",
       "author": "Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean",
@@ -4398,7 +4049,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 1,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo describe como medio fan fiction pero bastante investigado, y lo recomienda.",
@@ -4422,7 +4073,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 1,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo presenta como lectura interesante y de buen diseño metodológico, pero sin pedir que lo lean.",
@@ -4444,7 +4095,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 1,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo cita por su conclusión de que hoy no hay modelos con riesgo existencial.",
@@ -4464,7 +4115,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 1,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo comenta en stream: entrenar LLMs con tweets basura deteriora su razonamiento y su ética.",
@@ -4484,7 +4135,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 1,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo explica en detalle (degradación promedio de cerca del 35%) y da consejos prácticos.",
@@ -4507,7 +4158,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 1,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Dice que lo menciona siempre y lo recomienda por lo que plantea sobre sesgos y datasets imposibles de auditar.",
@@ -4530,7 +4181,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 1,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo trae a colación porque da otro consejo práctico para usar modelos de lenguaje.",
@@ -4552,7 +4203,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 1,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo resume y lo critica (la propuesta de un impuesto a la automatización le da escepticismo) pero reconoce que está bien hecho.",
@@ -4571,7 +4222,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 1,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo cita como un paper de Microsoft que estudió cómo la IA generativa afecta el pensamiento crítico.",
@@ -4591,7 +4242,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 1,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "the-last-question",
       "personalNote": "Lo comenta largamente y lo toma como evidencia de que delegar en la IA atrofia capacidades.",
@@ -4611,7 +4262,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 2,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "ai-2027",
       "personalNote": "Dedica un video a comentar este reporte y lo recomienda como lectura bastante copada.",
@@ -4638,7 +4289,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "impact-of-generative-ai-on-critical-thinking",
       "personalNote": "Habla de ELIZA y dice que su creador escribió un libro años después; el título se infiere de esa descripción.",
@@ -4658,7 +4309,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 2,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "ai-2027",
       "personalNote": "Lo llama un paper bastante importante y una buena lectura, y promete pasar más fuentes por Discord.",
@@ -4687,7 +4338,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "ai-2027",
       "personalNote": "Lo comenta en stream: un fine-tuning con código inseguro vuelve psicopático al modelo.",
@@ -4707,7 +4358,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "i-robot",
       "personalNote": "Expone su postura y la critica en parte, sin nombrar el título.",
@@ -4727,7 +4378,7 @@
       "status": "recomendado",
       "tier": "imperdible",
       "zone": 2,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "ai-2027",
       "personalNote": "Cita una frase de Bostrom y lo califica de muy buen libro; en otro video lo llama el hermoso libro Superintelligence.",
@@ -4748,7 +4399,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 2,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "llms-get-lost-in-multi-turn-conversation",
       "personalNote": "Lo tenía en su lista de lectura sin leer y comenta el video-análisis que lo critica metodológicamente.",
@@ -4773,7 +4424,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 3,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "superintelligence",
       "personalNote": "No nombra el paper, pero toda la tipología que usa (infohazard, template hazard) viene de este trabajo.",
@@ -4793,7 +4444,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 3,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "stochastic-parrots",
       "personalNote": "Lo explica como la técnica base de las marcas de agua que Anthropic aplica en Claude.",
@@ -4817,7 +4468,7 @@
       "status": "recomendado",
       "tier": "curioso",
       "zone": 3,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "robots-should-be-slaves",
       "personalNote": "Lo usa como argumento central del video de Blade Runner y la ética del retiramiento.",
@@ -4837,7 +4488,7 @@
       "status": "recomendado",
       "tier": "recomendado",
       "zone": 3,
-      "line": "K",
+      "line": "I",
       "combinations": [],
       "from": "concrete-problems-in-ai-safety",
       "personalNote": "Cuenta que simula la situación de un humano y un robot con botón de apagado, y lo recomienda como muy interesante y bastante accesible.",
@@ -4854,6 +4505,394 @@
         "kind": "long",
         "note": "El paper es un modelo formal; conviene traer la teoría de la decisión."
       }
+    },
+    {
+      "slug": "the-lean-startup",
+      "title": "The Lean Startup",
+      "author": "Eric Ries",
+      "year": 2011,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 1,
+      "line": "J",
+      "combinations": [],
+      "from": "the-last-question",
+      "personalNote": "Dice que es muy bueno pero que es el obvio que todos recomiendan.",
+      "synopsis": "Eric Ries propone construir startups con ciclos cortos de experimentación (construir-medir-aprender) en lugar de planificar en cascada.",
+      "tags": [
+        "dagerbooks",
+        "eric ries",
+        "startups"
+      ],
+      "subtitleEs": "El método Lean Startup"
+    },
+    {
+      "slug": "the-startup-playbook",
+      "title": "The Startup Playbook",
+      "author": "David S. Kidder",
+      "year": 2013,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 1,
+      "line": "J",
+      "combinations": [],
+      "from": "the-last-question",
+      "personalNote": "Es el tercero de su lista de libros de emprendimiento que le gustaron bastante.",
+      "synopsis": "Entrevistas a fundadores de startups de rápido crecimiento con lecciones prácticas, de David Kidder.",
+      "tags": [
+        "dagerbooks",
+        "david s. kidder",
+        "startups"
+      ]
+    },
+    {
+      "slug": "the-unfair-advantage",
+      "title": "The Unfair Advantage",
+      "author": "Ash Ali, Hasan Kubba",
+      "year": 2020,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 1,
+      "line": "J",
+      "combinations": [],
+      "from": "the-last-question",
+      "personalNote": "Dice que no le gusta tanto como libro (\"muy bro empresario\") pero la idea general está buena; lo menciona como honorífico.",
+      "synopsis": "Ali y Kubba sostienen que cada persona tiene ventajas injustas (contactos, aptitudes, circunstancias) que puede usar para emprender.",
+      "tags": [
+        "ash ali",
+        "dagerbooks",
+        "hasan kubba",
+        "startups"
+      ]
+    },
+    {
+      "slug": "how-to-fuck-up-your-startup",
+      "title": "How to F*ck Up Your Startup",
+      "author": "Kim Hvidkjaer",
+      "year": 2022,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 2,
+      "line": "J",
+      "combinations": [],
+      "from": "the-lean-startup",
+      "personalNote": "Le gusta porque se centra en el fracaso (sin sesgo de supervivencia) y lo recomienda para emprender.",
+      "synopsis": "Kim Hvidkjaer analiza las causas por las que fracasan la mayoría de las startups y cómo evitarlas.",
+      "tags": [
+        "dagerbooks",
+        "kim hvidkjaer",
+        "startups"
+      ]
+    },
+    {
+      "slug": "therac-25-accidents",
+      "title": "An Investigation of the Therac-25 Accidents",
+      "author": "Nancy G. Leveson, Clark S. Turner",
+      "year": 1993,
+      "format": "Paper",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 1,
+      "line": "K",
+      "combinations": [
+        "I"
+      ],
+      "from": "the-last-question",
+      "personalNote": "En su video sobre el bug fatal del Therac-25 muestra el paper y dice que es buenísimo y que se puede leer sobre el tema.",
+      "synopsis": "Análisis de los accidentes del acelerador médico Therac-25, cuyos errores de software causaron sobredosis de radiación mortales.",
+      "tags": [
+        "clark s. turner",
+        "dagerbooks",
+        "ia",
+        "nancy g. leveson",
+        "oficio"
+      ],
+      "walkGap": {
+        "kind": "long",
+        "note": "El paper habla de RL y recompensas; conviene saber qué son antes."
+      }
+    },
+    {
+      "slug": "dont-call-yourself-a-programmer",
+      "title": "Don't Call Yourself A Programmer",
+      "author": "Patrick McKenzie",
+      "year": 2011,
+      "format": "Ensayo",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 1,
+      "line": "K",
+      "combinations": [],
+      "from": "the-last-question",
+      "personalNote": "Lo lee entero y lo comenta en stream; termina diciendo que le pareció copado, interesante y divertido.",
+      "synopsis": "Ensayo de consejos de carrera para programadores que insiste en que el valor está en generar ingresos para la empresa, no solo en escribir código.",
+      "tags": [
+        "dagerbooks",
+        "oficio",
+        "patrick mckenzie"
+      ]
+    },
+    {
+      "slug": "getting-to-yes",
+      "title": "Getting to Yes: Negotiating Agreement Without Giving In",
+      "author": "Roger Fisher, William Ury",
+      "year": 1981,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 1,
+      "line": "K",
+      "combinations": [],
+      "from": "the-last-question",
+      "personalNote": "Lo menciona al leer un artículo de McKenzie y agrega que aprender a negociar es importantísimo.",
+      "synopsis": "Método de Fisher y Ury para negociar acuerdos basados en intereses y no en posiciones.",
+      "tags": [
+        "dagerbooks",
+        "oficio",
+        "roger fisher",
+        "william ury"
+      ],
+      "subtitleEs": "Sí, de acuerdo"
+    },
+    {
+      "slug": "how-to-present-to-absolutely-anyone",
+      "title": "How to Present to Absolutely Anyone",
+      "author": "Mark Rhodes",
+      "year": 2018,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 1,
+      "line": "K",
+      "combinations": [
+        "H"
+      ],
+      "from": "the-last-question",
+      "personalNote": "Lo recomienda en su video de soft skills para quien es el técnico del equipo: tras dar un pitch a un cliente reconoció varias trampas que menciona el libro, y dice que ayuda con el nerviosismo.",
+      "synopsis": "Guía de Mark Rhodes para hablar en público y presentar con confianza en cualquier situación.",
+      "tags": [
+        "dagerbooks",
+        "desarrollo-personal",
+        "mark rhodes",
+        "oficio"
+      ]
+    },
+    {
+      "slug": "joel-on-software",
+      "title": "Joel on Software",
+      "author": "Joel Spolsky",
+      "year": 2004,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 1,
+      "line": "K",
+      "combinations": [],
+      "from": "the-last-question",
+      "personalNote": "Expresa \"amor eterno\" por su estilo irreverente; lo recomienda para liderazgo y trato con personas.",
+      "synopsis": "Ensayos de Joel Spolsky sobre desarrollo de software, gestión de equipos y la industria.",
+      "tags": [
+        "dagerbooks",
+        "joel spolsky",
+        "oficio"
+      ]
+    },
+    {
+      "slug": "never-eat-alone",
+      "title": "Never Eat Alone",
+      "author": "Keith Ferrazzi",
+      "year": 2005,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 1,
+      "line": "K",
+      "combinations": [],
+      "from": "the-last-question",
+      "personalNote": "Lo menciona al leer un artículo de McKenzie que dice que quizás valga la pena leerlo.",
+      "synopsis": "Keith Ferrazzi explica cómo construir una red de contactos profesionales basada en generosidad y relaciones genuinas.",
+      "tags": [
+        "dagerbooks",
+        "keith ferrazzi",
+        "oficio"
+      ]
+    },
+    {
+      "slug": "soft-skills",
+      "title": "Soft Skills",
+      "author": "John Z. Sonmez",
+      "year": 2015,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 1,
+      "line": "K",
+      "combinations": [],
+      "from": "the-last-question",
+      "personalNote": "Es su libro favorito de gestión de carrera y freelancing: \"librazo\" con mucha data, aunque se vuelve denso.",
+      "synopsis": "John Sonmez cubre carrera, productividad, marca personal y finanzas para desarrolladores.",
+      "tags": [
+        "dagerbooks",
+        "john z. sonmez",
+        "oficio"
+      ]
+    },
+    {
+      "slug": "youre-not-listening",
+      "title": "You're Not Listening",
+      "author": "Kate Murphy",
+      "year": 2020,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 1,
+      "line": "K",
+      "combinations": [
+        "H"
+      ],
+      "from": "the-last-question",
+      "personalNote": "Aparece en su lista de lecturas de habilidades blandas en Reddit.",
+      "synopsis": "Kate Murphy explica por qué escuchamos mal y cómo escuchar mejor.",
+      "tags": [
+        "dagerbooks",
+        "desarrollo-personal",
+        "kate murphy",
+        "oficio"
+      ],
+      "subtitleEs": "No me estás escuchando"
+    },
+    {
+      "slug": "clean-code",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "year": 2008,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 2,
+      "line": "K",
+      "combinations": [],
+      "from": "joel-on-software",
+      "personalNote": "Le sigue pareciendo lindo si no se dogmatiza y se atiende a las ideas más que a los ejemplos, que son bastante malos.",
+      "synopsis": "Robert C. Martin presenta principios y prácticas para escribir código legible y mantenible.",
+      "tags": [
+        "dagerbooks",
+        "oficio",
+        "robert c. martin"
+      ],
+      "subtitleEs": "Código limpio"
+    },
+    {
+      "slug": "peopleware",
+      "title": "Peopleware",
+      "author": "Tom DeMarco, Timothy Lister",
+      "year": 1987,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 2,
+      "line": "K",
+      "combinations": [],
+      "from": "joel-on-software",
+      "personalNote": "Lo recomienda para habilidades blandas y gestión de proyectos de software, junto a Joel on Software.",
+      "synopsis": "Clásico de DeMarco y Lister sobre que los problemas de los proyectos de software son sobre todo humanos.",
+      "tags": [
+        "dagerbooks",
+        "oficio",
+        "timothy lister",
+        "tom demarco"
+      ]
+    },
+    {
+      "slug": "the-corrosion-of-character",
+      "title": "The Corrosion of Character",
+      "author": "Richard Sennett",
+      "year": 1998,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 2,
+      "line": "K",
+      "combinations": [
+        "H"
+      ],
+      "from": "dont-call-yourself-a-programmer",
+      "personalNote": "Referencia neutral sobre mercados laborales flexibles.",
+      "synopsis": "Sennett estudia los efectos del trabajo flexible sobre el carácter.",
+      "tags": [
+        "dagerbooks",
+        "desarrollo-personal",
+        "oficio",
+        "richard sennett"
+      ],
+      "subtitleEs": "La corrosión del carácter"
+    },
+    {
+      "slug": "the-mythical-man-month",
+      "title": "The Mythical Man-Month",
+      "author": "Frederick P. Brooks Jr.",
+      "year": 1975,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 2,
+      "line": "K",
+      "combinations": [],
+      "from": "joel-on-software",
+      "personalNote": "Recomienda en especial el ensayo (sobrecarga de comunicación al crecer el equipo), útil al organizar equipos, y le interesa el libro completo.",
+      "synopsis": "Colección de ensayos de Brooks sobre gestión de proyectos de software; su tesis central es que sumar gente a un proyecto atrasado lo atrasa más.",
+      "tags": [
+        "dagerbooks",
+        "frederick p. brooks jr.",
+        "oficio"
+      ],
+      "subtitleEs": "El mítico hombre-mes: ensayos sobre ingeniería de software"
+    },
+    {
+      "slug": "the-pragmatic-programmer",
+      "title": "The Pragmatic Programmer",
+      "author": "Andrew Hunt, David Thomas",
+      "year": 1999,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 2,
+      "line": "K",
+      "combinations": [],
+      "from": "dont-call-yourself-a-programmer",
+      "personalNote": "Lo ve como clásico y lectura para ser mejor líder/profesional; insiste en la edición del 20.º aniversario por un error en la explicación de DRY de la original.",
+      "synopsis": "Consejos prácticos de Hunt y Thomas sobre oficio, diseño y hábitos para ser mejor programador.",
+      "tags": [
+        "andrew hunt",
+        "dagerbooks",
+        "david thomas",
+        "oficio"
+      ],
+      "subtitleEs": "El programador pragmático"
+    },
+    {
+      "slug": "refactoring",
+      "title": "Refactoring",
+      "author": "Martin Fowler",
+      "year": 1999,
+      "format": "Libro",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 3,
+      "line": "K",
+      "combinations": [],
+      "from": "clean-code",
+      "personalNote": "Lo menciona al responder por libros genéricos de buenas prácticas y dice que es un buen libro si andás buscando ese tipo de libros.",
+      "synopsis": "Catálogo de técnicas para mejorar el diseño de código existente sin cambiar su comportamiento.",
+      "tags": [
+        "dagerbooks",
+        "martin fowler",
+        "oficio"
+      ]
     },
     {
       "slug": "1984",
@@ -5011,7 +5050,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [
-        "F"
+        "G"
       ],
       "from": "the-last-question",
       "personalNote": "Cita una frase de Borges que proviene de este ensayo, aunque no nombra el título.",
@@ -5115,7 +5154,7 @@
       "zone": 1,
       "line": "L",
       "combinations": [
-        "K"
+        "I"
       ],
       "from": "the-last-question",
       "personalNote": "Dice que las leyes de la robótica no sirven como especificación y recomienda leer los libros de Asimov, mucho mejores que la película.",
@@ -5467,7 +5506,7 @@
       "zone": 2,
       "line": "L",
       "combinations": [
-        "K"
+        "I"
       ],
       "from": "i-robot",
       "personalNote": "Mención pasajera junto al golem como ejemplo de entidades antropomorfas que problematizan los límites de lo humano.",
@@ -5514,8 +5553,8 @@
       "zone": 3,
       "line": "L",
       "combinations": [
-        "D",
-        "E"
+        "E",
+        "F"
       ],
       "from": "1984",
       "walkGap": {
@@ -5580,7 +5619,7 @@
       "zone": 3,
       "line": "L",
       "combinations": [
-        "E"
+        "F"
       ],
       "from": "the-legend-of-sleepy-hollow",
       "walkGap": {
@@ -5614,7 +5653,7 @@
       "zone": 3,
       "line": "L",
       "combinations": [
-        "F"
+        "G"
       ],
       "from": "el-escritor-argentino-y-la-tradicion",
       "personalNote": "Lo cita como ejemplo de lo que escribiría Borges con Bioy sobre el peronismo y dice que si no lo leyeron se los recomienda.",
@@ -5633,7 +5672,7 @@
       "slug": "economia-y-escuela-austriaca",
       "title": "Economía y Escuela Austríaca",
       "kind": "Objetivo",
-      "primaryLine": "D",
+      "primaryLine": "E",
       "summary": "De Adam Smith hasta el tratado grande de Mises, pasando por burocracia y las seis conferencias de 1959.",
       "outcome": "Ordena la lectura desde los clásicos hasta la teoría austríaca completa.",
       "stops": [
@@ -5668,7 +5707,7 @@
       "slug": "desarrollo-y-bonos",
       "title": "Desarrollo y análisis de bonos",
       "kind": "Objetivo",
-      "primaryLine": "D",
+      "primaryLine": "E",
       "summary": "Conecta los fundamentos macro e institucionales con la lectura técnica de renta fija.",
       "outcome": "Junta la visión grande de desarrollo con herramientas concretas de valuación de bonos.",
       "stops": [
@@ -5738,7 +5777,7 @@
       "slug": "austriacos-dinero-y-libertad",
       "title": "Austríacos, dinero y libertad",
       "kind": "Objetivo",
-      "primaryLine": "D",
+      "primaryLine": "E",
       "summary": "Recorrido por orden espontáneo, teoría monetaria, banca, cálculo económico y filosofía política libertaria.",
       "outcome": "Conecta ensayos cortos de entrada con los grandes tratados de Mises, Rothbard, Hayek y Huerta de Soto.",
       "stops": [
@@ -5788,7 +5827,7 @@
       "slug": "escuela-austriaca",
       "title": "Escuela austríaca",
       "kind": "Corriente",
-      "primaryLine": "D",
+      "primaryLine": "E",
       "summary": "Al final vas a poder explicar el conocimiento disperso y por qué Mises critica el intervencionismo y llegar a Acción humana preparado.",
       "outcome": "Al final vas a poder explicar el conocimiento disperso y por qué Mises critica el intervencionismo y llegar a Acción humana preparado.",
       "stops": [
@@ -5828,7 +5867,7 @@
       "slug": "estoicismo-practico",
       "title": "Estoicismo práctico",
       "kind": "Corriente",
-      "primaryLine": "E",
+      "primaryLine": "F",
       "summary": "Al final vas a poder leer a Séneca, Epicteto y Marco Aurelio con contexto y ubicarlos dentro de la filosofía helenística.",
       "outcome": "Al final vas a poder leer a Séneca, Epicteto y Marco Aurelio con contexto y ubicarlos dentro de la filosofía helenística.",
       "stops": [
@@ -5883,7 +5922,7 @@
       "slug": "grecia-antigua",
       "title": "Grecia antigua: de la historia a Platón",
       "kind": "Corriente",
-      "primaryLine": "F",
+      "primaryLine": "G",
       "summary": "Al final vas a poder ubicar el mundo griego en su historia y llegar a Platón con ese marco.",
       "outcome": "Al final vas a poder ubicar el mundo griego en su historia y llegar a Platón con ese marco.",
       "stops": [
@@ -5918,7 +5957,7 @@
       "slug": "historia-argentina",
       "title": "Historia argentina",
       "kind": "Corriente",
-      "primaryLine": "F",
+      "primaryLine": "G",
       "summary": "Al final vas a poder recorrer la historia argentina del virreinato al peronismo y discutirla desde distintos ángulos.",
       "outcome": "Al final vas a poder recorrer la historia argentina del virreinato al peronismo y discutirla desde distintos ángulos.",
       "stops": [
@@ -5968,7 +6007,7 @@
       "slug": "obediencia-maldad-y-poder",
       "title": "Obediencia, maldad y poder",
       "kind": "Corriente",
-      "primaryLine": "F",
+      "primaryLine": "G",
       "summary": "Al final vas a poder explicar cómo gente común participa del mal, con Milgram y Arendt como base.",
       "outcome": "Al final vas a poder explicar cómo gente común participa del mal, con Milgram y Arendt como base.",
       "stops": [
@@ -6003,7 +6042,7 @@
       "slug": "liberalismo-de-locke-a-huemer",
       "title": "Liberalismo: de Locke a Huemer",
       "kind": "Corriente",
-      "primaryLine": "D",
+      "primaryLine": "G",
       "summary": "Al final vas a poder explicar de dónde sale la idea de libertad individual y qué le exige el liberalismo al Estado.",
       "outcome": "Al final vas a poder explicar de dónde sale la idea de libertad individual y qué le exige el liberalismo al Estado.",
       "stops": [
@@ -6043,7 +6082,7 @@
       "slug": "economia-desde-cero",
       "title": "Economía desde cero",
       "kind": "Objetivo",
-      "primaryLine": "D",
+      "primaryLine": "E",
       "summary": "Al final vas a poder explicar cómo piensan los economistas de mercado y tener la base para arrancar un manual de micro y macro.",
       "outcome": "Al final vas a poder explicar cómo piensan los economistas de mercado y tener la base para arrancar un manual de micro y macro.",
       "stops": [
@@ -6148,7 +6187,7 @@
       "slug": "escribir-mejor-codigo",
       "title": "Escribir mejor código",
       "kind": "Objetivo",
-      "primaryLine": "I",
+      "primaryLine": "K",
       "summary": "Al final vas a poder escribir código legible, aplicar patrones sin forzarlos y refactorizar con criterio.",
       "outcome": "Al final vas a poder escribir código legible, aplicar patrones sin forzarlos y refactorizar con criterio.",
       "stops": [
@@ -6188,7 +6227,7 @@
       "slug": "arquitectura-de-software",
       "title": "Arquitectura de software",
       "kind": "Objetivo",
-      "primaryLine": "J",
+      "primaryLine": "D",
       "summary": "Al final vas a poder elegir un estilo de arquitectura y justificar decisiones entre monolito, microservicios y datos.",
       "outcome": "Al final vas a poder elegir un estilo de arquitectura y justificar decisiones entre monolito, microservicios y datos.",
       "stops": [
@@ -6223,7 +6262,7 @@
       "slug": "crecer-como-desarrollador",
       "title": "Crecer como desarrollador",
       "kind": "Objetivo",
-      "primaryLine": "I",
+      "primaryLine": "K",
       "summary": "Al final vas a poder planear tu carrera, moverte en equipos de software y comunicarte mejor como profesional.",
       "outcome": "Al final vas a poder planear tu carrera, moverte en equipos de software y comunicarte mejor como profesional.",
       "stops": [
@@ -6268,7 +6307,7 @@
       "slug": "armar-una-startup",
       "title": "Armar una startup",
       "kind": "Objetivo",
-      "primaryLine": "H",
+      "primaryLine": "J",
       "summary": "Al final vas a poder validar una idea antes de construirla, usar tus ventajas y reconocer cómo fracasan las startups.",
       "outcome": "Al final vas a poder validar una idea antes de construirla, usar tus ventajas y reconocer cómo fracasan las startups.",
       "stops": [
@@ -6298,7 +6337,7 @@
       "slug": "habitos-y-foco",
       "title": "Hábitos, foco y atención",
       "kind": "Objetivo",
-      "primaryLine": "G",
+      "primaryLine": "H",
       "summary": "Al final vas a poder armar hábitos que se sostengan y proteger tu atención del celular y las distracciones.",
       "outcome": "Al final vas a poder armar hábitos que se sostengan y proteger tu atención del celular y las distracciones.",
       "stops": [
@@ -6348,7 +6387,7 @@
       "slug": "aprender-a-aprender",
       "title": "Aprender a aprender",
       "kind": "Objetivo",
-      "primaryLine": "G",
+      "primaryLine": "H",
       "summary": "Al final vas a poder estudiar con técnicas respaldadas: tomar notas, recuperar de memoria y leer evidencia sobre aprendizaje.",
       "outcome": "Al final vas a poder estudiar con técnicas respaldadas: tomar notas, recuperar de memoria y leer evidencia sobre aprendizaje.",
       "stops": [
@@ -6418,7 +6457,7 @@
       "slug": "ia-riesgos-y-seguridad",
       "title": "IA: riesgos y seguridad",
       "kind": "Objetivo",
-      "primaryLine": "K",
+      "primaryLine": "I",
       "summary": "Al final vas a poder explicar los riesgos de la IA, de los daños de hoy al problema del control, y leer papers de seguridad.",
       "outcome": "Al final vas a poder explicar los riesgos de la IA, de los daños de hoy al problema del control, y leer papers de seguridad.",
       "stops": [
