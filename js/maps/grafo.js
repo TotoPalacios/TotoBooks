@@ -1,0 +1,374 @@
+// radial polar metro map (Grafo view)
+
+import { esc } from "../icons.js";
+import { createViewportController } from "./viewport.js";
+
+const ZONE_RADII = {
+  0: 0,
+  1: 185,
+  2: 345,
+  3: 500,
+  4: 640
+};
+const HUB_RADIUS = 768;
+const VIEWBOX = [-900, -900, 1800, 1800];
+
+function polarToXY(r, angleDeg) {
+  const rad = ((angleDeg - 90) * Math.PI) / 180;
+  return {
+    x: r * Math.cos(rad),
+    y: r * Math.sin(rad)
+  };
+}
+
+function computeGrafoLayout(catalog) {
+  const lineAngles = new Map();
+  const step = 360 / catalog.lines.length;
+  catalog.lines.forEach((line, i) => {
+    lineAngles.set(line.code, i * step + 22.5);
+  });
+
+  const groups = new Map();
+  for (const book of catalog.books) {
+    if (book.isOrigin) continue;
+    const key = `${book.line}:${book.zone}`;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(book);
+  }
+  for (const [, list] of groups) {
+    list.sort((a, b) => a.title.localeCompare(b.title, "es"));
+  }
+
+  const positions = new Map();
+  positions.set(catalog.origin.slug, { x: 0, y: 0, r: 0, angle: 0 });
+
+  for (const book of catalog.books) {
+    if (book.isOrigin) continue;
+    const baseAngle = lineAngles.get(book.line) ?? 0;
+    const list = groups.get(`${book.line}:${book.zone}`) || [book];
+    const idx = list.indexOf(book);
+    const spread = list.length === 1 ? 0 : Math.min(20, 32 / list.length);
+    const offset = (idx - (list.length - 1) / 2) * spread;
+    const angle = (baseAngle + offset + 360) % 360;
+    const r = ZONE_RADII[book.zone] ?? 300;
+    const { x, y } = polarToXY(r, angle);
+    positions.set(book.slug, { x, y, r, angle });
+  }
+
+  return { lineAngles, positions };
+}
+
+function radialEdgePath(a, b) {
+  if (!a || !b) return "";
+  if (a.r === 0) {
+    return `M ${a.x.toFixed(1)} ${a.y.toFixed(1)} L ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
+  }
+  // bend gently through the parent's radius or a midpoint radius for clean metro curves
+  const midR = (a.r + b.r) / 2;
+  const delta = ((b.angle - a.angle + 540) % 360) - 180;
+  const c1 = polarToXY(midR, a.angle + delta * 0.25);
+  const c2 = polarToXY(midR, b.angle - delta * 0.25);
+  return `M ${a.x.toFixed(1)} ${a.y.toFixed(1)} C ${c1.x.toFixed(1)} ${c1.y.toFixed(1)}, ${c2.x.toFixed(1)} ${c2.y.toFixed(1)}, ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
+}
+
+function transferArcPath(a, b) {
+  const mx = (a.x + b.x) / 2;
+  const my = (a.y + b.y) / 2;
+  const qx = mx * 0.78;
+  const qy = my * 0.78;
+  return `M ${a.x.toFixed(1)} ${a.y.toFixed(1)} Q ${qx.toFixed(1)} ${qy.toFixed(1)}, ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
+}
+
+function nodeRadius(book) {
+  if (book.isOrigin) return 15;
+  if (book.tier === "imperdible") return 9.5;
+  if (book.tier === "recomendado") return 7.8;
+  if (book.tier === "por-leer") return 7.4;
+  return 6.6;
+}
+
+function nodeStrokeWidth(book) {
+  if (book.isOrigin) return 4;
+  if (book.tier === "imperdible") return 3.8;
+  if (book.tier === "recomendado") return 2.4;
+  if (book.tier === "por-leer") return 2.2;
+  return 1.5;
+}
+
+function shortTitle(title) {
+  return title.length > 18 ? `${title.slice(0, 16)}...` : title;
+}
+
+export function renderGrafoMap({ container, catalog, state, onSelectBook, onSelectLine }) {
+  const { lineAngles, positions } = computeGrafoLayout(catalog);
+  const selectedSlug = state.selectedBookSlug;
+  const pathBooks = selectedSlug ? catalog.getPathFromOrigin(selectedSlug) : [];
+  const pathSlugs = new Set(pathBooks.map((b) => b.slug));
+  const pathEdgeKeys = new Set();
+  for (let i = 1; i < pathBooks.length; i += 1) {
+    pathEdgeKeys.add(`${pathBooks[i - 1].slug}->${pathBooks[i].slug}`);
+  }
+
+  const hasFilter = Boolean(state.activeLineSlug || state.query.trim() || state.activeTiers.size < 4);
+  const activeFilterSet = new Set();
+  for (const book of catalog.books) {
+    if (catalog.matchesFilters(book, state)) {
+      activeFilterSet.add(book.slug);
+    }
+  }
+
+  const zoneRingsSvg = [1, 2, 3, 4].map((z) => {
+    const r = ZONE_RADII[z];
+    return `
+      <circle class="zone-ring" cx="0" cy="0" r="${r}"/>
+      <text class="zone-num" x="0" y="${-(r - 16)}" text-anchor="middle">${z}</text>
+      <text class="zone-num" x="0" y="${r + 14}" text-anchor="middle">${z}</text>
+    `;
+  }).join("");
+
+  // faint radial guide spokes terminating at each outer line disc
+  const lineSpokesSvg = catalog.lines.map((line) => {
+    const angle = lineAngles.get(line.code);
+    const p1 = polarToXY(ZONE_RADII[1] - 40, angle);
+    const p2 = polarToXY(HUB_RADIUS - 28, angle);
+    const dimmed = state.activeLineSlug && state.activeLineSlug !== line.slug;
+    return `<line x1="${p1.x.toFixed(1)}" y1="${p1.y.toFixed(1)}" x2="${p2.x.toFixed(1)}" y2="${p2.y.toFixed(1)}" stroke="${esc(line.hex)}" stroke-width="1" opacity="${dimmed ? 0.06 : 0.14}"/>`;
+  }).join("");
+
+  // base edges between parent and child
+  const baseEdgesSvg = catalog.books
+    .filter((b) => !b.isOrigin && b.from)
+    .map((book) => {
+      const parent = catalog.booksBySlug.get(book.from);
+      if (!parent) return "";
+      const a = positions.get(parent.slug);
+      const b = positions.get(book.slug);
+      const line = catalog.getLineForBook(book);
+      const color = line?.hex || "#f4efe4";
+      const key = `${parent.slug}->${book.slug}`;
+      const isPath = pathEdgeKeys.has(key);
+      const matches = activeFilterSet.has(book.slug);
+      const dimmed = (selectedSlug && !isPath) || (hasFilter && !matches && !isPath);
+      const classes = ["edge-base"];
+      if (book.status === "por-leer") classes.push("edge-base--wish");
+      else if (book.walkGap) classes.push("edge-base--gap");
+      if (dimmed) classes.push("is-dimmed");
+      const sw = isPath ? 3.5 : book.status === "por-leer" ? 1.8 : 2.2;
+      return `<path class="${classes.join(" ")}" d="${radialEdgePath(a, b)}" stroke="${esc(color)}" stroke-width="${sw}" opacity="${isPath ? 0.95 : 0.72}"/>`;
+    })
+    .join("");
+
+  // subtle cross-line combination arcs when a line or book matches
+  const transferEdges = [];
+  if (selectedSlug) {
+    const sel = catalog.booksBySlug.get(selectedSlug);
+    if (sel && Array.isArray(sel.combinations)) {
+      const pA = positions.get(sel.slug);
+      for (const comboCode of sel.combinations) {
+        const peer = catalog.books.find((b) => b.line === comboCode && Math.abs(b.zone - sel.zone) <= 1 && b.slug !== sel.slug);
+        if (peer && positions.has(peer.slug)) {
+          const pB = positions.get(peer.slug);
+          transferEdges.push(`<path class="edge-transfer" style="opacity:0.55" d="${transferArcPath(pA, pB)}" stroke="${esc(catalog.linesByCode.get(comboCode)?.hex || "#f4efe4")}"/>`);
+        }
+      }
+    }
+  }
+
+  // animated illuminated route trace from KM 0 to selected station
+  const defs = [];
+  const traceSvg = [];
+  if (pathBooks.length > 1) {
+    const n = pathBooks.length - 1;
+    for (let i = 1; i < pathBooks.length; i += 1) {
+      const prev = pathBooks[i - 1];
+      const curr = pathBooks[i];
+      const a = positions.get(prev.slug);
+      const b = positions.get(curr.slug);
+      const line = catalog.getLineForBook(curr);
+      const color = line?.hex || "#e5a93c";
+      const d = radialEdgePath(a, b);
+      if (curr.walkGap) {
+        const maskId = `grafo-walk-${i}`;
+        defs.push(`
+          <mask id="${maskId}">
+            <path class="walk-mask-path" pathLength="1" d="${d}" style="--i:${i - 1};--n:${n};"/>
+          </mask>
+        `);
+        traceSvg.push(`<path d="${d}" fill="none" stroke="${esc(color)}" stroke-width="4.5" stroke-dasharray="6 6" mask="url(#${maskId})"/>`);
+      } else {
+        traceSvg.push(`<path class="edge-trace" pathLength="1" d="${d}" stroke="${esc(color)}" stroke-width="4.5" style="--trace-color:${esc(color)};--i:${i - 1};--n:${n};"/>`);
+      }
+    }
+  }
+
+  // outer clickable line discs
+  const hubsSvg = catalog.lines.map((line) => {
+    const angle = lineAngles.get(line.code);
+    const p = polarToXY(HUB_RADIUS, angle);
+    const isActive = state.activeLineSlug === line.slug;
+    const dimmed = state.activeLineSlug && !isActive;
+    const labelY = p.y > 0 ? p.y + 39 : p.y - 34;
+    return `
+      <g class="line-hub ${isActive ? "is-active" : ""} ${dimmed ? "is-dimmed" : ""}" data-line-slug="${esc(line.slug)}" role="button" tabindex="0" aria-label="Filtrar línea ${esc(line.code)}: ${esc(line.name)}">
+        <circle class="line-hub__disc" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="22" fill="${esc(line.hex)}" stroke="${isActive ? "#f4efe4" : "#081110"}" stroke-width="${isActive ? 3.5 : 2}"/>
+        <text class="line-hub__code" x="${p.x.toFixed(1)}" y="${p.y.toFixed(1)}">${esc(line.code)}</text>
+        <text class="line-hub__name" x="${p.x.toFixed(1)}" y="${labelY.toFixed(1)}" text-anchor="middle">${esc(line.shortName)}</text>
+      </g>
+    `;
+  }).join("");
+
+  // stations
+  const nodesSvg = catalog.books.map((book) => {
+    const pos = positions.get(book.slug);
+    const line = catalog.getLineForBook(book);
+    const color = line?.hex || "#f4efe4";
+    const isRead = state.readBooks.has(book.slug);
+    const isSelected = selectedSlug === book.slug;
+    const isPath = pathSlugs.has(book.slug);
+    const matches = activeFilterSet.has(book.slug);
+    const dimmed = (selectedSlug && !isPath) || (hasFilter && !matches && !isPath);
+
+    const r = nodeRadius(book);
+    const sw = nodeStrokeWidth(book);
+    const strokeDash = book.status === "por-leer" && !isRead ? 'stroke-dasharray="4 3"' : "";
+    const fill = isRead ? color : book.isOrigin ? "#081110" : "#0d1918";
+
+    const classes = ["station-node"];
+    if (book.isOrigin) classes.push("is-origin");
+    if (isSelected) classes.push("is-selected");
+    if (isPath) classes.push("is-path");
+    if (dimmed) classes.push("is-dimmed");
+
+    // orient labels slightly away from the spoke and flip on left hemisphere so text stays upright
+    let labelEl = "";
+    if (book.isOrigin) {
+      labelEl = `<text class="station-node__label" x="0" y="29" text-anchor="middle">KM 0 · FICCIONES</text>`;
+    } else {
+      const normAngle = (pos.angle + 360) % 360;
+      const isLeft = normAngle > 180;
+      const textAngle = isLeft ? normAngle - 270 : normAngle - 90;
+      const anchor = isLeft ? "end" : "start";
+      const dx = isLeft ? -(r + 8) : (r + 8);
+      const dy = book.zone === 4 ? -6 : 4;
+      labelEl = `
+        <g transform="rotate(${textAngle.toFixed(1)})">
+          <text class="station-node__label" x="${dx}" y="${dy}" text-anchor="${anchor}">${esc(shortTitle(book.title))}</text>
+          ${book.status === "por-leer" ? `<text class="station-node__sublabel" x="${dx}" y="${dy + 10}" text-anchor="${anchor}">POR LEER</text>` : ""}
+        </g>
+      `;
+    }
+
+    return `
+      <g class="${classes.join(" ")}" transform="translate(${pos.x.toFixed(1)} ${pos.y.toFixed(1)})" data-book-slug="${esc(book.slug)}" data-tier="${esc(book.tier)}" role="button" tabindex="0" aria-label="${esc(book.title)} - ${esc(book.author)}">
+        <circle class="station-node__halo" r="${r + 7}"/>
+        <circle class="station-node__hit" r="${Math.max(18, r + 10)}"/>
+        <circle class="station-node__ring" r="${r}" fill="${esc(fill)}" stroke="${esc(color)}" stroke-width="${sw}" ${strokeDash}/>
+        ${book.isOrigin ? `<circle r="4.5" fill="#e5a93c"/>` : ""}
+        ${labelEl}
+      </g>
+    `;
+  }).join("");
+
+  container.innerHTML = `
+    <div class="map-viewport" data-density="${esc(state.densidad)}">
+      <svg class="map-svg" viewBox="${VIEWBOX.join(" ")}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Mapa radial de lecturas TotoBooks">
+        <defs>${defs.join("")}</defs>
+        <g class="map-camera">
+          ${zoneRingsSvg}
+          ${lineSpokesSvg}
+          ${baseEdgesSvg}
+          ${transferEdges.join("")}
+          ${traceSvg.join("")}
+          ${hubsSvg}
+          ${nodesSvg}
+        </g>
+      </svg>
+      <div class="map-callout" hidden></div>
+    </div>
+  `;
+
+  const vpEl = container.querySelector(".map-viewport");
+  const camera = container.querySelector(".map-camera");
+  const callout = container.querySelector(".map-callout");
+  let controller = null;
+
+  const updateCallout = () => {
+    if (!controller || !selectedSlug) {
+      callout.hidden = true;
+      return;
+    }
+    const book = catalog.booksBySlug.get(selectedSlug);
+    const pos = positions.get(selectedSlug);
+    if (!book || !pos) {
+      callout.hidden = true;
+      return;
+    }
+    const line = catalog.getLineForBook(book);
+    const pt = controller.worldToScreen(pos.x, pos.y);
+    callout.hidden = false;
+    callout.style.left = `${pt.left}px`;
+    callout.style.top = `${pt.top}px`;
+    callout.innerHTML = `
+      <span class="line-disc line-disc--sm ${book.isOrigin ? "line-disc--km0" : ""}" style="--line-color:${esc(line?.hex || "#f4efe4")}">${book.isOrigin ? "KM0" : esc(line?.code || "")}</span>
+      <span class="map-callout__text">
+        <span class="map-callout__title">${esc(book.title)}</span>
+        <span class="map-callout__meta">${esc(catalog.getZoneLabel(book.zone))}${book.status === "por-leer" ? " · Por leer" : ""}</span>
+      </span>
+    `;
+  };
+
+  controller = createViewportController({
+    container: vpEl,
+    group: camera,
+    viewBox: VIEWBOX,
+    onChange: updateCallout
+  });
+
+  if (selectedSlug) {
+    requestAnimationFrame(updateCallout);
+  }
+
+  vpEl.addEventListener("click", (e) => {
+    if (controller.wasDragged()) {
+      controller.resetDragged();
+      return;
+    }
+    const hub = e.target.closest("[data-line-slug]");
+    if (hub) {
+      const slug = hub.dataset.lineSlug;
+      onSelectLine(state.activeLineSlug === slug ? null : slug);
+      return;
+    }
+    const node = e.target.closest("[data-book-slug]");
+    if (node) {
+      onSelectBook(node.dataset.bookSlug);
+    }
+  });
+
+  vpEl.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter" && e.key !== " ") return;
+    const node = e.target.closest("[data-book-slug]");
+    if (node) {
+      e.preventDefault();
+      onSelectBook(node.dataset.bookSlug);
+      return;
+    }
+    const hub = e.target.closest("[data-line-slug]");
+    if (hub) {
+      e.preventDefault();
+      const slug = hub.dataset.lineSlug;
+      onSelectLine(state.activeLineSlug === slug ? null : slug);
+    }
+  });
+
+  return {
+    fit: () => controller.fit(0.92),
+    zoomBy: (f) => controller.zoomBy(f),
+    centerSelected: () => {
+      if (!selectedSlug) return controller.fit(0.92);
+      const pos = positions.get(selectedSlug);
+      if (pos) controller.centerOn(pos.x, pos.y, 1.55);
+    },
+    destroy: () => controller.destroy()
+  };
+}

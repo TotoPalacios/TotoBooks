@@ -1,0 +1,116 @@
+/* design tokens for TotoBooks: forest-obsidian enamel, warm ivory signage, brass accents */
+
+:root {
+  color-scheme: dark;
+
+  /* surfaces */
+  --bg-sunken: #081110;
+  --bg: #0d1918;
+  --surface: #132321;
+  --surface-raised: #1b302d;
+  --surface-elevated: #243e3a;
+  --rule: #2c4944;
+  --rule-subtle: #1f3532;
+
+  /* ink and frames */
+  --fg: #f4efe4;
+  --fg-secondary: #d7d2c5;
+  --fg-muted: #9eb0aa;
+  --fg-faint: #677b75;
+  --fg-on-light: #081110;
+  --rule-strong: #f4efe4;
+
+  /* semantic accents */
+  --accent-brass: #e5a93c;
+  --accent-brass-hover: #f0bc5e;
+  --accent-wish: #4fd1c5;
+  --focus: var(--accent-brass);
+  --dim-opacity: 0.28;
+
+  /* eight line inks (no purple-on-dark) */
+  --ink-a: #38bdf8;
+  --ink-b: #fb7185;
+  --ink-c: #f5b841;
+  --ink-d: #fb923c;
+  --ink-e: #4ade80;
+  --ink-f: #a3e635;
+  --ink-g: #2dd4bf;
+  --ink-h: #f4a28c;
+  --ink-km0: #f4efe4;
+
+  /* typography */
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.96875rem;
+  --text-lg: 1.15rem;
+  --text-xl: 1.45rem;
+  --text-2xl: 2.15rem;
+  --text-3xl: 3.15rem;
+  --text-4xl: 4.25rem;
+
+  --leading-tight: 0.94;
+  --leading-snug: 1.18;
+  --leading-body: 1.55;
+  --tracking-sign: 0.06em;
+  --tracking-label: 0.1em;
+
+  /* spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.35rem;
+  --space-6: 1.75rem;
+  --space-7: 2.5rem;
+  --space-8: 4rem;
+
+  /* layout dimensions */
+  --sidebar-width: 19.5rem;
+  --panel-width: 23rem;
+  --header-height: 4rem;
+  --rule-width: 2px;
+  --hairline: 1px;
+  --radius: 2px;
+  --radius-disc: 999px;
+
+  /* shadows and translucency */
+  --shadow-panel: 0 20px 52px -12px rgba(2, 8, 7, 0.78), 0 2px 8px rgba(2, 8, 7, 0.55);
+  --shadow-hud: 0 12px 30px -10px rgba(2, 8, 7, 0.72), 0 1px 4px rgba(2, 8, 7, 0.45);
+  --hud-bg: color-mix(in srgb, var(--bg-sunken) 88%, transparent);
+  --canvas-gradient: radial-gradient(ellipse at 50% 48%, #152825 0%, #0d1918 58%, #081110 100%);
+
+  /* motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 0.14s;
+  --dur-base: 0.26s;
+  --dur-route: 0.68s;
+
+  /* z-index layers */
+  --z-map: 1;
+  --z-hud: 15;
+  --z-popover: 25;
+  --z-sidebar: 30;
+  --z-panel: 40;
+  --z-header: 50;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0s;
+    --dur-base: 0s;
+    --dur-route: 0s;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

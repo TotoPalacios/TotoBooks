@@ -1,0 +1,1496 @@
+{
+  "meta": {
+    "title": "TotoBooks",
+    "tagline": "Libros que recomiendo y libros que me gustaría leer.",
+    "owner": "Toto Palacios",
+    "repo": "TotoPalacios/TotoBooks",
+    "originSlug": "ficciones"
+  },
+  "zones": [
+    {
+      "zone": 1,
+      "label": "Entrada",
+      "description": "Libros directos para arrancar en la línea sin rodeos."
+    },
+    {
+      "zone": 2,
+      "label": "Recorrido",
+      "description": "Lecturas que suman contexto, método y cruces con otras líneas."
+    },
+    {
+      "zone": 3,
+      "label": "Profundidad",
+      "description": "Obras más densas que cambian cómo mirás el tema."
+    },
+    {
+      "zone": 4,
+      "label": "Especialista",
+      "description": "Clásicos largos o exigentes para ir a fondo."
+    }
+  ],
+  "lines": [
+    {
+      "code": "A",
+      "slug": "ingenieria",
+      "name": "Ingeniería y Software",
+      "shortName": "Software",
+      "colorVar": "--ink-a",
+      "hex": "#38bdf8",
+      "description": "Cómo se construyen computadoras, código mantenible y sistemas distribuidos que aguantan el uso real."
+    },
+    {
+      "code": "B",
+      "slug": "ciencia",
+      "name": "Ciencia y Sistemas",
+      "shortName": "Ciencia",
+      "colorVar": "--ink-b",
+      "hex": "#fb7185",
+      "description": "Información, física, evolución y cómo pensar en bucles de retroalimentación y sistemas complejos."
+    },
+    {
+      "code": "C",
+      "slug": "filosofia",
+      "name": "Filosofía y Pensamiento",
+      "shortName": "Filosofía",
+      "colorVar": "--ink-c",
+      "hex": "#f5b841",
+      "description": "Estoicismo, sentido, ética y las preguntas de base para no vivir en piloto automático."
+    },
+    {
+      "code": "D",
+      "slug": "historia",
+      "name": "Historia y Sociedad",
+      "shortName": "Historia",
+      "colorVar": "--ink-d",
+      "hex": "#fb923c",
+      "description": "Instituciones, ciudades, rutas comerciales y cómo llegamos a organizarnos como lo hacemos."
+    },
+    {
+      "code": "E",
+      "slug": "diseno",
+      "name": "Diseño, Arte y Oficio",
+      "shortName": "Diseño",
+      "colorVar": "--ink-e",
+      "hex": "#4ade80",
+      "description": "Interfaces, grillas, narrativa visual y el costado artesanal de hacer cosas claras y expresivas."
+    },
+    {
+      "code": "F",
+      "slug": "economia",
+      "name": "Economía y Estrategia",
+      "shortName": "Estrategia",
+      "colorVar": "--ink-f",
+      "hex": "#a3e635",
+      "description": "Incentivos, riesgo, decisiones bajo incertidumbre y cómo pensar ventajas que duran."
+    },
+    {
+      "code": "G",
+      "slug": "mente",
+      "name": "Mente, Hábitos y Foco",
+      "shortName": "Mente",
+      "colorVar": "--ink-g",
+      "hex": "#2dd4bf",
+      "description": "Atención, memoria, sesgos cognitivos y sistemas cotidianos para estudiar y trabajar mejor."
+    },
+    {
+      "code": "H",
+      "slug": "ficcion",
+      "name": "Ficción y Literatura",
+      "shortName": "Ficción",
+      "colorVar": "--ink-h",
+      "hex": "#f4a28c",
+      "description": "Cuentos y novelas que juegan con el tiempo, la escala, el lenguaje y lo humano."
+    }
+  ],
+  "books": [
+    {
+      "slug": "ficciones",
+      "title": "Ficciones",
+      "author": "Jorge Luis Borges",
+      "year": 1944,
+      "format": "Libro",
+      "pages": 218,
+      "isbn": "9780802130303",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 0,
+      "line": "KM0",
+      "isOrigin": true,
+      "combinations": ["C", "H", "B"],
+      "from": null,
+      "personalNote": "El kilómetro cero de esta red. En pocos cuentos Borges mete laberintos, bibliotecas infinitas, tiempo bifurcado e ideas que siguen dialogando con la computación y la filosofía.",
+      "synopsis": "Antología de cuentos breves publicada en dos partes (El jardín de senderos que se bifurcan y Artificios), donde lo fantástico funciona como experimento mental.",
+      "takeaways": [
+        "La Biblioteca de Babel anticipa preguntas sobre información, combinatoria y sentido.",
+        "Leerlo despacio entrena el gusto por las estructuras precisas y las ideas condensadas."
+      ],
+      "tags": ["borges", "argentina", "cuentos", "laberintos", "origen", "clasico", "literatura"]
+    },
+
+    {
+      "slug": "code",
+      "title": "Code",
+      "subtitleEs": "El lenguaje oculto del hardware y el software",
+      "author": "Charles Petzold",
+      "year": 1999,
+      "format": "Libro",
+      "pages": 400,
+      "isbn": "9780735611313",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 1,
+      "line": "A",
+      "combinations": ["B"],
+      "from": "ficciones",
+      "personalNote": "La mejor puerta de entrada para entender qué pasa de verdad adentro de una computadora, sin asumir que sabés electrónica ni matemática avanzada.",
+      "synopsis": "Arranca con linternas, código Morse y braille para ir armando relés, compuertas lógicas, memoria y un procesador básico paso a paso.",
+      "takeaways": [
+        "Muestra que la abstracción en capas es la herramienta central de la informática.",
+        "Te saca el miedo a mirar por debajo del lenguaje de alto nivel."
+      ],
+      "tags": ["hardware", "binario", "cpu", "compuertas", "petzold", "fundamentos"]
+    },
+    {
+      "slug": "pragmatic-programmer",
+      "title": "The Pragmatic Programmer",
+      "subtitleEs": "El programador pragmático",
+      "author": "David Thomas y Andrew Hunt",
+      "year": 1999,
+      "format": "Libro",
+      "pages": 352,
+      "isbn": "9780135957059",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 1,
+      "line": "A",
+      "combinations": ["E"],
+      "from": "ficciones",
+      "personalNote": "Sirve para ordenar hábitos de laburo cuando ya tirás código todos los días y querés dejar de apagar incendios repetidos.",
+      "synopsis": "Colección de principios prácticos sobre ortogonalidad, automatización, depuración, estimaciones y cómo mantener el código vivo a lo largo del tiempo.",
+      "takeaways": [
+        "Invertir en feedback rápido y automatización paga intereses en cada proyecto.",
+        "El software se pudre de a poco cuando dejás pasar pequeñas ventanas rotas."
+      ],
+      "tags": ["oficio", "buenas practicas", "software", "pragmatico", "desarrollo"]
+    },
+    {
+      "slug": "philosophy-of-software-design",
+      "title": "A Philosophy of Software Design",
+      "subtitleEs": "Filosofía del diseño de software",
+      "author": "John Ousterhout",
+      "year": 2018,
+      "format": "Libro",
+      "pages": 190,
+      "isbn": "9781732102217",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 2,
+      "line": "A",
+      "combinations": ["E"],
+      "from": "code",
+      "personalNote": "Cortito, directo y sin humo. La idea de módulos profundos te cambia el criterio para decidir dónde cortar una interfaz.",
+      "synopsis": "Un curso condensado sobre cómo pelear contra la complejidad accidental en sistemas reales, con ejemplos concretos de APIs, comentarios y manejo de errores.",
+      "takeaways": [
+        "Un buen módulo tiene interfaz chica y esconde complejidad adentro.",
+        "Comentar el porqué ahorra horas al que vuelve a tocar el archivo meses después."
+      ],
+      "tags": ["arquitectura", "complejidad", "modulos profundos", "ousterhout", "diseno"]
+    },
+    {
+      "slug": "refactoring",
+      "title": "Refactoring",
+      "subtitleEs": "Mejorando el diseño de código existente",
+      "author": "Martin Fowler",
+      "year": 1999,
+      "format": "Libro",
+      "pages": 448,
+      "isbn": "9780134757599",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 2,
+      "line": "A",
+      "combinations": [],
+      "from": "pragmatic-programmer",
+      "personalNote": "Lo tengo en la lista para formalizar el catálogo de transformaciones chicas y seguras cuando toca limpiar código legado.",
+      "synopsis": "Catálogo de técnicas paso a paso para mejorar la estructura interna de un programa sin cambiar su comportamiento observable.",
+      "takeaways": [
+        "Combina bien con tests automáticos para mover código sin romper nada.",
+        "Da nombre compartido a olores de código frecuentes."
+      ],
+      "tags": ["refactor", "fowler", "codigo legado", "tests", "mantenimiento"]
+    },
+    {
+      "slug": "ddia",
+      "title": "Designing Data-Intensive Applications",
+      "subtitleEs": "Diseño de aplicaciones intensivas en datos",
+      "author": "Martin Kleppmann",
+      "year": 2017,
+      "format": "Libro",
+      "pages": 611,
+      "isbn": "9781449373320",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 3,
+      "line": "A",
+      "combinations": ["B"],
+      "from": "philosophy-of-software-design",
+      "walkGap": {
+        "kind": "short",
+        "note": "Conviene haber peleado un poco con bases de datos, índices o colas antes de encararlo."
+      },
+      "personalNote": "El mapa más claro que leí sobre replicación, particionado, consenso y trade-offs reales de backends modernos.",
+      "synopsis": "Recorre los cimientos de bases de datos, logs, streaming y sistemas distribuidos explicando qué puede fallar y por qué las herramientas eligen compromisos distintos.",
+      "takeaways": [
+        "No hay arquitectura perfecta: todo es elegir qué falla tolerar.",
+        "Entender logs y estructuras de almacenamiento explica casi toda la infraestructura actual."
+      ],
+      "tags": ["kleppmann", "distribuidos", "bases de datos", "backend", "replicacion", "consenso"]
+    },
+    {
+      "slug": "ostep",
+      "title": "Operating Systems: Three Easy Pieces",
+      "subtitleEs": "Sistemas operativos en tres piezas",
+      "author": "Remzi y Andrea Arpaci-Dusseau",
+      "year": 2018,
+      "format": "Libro",
+      "pages": 720,
+      "isbn": "9781985086593",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 3,
+      "line": "A",
+      "combinations": [],
+      "from": "code",
+      "walkGap": {
+        "kind": "long",
+        "note": "Pide leer algo de C y paciencia para jugar con procesos y memoria en Linux."
+      },
+      "personalNote": "Me falta encararlo completo para cerrar los huecos entre hardware y software: virtualización, concurrencia y persistencia.",
+      "synopsis": "Texto claro y accesible que divide los sistemas operativos en tres pilares: virtualización de CPU y memoria, concurrencia y almacenamiento persistente.",
+      "takeaways": [
+        "Explica cómo el sistema operativo reparte recursos compartidos sin volverse lento.",
+        "Se complementa bien con experimentos chicos en terminal."
+      ],
+      "tags": ["sistemas operativos", "linux", "concurrencia", "memoria", "procesos", "ostep"]
+    },
+    {
+      "slug": "sicp",
+      "title": "Structure and Interpretation of Computer Programs",
+      "subtitleEs": "Estructura e interpretación de programas",
+      "author": "Harold Abelson y Gerald Jay Sussman",
+      "year": 1985,
+      "format": "Libro",
+      "pages": 657,
+      "isbn": "9780262510875",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 4,
+      "line": "A",
+      "combinations": ["B", "C"],
+      "from": "ddia",
+      "walkGap": {
+        "kind": "long",
+        "note": "Es un salto exigente: conviene sentarse a hacer los ejercicios en Scheme o Lisp."
+      },
+      "personalNote": "Uno de esos clásicos que todos mencionan como rito de paso. Quiero leerlo con tiempo para pensar programas como procesos mentales, no solo recetas.",
+      "synopsis": "Curso mítico del MIT que usa Scheme para explorar abstracción funcional, estado, evaluación diferida y construcción de intérpretes.",
+      "takeaways": [
+        "Difumina la frontera entre código y datos.",
+        "Enseña a construir pequeños lenguajes para resolver problemas."
+      ],
+      "tags": ["sicp", "lisp", "scheme", "mit", "abstraccion", "interpretes"]
+    },
+
+    {
+      "slug": "cosmos",
+      "title": "Cosmos",
+      "author": "Carl Sagan",
+      "year": 1980,
+      "format": "Libro",
+      "pages": 365,
+      "isbn": "9780345539434",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 1,
+      "line": "B",
+      "combinations": ["D"],
+      "from": "ficciones",
+      "personalNote": "Divulgación escrita con asombro genuino. Te devuelve la escala de dónde estamos parados y por qué vale la pena hacerse preguntas.",
+      "synopsis": "Viaje por la historia de la astronomía, el método científico y el lugar de la humanidad en el universo observable.",
+      "takeaways": [
+        "Conecta ciencia con historia humana sin volver fría ninguna de las dos.",
+        "Muestra que el escepticismo sano y la curiosidad van juntos."
+      ],
+      "tags": ["astronomia", "sagan", "ciencia", "divulgacion", "universo"]
+    },
+    {
+      "slug": "what-if",
+      "title": "What If?",
+      "subtitleEs": "Respuestas científicas serias a preguntas absurdas",
+      "author": "Randall Munroe",
+      "year": 2014,
+      "format": "Libro",
+      "pages": 320,
+      "isbn": "9780544272996",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 1,
+      "line": "B",
+      "combinations": [],
+      "from": "ficciones",
+      "personalNote": "Ideal para desenchufar y reírse mientras aprendés estimaciones de orden de magnitud casi sin darte cuenta.",
+      "synopsis": "El creador de xkcd responde preguntas disparatadas de lectores usando física real, cuentas de servilleta y dibujos simples.",
+      "takeaways": [
+        "Enseña a modelar problemas raros partiendo de aproximaciones rápidas.",
+        "Hace visible lo contraintuitivo de la energía y las escalas."
+      ],
+      "tags": ["xkcd", "fisica", "estimacion", "humor", "munroe"]
+    },
+    {
+      "slug": "thinking-in-systems",
+      "title": "Thinking in Systems",
+      "subtitleEs": "Pensar en sistemas",
+      "author": "Donella Meadows",
+      "year": 2008,
+      "format": "Libro",
+      "pages": 240,
+      "isbn": "9781603580557",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 2,
+      "line": "B",
+      "combinations": ["F", "D"],
+      "from": "cosmos",
+      "personalNote": "Te da un lente muy práctico para entender por qué arreglar un síntoma en un sistema complejo suele empeorar otra punta.",
+      "synopsis": "Introducción accesible a stocks, flujos, demoras, bucles de refuerzo y puntos de palanca en ecología, economía y vida cotidiana.",
+      "takeaways": [
+        "Mirar estructuras explica conductas mejor que buscar culpables individuales.",
+        "Las demoras ocultas generan oscilaciones que cuesta anticipar."
+      ],
+      "tags": ["sistemas", "feedback", "bucles", "meadows", "complejidad"]
+    },
+    {
+      "slug": "selfish-gene",
+      "title": "The Selfish Gene",
+      "subtitleEs": "El gen egoísta",
+      "author": "Richard Dawkins",
+      "year": 1976,
+      "format": "Libro",
+      "pages": 360,
+      "isbn": "9780198788607",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 2,
+      "line": "B",
+      "combinations": ["F"],
+      "from": "what-if",
+      "personalNote": "Lo quiero leer para ver de primera mano cómo se piensa la evolución centrada en el replicador y de dónde salió el concepto original de meme.",
+      "synopsis": "Reinterpreta la selección natural poniendo el foco en los genes en lugar del individuo, explorando altruismo, cooperación y teoría de juegos.",
+      "takeaways": [
+        "Explica cómo la cooperación puede emerger sin intención central.",
+        "Introduce el término meme para la transmisión cultural."
+      ],
+      "tags": ["biologia", "evolucion", "dawkins", "teoria de juegos", "memes"]
+    },
+    {
+      "slug": "the-information",
+      "title": "The Information",
+      "subtitleEs": "La información: historia, teoría y diluvio",
+      "author": "James Gleick",
+      "year": 2011,
+      "format": "Libro",
+      "pages": 526,
+      "isbn": "9781400096237",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 3,
+      "line": "B",
+      "combinations": ["A", "D"],
+      "from": "thinking-in-systems",
+      "personalNote": "Conecta los tambores africanos, el telégrafo, Shannon, Turing y la Wikipedia en un mismo hilo. Es imposible no volver a pensar en Borges.",
+      "synopsis": "Historia de cómo la humanidad pasó de hablar y escribir a medir la información en bits, comprimirla y vivir rodeada de ruido.",
+      "takeaways": [
+        "Muestra que la teoría de la información nació para resolver problemas muy concretos de ruido.",
+        "Explica por qué más cantidad de datos no garantiza más significado."
+      ],
+      "tags": ["shannon", "turing", "bits", "entropia", "gleick", "comunicacion"]
+    },
+    {
+      "slug": "geb",
+      "title": "Gödel, Escher, Bach",
+      "subtitleEs": "Un eterno y grácil bucle",
+      "author": "Douglas Hofstadter",
+      "year": 1979,
+      "format": "Libro",
+      "pages": 777,
+      "isbn": "9780465026562",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 4,
+      "line": "B",
+      "combinations": ["C", "A", "E"],
+      "from": "the-information",
+      "walkGap": {
+        "kind": "long",
+        "note": "Libro largo y juguetón: mejor encararlo sin apuro y dejando tiempo para sus diálogos."
+      },
+      "personalNote": "El famoso monstruo de biblioteca que tengo pendiente hace años. Cruza lógica formal, música de Bach, grabados de Escher y mente.",
+      "synopsis": "Exploración creativa de la autorreferencia, los sistemas formales, la incompletitud de Gödel y cómo podría emerger la conciencia de reglas simples.",
+      "takeaways": [
+        "Usa metáforas visuales y musicales para volver palpables ideas lógicas.",
+        "Conecta directamente con Borges y con los límites de la computación."
+      ],
+      "tags": ["hofstadter", "godel", "escher", "bach", "autorreferencia", "conciencia"]
+    },
+
+    {
+      "slug": "meditaciones",
+      "title": "Meditaciones",
+      "author": "Marco Aurelio",
+      "year": 180,
+      "format": "Libro",
+      "pages": 254,
+      "isbn": "9780812968255",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 1,
+      "line": "C",
+      "combinations": ["G"],
+      "from": "ficciones",
+      "personalNote": "No es un libro escrito para venderse ni para dar cátedra: es el diario privado de alguien recordándose cómo no perder la cabeza. Se relee toda la vida.",
+      "synopsis": "Notas personales del emperador romano sobre templanza, deber, finitud y la diferencia entre lo que depende de uno y lo que no.",
+      "takeaways": [
+        "Separa los hechos de la historia ansiosa que te contás sobre ellos.",
+        "Conviene leerlo de a un párrafo por vez, no de corrido."
+      ],
+      "tags": ["estoicismo", "marco aurelio", "diario", "serenidad", "clasico"]
+    },
+    {
+      "slug": "cartas-a-lucilio",
+      "title": "Cartas a Lucilio",
+      "author": "Séneca",
+      "year": 65,
+      "format": "Libro",
+      "pages": 320,
+      "isbn": "9780140442106",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 1,
+      "line": "C",
+      "combinations": ["G"],
+      "from": "ficciones",
+      "personalNote": "Más cálido y conversacional que Marco Aurelio. La carta sobre el tiempo que se nos escapa entre distracciones pega fuerte hoy.",
+      "synopsis": "Epístolas dirigidas a un amigo donde Séneca baja el estoicismo a la vida diaria: amistad, uso del tiempo, lecturas y cómo encarar la incertidumbre.",
+      "takeaways": [
+        "Defiende leer pocos libros bien antes que devorar novedades sin pausa.",
+        "Tiene un tono cercano que envejece sorprendentemente bien."
+      ],
+      "tags": ["seneca", "estoicismo", "tiempo", "cartas", "filosofia practica"]
+    },
+    {
+      "slug": "mito-de-sisifo",
+      "title": "El mito de Sísifo",
+      "author": "Albert Camus",
+      "year": 1942,
+      "format": "Ensayo",
+      "pages": 160,
+      "isbn": "9780679733737",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 2,
+      "line": "C",
+      "combinations": ["H"],
+      "from": "meditaciones",
+      "personalNote": "Me sirvió para poner palabras a la tensión entre buscar sentido y aceptar que el mundo no siempre trae un manual.",
+      "synopsis": "Ensayo filosófico sobre el absurdo, la lucidez frente a la rutina y por qué elegir vivir con intensidad es una respuesta posible.",
+      "takeaways": [
+        "Sísifo como imagen de encontrar agencia incluso en tareas repetitivas.",
+        "Es un ensayo filosófico pero escrito con pulso literario."
+      ],
+      "tags": ["camus", "absurdo", "existencialismo", "sentido", "ensayo"]
+    },
+    {
+      "slug": "mundo-de-sofia",
+      "title": "El mundo de Sofía",
+      "author": "Jostein Gaarder",
+      "year": 1991,
+      "format": "Libro",
+      "pages": 544,
+      "isbn": "9780374530716",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 2,
+      "line": "C",
+      "combinations": ["H"],
+      "from": "cartas-a-lucilio",
+      "personalNote": "Una forma amigable de armar la línea de tiempo de la filosofía occidental sin sentir que estás leyendo un apunte seco.",
+      "synopsis": "Novela epistolar que repasa desde los presocráticos hasta la filosofía moderna a través de las cartas misteriosas que recibe una adolescente.",
+      "takeaways": [
+        "Da un mapa rápido para ubicar después a cada filósofo por su cuenta.",
+        "Funciona muy bien como primer panorama general."
+      ],
+      "tags": ["historia de la filosofia", "novela", "gaarder", "introduccion"]
+    },
+    {
+      "slug": "etica-a-nicomaco",
+      "title": "Ética a Nicómaco",
+      "author": "Aristóteles",
+      "year": -340,
+      "format": "Libro",
+      "pages": 368,
+      "isbn": "9780140449495",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 3,
+      "line": "C",
+      "combinations": [],
+      "from": "mito-de-sisifo",
+      "walkGap": {
+        "kind": "short",
+        "note": "Conviene tener un panorama básico de filosofía griega para seguir mejor las categorías."
+      },
+      "personalNote": "Quiero leer la fuente directa de la idea de virtud como hábito y del justo medio, en vez de quedarme con resúmenes sueltos.",
+      "synopsis": "Tratado clásico sobre la eudaimonía (vida lograda), la amistad, la prudencia práctica y cómo el carácter se forma con la repetición.",
+      "takeaways": [
+        "Trata la ética como un saber práctico que se entrena en comunidad.",
+        "Dedica libros enteros a pensar la amistad en serio."
+      ],
+      "tags": ["aristoteles", "etica", "virtud", "amistad", "grecia"]
+    },
+    {
+      "slug": "critica-razon-pura",
+      "title": "Crítica de la razón pura",
+      "author": "Immanuel Kant",
+      "year": 1781,
+      "format": "Libro",
+      "pages": 785,
+      "isbn": "9780140447477",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 4,
+      "line": "C",
+      "combinations": ["B"],
+      "from": "etica-a-nicomaco",
+      "walkGap": {
+        "kind": "long",
+        "note": "Lectura dura de verdad: ideal acompañarla con una guía introductoria."
+      },
+      "personalNote": "Pendiente pesado para cuando tenga cabeza fresca. Quiero entender de raíz qué podemos conocer y dónde pone Kant el límite.",
+      "synopsis": "Obra fundacional de la epistemología moderna sobre cómo la mente estructura la experiencia mediante espacio, tiempo y categorías.",
+      "takeaways": [
+        "Marca el giro entre recibir pasivamente el mundo y ordenarlo activamente.",
+        "Cambió casi toda la filosofía posterior."
+      ],
+      "tags": ["kant", "epistemologia", "razon", "clasico", "denso"]
+    },
+
+    {
+      "slug": "sapiens",
+      "title": "Sapiens",
+      "subtitleEs": "De animales a dioses",
+      "author": "Yuval Noah Harari",
+      "year": 2011,
+      "format": "Libro",
+      "pages": 443,
+      "isbn": "9780062316097",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 1,
+      "line": "D",
+      "combinations": ["F"],
+      "from": "ficciones",
+      "personalNote": "Más allá de las críticas puntuales de historiadores, es buenísimo para abrir el zoom y mirar el dinero, las leyes y los países como ficciones compartidas.",
+      "synopsis": "Panorama de la historia humana en cuatro grandes saltos: revolución cognitiva, agrícola, unificación y revolución científica.",
+      "takeaways": [
+        "La capacidad de coordinar extraños mediante relatos explica nuestra escala.",
+        "Conviene leerlo como mapa provocador y después contrastarlo con libros más específicos."
+      ],
+      "tags": ["harari", "historia", "antropologia", "mitos", "sociedad"]
+    },
+    {
+      "slug": "guns-germs-and-steel",
+      "title": "Guns, Germs, and Steel",
+      "subtitleEs": "Armas, gérmenes y acero",
+      "author": "Jared Diamond",
+      "year": 1997,
+      "format": "Libro",
+      "pages": 480,
+      "isbn": "9780393354324",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 2,
+      "line": "D",
+      "combinations": ["B"],
+      "from": "sapiens",
+      "personalNote": "Muy útil para no caer en explicaciones simplistas sobre desigualdad entre regiones, mirando geografía, cultivos y animales domesticables.",
+      "synopsis": "Examina por qué distintos continentes desarrollaron ritmos tan diferentes de agricultura, tecnología y densidad poblacional.",
+      "takeaways": [
+        "La orientación este-oeste de Eurasia facilitó compartir cultivos y ganado.",
+        "Abre un debate interesante junto a The Dawn of Everything."
+      ],
+      "tags": ["diamond", "geografia", "historia global", "civilizaciones"]
+    },
+    {
+      "slug": "silk-roads",
+      "title": "The Silk Roads",
+      "subtitleEs": "El corazón del mundo",
+      "author": "Peter Frankopan",
+      "year": 2015,
+      "format": "Libro",
+      "pages": 636,
+      "isbn": "9781101912379",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 2,
+      "line": "D",
+      "combinations": ["F"],
+      "from": "sapiens",
+      "personalNote": "Tengo ganas de leerlo para correr el centro del mapa fuera de Europa y ver la historia mundial desde Asia Central y el comercio.",
+      "synopsis": "Recuento de la historia global siguiendo las rutas comerciales que unieron Oriente y Occidente durante dos mil años.",
+      "takeaways": [
+        "Cambia la perspectiva clásica centrada solo en el Atlántico.",
+        "Muestra cómo comercio, ideas y religiones viajan por los mismos caminos."
+      ],
+      "tags": ["rutas de la seda", "comercio", "asia", "frankopan", "historia"]
+    },
+    {
+      "slug": "seeing-like-a-state",
+      "title": "Seeing Like a State",
+      "subtitleEs": "Ver como un Estado",
+      "author": "James C. Scott",
+      "year": 1998,
+      "format": "Libro",
+      "pages": 445,
+      "isbn": "9780300078152",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 3,
+      "line": "D",
+      "combinations": ["F", "E"],
+      "from": "guns-germs-and-steel",
+      "personalNote": "De esos libros que te ordenan ideas sueltas. Después de leerlo empezás a notar la obsesión por volver todo legible en software, empresas y ciudades.",
+      "synopsis": "Analiza por qué grandes proyectos modernizadores fallaron al reemplazar conocimiento local (metis) por esquemas rígidos dictados desde arriba.",
+      "takeaways": [
+        "Lo que es fácil de medir para una planilla suele dejar afuera la vida real.",
+        "La crítica a los bosques artificiales y a Brasilia es inolvidable."
+      ],
+      "tags": ["scott", "urbanismo", "instituciones", "metis", "complejidad", "legibilidad"]
+    },
+    {
+      "slug": "dawn-of-everything",
+      "title": "The Dawn of Everything",
+      "subtitleEs": "El amanecer de todo",
+      "author": "David Graeber y David Wengrow",
+      "year": 2021,
+      "format": "Libro",
+      "pages": 704,
+      "isbn": "9780374157357",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 3,
+      "line": "D",
+      "combinations": ["C"],
+      "from": "silk-roads",
+      "personalNote": "Quiero cruzarlo directo con Sapiens y Diamond porque discute fuerte la historia lineal de bandas chicas a Estados inevitables.",
+      "synopsis": "Revisa hallazgos arqueológicos recientes para mostrar que las sociedades antiguas experimentaron con formas políticas mucho más variadas de lo que suponíamos.",
+      "takeaways": [
+        "Cuestiona el determinismo de la agricultura como trampa inevitable.",
+        "Pone el foco en la imaginación política de los pueblos."
+      ],
+      "tags": ["graeber", "wengrow", "arqueologia", "antropologia", "politica"]
+    },
+    {
+      "slug": "power-broker",
+      "title": "The Power Broker",
+      "author": "Robert Caro",
+      "year": 1974,
+      "format": "Libro",
+      "pages": 1246,
+      "isbn": "9780394720241",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 4,
+      "line": "D",
+      "combinations": ["E", "F"],
+      "from": "seeing-like-a-state",
+      "walkGap": {
+        "kind": "long",
+        "note": "Más de 1200 páginas: proyecto de lectura para varios meses sin apuro."
+      },
+      "personalNote": "El gran pendiente sobre poder e infraestructura. Quiero leer cómo una persona sin cargo electo redibujó Nueva York entera durante décadas.",
+      "synopsis": "Biografía monumental de Robert Moses y estudio profundo de cómo se acumula poder real en obras públicas, autopistas y presupuestos.",
+      "takeaways": [
+        "La infraestructura concreta decisiones políticas que duran generaciones.",
+        "Es también una clase magistral de investigación y escritura."
+      ],
+      "tags": ["caro", "robert moses", "nueva york", "poder", "ciudades", "biografia"]
+    },
+
+    {
+      "slug": "design-of-everyday-things",
+      "title": "The Design of Everyday Things",
+      "subtitleEs": "La psicología de los objetos cotidianos",
+      "author": "Don Norman",
+      "year": 1988,
+      "format": "Libro",
+      "pages": 368,
+      "isbn": "9780465050659",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 1,
+      "line": "E",
+      "combinations": ["A", "G"],
+      "from": "ficciones",
+      "personalNote": "Nunca volvés a mirar una puerta sin manija igual. Cambia rápido tu criterio para culpar a la interfaz en vez de al usuario.",
+      "synopsis": "Explica affordances, significantes, mapeo natural y feedback con ejemplos diarios de puertas, cocinas y controles.",
+      "takeaways": [
+        "Si mucha gente se equivoca usando algo, casi siempre el problema es de diseño.",
+        "Aplica igual a un botón físico que a una pantalla web."
+      ],
+      "tags": ["ux", "norman", "usabilidad", "interfaz", "affordance", "diseno"]
+    },
+    {
+      "slug": "steal-like-an-artist",
+      "title": "Steal Like an Artist",
+      "subtitleEs": "Roba como un artista",
+      "author": "Austin Kleon",
+      "year": 2012,
+      "format": "Libro",
+      "pages": 160,
+      "isbn": "9780761169253",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 1,
+      "line": "E",
+      "combinations": [],
+      "from": "ficciones",
+      "personalNote": "Se lee en una tarde y destraba el mito de la originalidad absoluta cuando te cuesta arrancar un proyecto.",
+      "synopsis": "Diez ideas ilustradas sobre mezclar influencias, trabajar en público, mantener un cuaderno de ideas y construir gusto propio.",
+      "takeaways": [
+        "Copiar conscientemente para entender cómo está hecho algo acelera el aprendizaje.",
+        "Compartir el proceso te conecta con gente parecida."
+      ],
+      "tags": ["creatividad", "kleon", "referencias", "arte", "oficio"]
+    },
+    {
+      "slug": "understanding-comics",
+      "title": "Understanding Comics",
+      "subtitleEs": "Entender el cómic",
+      "author": "Scott McCloud",
+      "year": 1993,
+      "format": "Libro",
+      "pages": 215,
+      "isbn": "9780060976255",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 2,
+      "line": "E",
+      "combinations": ["H"],
+      "from": "steal-like-an-artist",
+      "personalNote": "Aunque hable de historietas, es una de las mejores clases sobre comunicación visual, ritmo y cómo la cabeza rellena los espacios vacíos.",
+      "synopsis": "Un ensayo en formato cómic que analiza el lenguaje secuencial, el tiempo, la abstracción de íconos y la relación entre texto e imagen.",
+      "takeaways": [
+        "La magia ocurre en la calle entre dos viñetas, donde el lector completa la escena.",
+        "Los símbolos simples comunican más rápido que el realismo cargado."
+      ],
+      "tags": ["comic", "mccloud", "narrativa visual", "ritmo", "simbolos"]
+    },
+    {
+      "slug": "grid-systems",
+      "title": "Grid Systems in Graphic Design",
+      "subtitleEs": "Sistemas de retículas",
+      "author": "Josef Müller-Brockmann",
+      "year": 1981,
+      "format": "Libro",
+      "pages": 176,
+      "isbn": "9783721201451",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 2,
+      "line": "E",
+      "combinations": ["A"],
+      "from": "design-of-everyday-things",
+      "personalNote": "Clásico del diseño suizo que quiero estudiar con calma para mejorar jerarquía, proporciones y márgenes en interfaces web.",
+      "synopsis": "Manual de diseño editorial y tipográfico que detalla cómo construir grillas claras para libros, afiches y sistemas de señalética.",
+      "takeaways": [
+        "Una grilla bien armada da libertad en vez de rigidez.",
+        "Ordena la lectura antes de elegir colores o adornos."
+      ],
+      "tags": ["grillas", "tipografia", "diseno suizo", "layout", "editorial"]
+    },
+    {
+      "slug": "the-creative-act",
+      "title": "The Creative Act",
+      "subtitleEs": "El acto creativo",
+      "author": "Rick Rubin",
+      "year": 2023,
+      "format": "Libro",
+      "pages": 432,
+      "isbn": "9780593652886",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 3,
+      "line": "E",
+      "combinations": ["G", "C"],
+      "from": "understanding-comics",
+      "personalNote": "A veces se pone medio místico, pero tiene observaciones finísimas sobre escuchar, podar lo que sobra y saber cuándo una obra ya está.",
+      "synopsis": "Reflexiones breves del productor musical sobre atención, experimentación, duda, colaboración y sensibilidad estética.",
+      "takeaways": [
+        "El gusto se afina separando lo que resuena de lo que hacés solo por costumbre.",
+        "Poner límites claros ayuda a terminar proyectos."
+      ],
+      "tags": ["rubin", "creatividad", "musica", "proceso", "gusto"]
+    },
+    {
+      "slug": "pattern-language",
+      "title": "A Pattern Language",
+      "subtitleEs": "Un lenguaje de patrones",
+      "author": "Christopher Alexander",
+      "year": 1977,
+      "format": "Libro",
+      "pages": 1171,
+      "isbn": "9780195019193",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 4,
+      "line": "E",
+      "combinations": ["A", "D"],
+      "from": "grid-systems",
+      "walkGap": {
+        "kind": "short",
+        "note": "Más que leerlo de tapa a tapa, conviene consultarlo por patrones conectados."
+      },
+      "personalNote": "Me da curiosidad porque inspiró los patrones de diseño en software y porque piensa casas y barrios a escala humana.",
+      "synopsis": "Catálogo de 253 patrones arquitectónicos y urbanos, desde la organización de una región hasta el rincón de luz junto a una ventana.",
+      "takeaways": [
+        "Cada problema recurrente se resuelve en relación con su contexto.",
+        "Sirve de puente histórico entre arquitectura y programación."
+      ],
+      "tags": ["alexander", "arquitectura", "patrones", "urbanismo", "escala humana"]
+    },
+
+    {
+      "slug": "psychology-of-money",
+      "title": "The Psychology of Money",
+      "subtitleEs": "Cómo piensan los ricos",
+      "author": "Morgan Housel",
+      "year": 2020,
+      "format": "Libro",
+      "pages": 256,
+      "isbn": "9780857197689",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 1,
+      "line": "F",
+      "combinations": ["G"],
+      "from": "ficciones",
+      "personalNote": "Pocos libros de finanzas personales hablan tanto de conducta, suerte, margen de seguridad y saber cuándo es suficiente.",
+      "synopsis": "Diecinueve historias cortas que muestran que las decisiones financieras dependen menos de planillas perfectas y más de emociones y horizonte temporal.",
+      "takeaways": [
+        "El interés compuesto premia la constancia más que los golpes de suerte.",
+        "Dejar margen de error te mantiene en juego cuando algo sale mal."
+      ],
+      "tags": ["dinero", "housel", "conducta", "finanzas", "riesgo", "paciencia"]
+    },
+    {
+      "slug": "zero-to-one",
+      "title": "Zero to One",
+      "subtitleEs": "De cero a uno",
+      "author": "Peter Thiel y Blake Masters",
+      "year": 2014,
+      "format": "Libro",
+      "pages": 224,
+      "isbn": "9780804139298",
+      "status": "recomendado",
+      "tier": "curioso",
+      "zone": 1,
+      "line": "F",
+      "combinations": [],
+      "from": "ficciones",
+      "personalNote": "No comparto todo lo que dice, pero está bueno leerlo con espíritu crítico porque formula preguntas incómodas sobre competencia y diferenciación.",
+      "synopsis": "Notas de clase sobre startups enfocadas en crear valor nuevo (de 0 a 1) en lugar de copiar modelos existentes (de 1 a n).",
+      "takeaways": [
+        "Distribuir un producto bien importa tanto como construirlo.",
+        "La competencia perfecta suele comerse el margen y la calma para innovar."
+      ],
+      "tags": ["startups", "thiel", "estrategia", "monopolio", "producto"]
+    },
+    {
+      "slug": "antifragile",
+      "title": "Antifragile",
+      "subtitleEs": "Antifrágil",
+      "author": "Nassim Nicholas Taleb",
+      "year": 2012,
+      "format": "Libro",
+      "pages": 519,
+      "isbn": "9780812979688",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 2,
+      "line": "F",
+      "combinations": ["B", "C"],
+      "from": "psychology-of-money",
+      "personalNote": "El tono de Taleb puede cansar, pero la distinción entre frágil, robusto y antifrágil te ordena mil decisiones de riesgo.",
+      "synopsis": "Estudia los sistemas que no solo resisten golpes y volatilidad, sino que se fortalecen con el estrés moderado y los errores pequeños.",
+      "takeaways": [
+        "La estrategia de barra (extremo seguro + apuestas chicas) limita pérdidas.",
+        "Evitar fragilidades ocultas suele rendir más que intentar predecir el futuro."
+      ],
+      "tags": ["taleb", "riesgo", "incertidumbre", "opcionalidad", "sistemas"]
+    },
+    {
+      "slug": "innovators-dilemma",
+      "title": "The Innovator's Dilemma",
+      "subtitleEs": "El dilema del innovador",
+      "author": "Clayton Christensen",
+      "year": 1997,
+      "format": "Libro",
+      "pages": 286,
+      "isbn": "9781633691780",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 2,
+      "line": "F",
+      "combinations": ["A"],
+      "from": "zero-to-one",
+      "personalNote": "Lo tengo anotado para entender en detalle por qué empresas bien manejadas y escuchando a sus clientes igual pierden olas tecnológicas.",
+      "synopsis": "Analiza cómo tecnologías inicialmente inferiores y más baratas terminan desplazando a los líderes establecidos del mercado.",
+      "takeaways": [
+        "Los incentivos del cliente actual suelen bloquear apuestas disruptivas.",
+        "Sirve para leer cambios en la industria del software con más calma."
+      ],
+      "tags": ["innovacion", "christensen", "disrupcion", "empresas", "tecnologia"]
+    },
+    {
+      "slug": "good-strategy-bad-strategy",
+      "title": "Good Strategy Bad Strategy",
+      "subtitleEs": "Buena estrategia, mala estrategia",
+      "author": "Richard Rumelt",
+      "year": 2011,
+      "format": "Libro",
+      "pages": 336,
+      "isbn": "9780307886231",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 3,
+      "line": "F",
+      "combinations": [],
+      "from": "antifragile",
+      "personalNote": "Me lo recomendaron como antídoto directo contra las presentaciones llenas de deseos vacíos confundidos con estrategia.",
+      "synopsis": "Define el núcleo de una buena estrategia en tres partes: diagnóstico honesto, política guía y acciones coherentes concentradas.",
+      "takeaways": [
+        "Una meta ambiciosa no reemplaza a un diagnóstico real del obstáculo.",
+        "Elegir qué no hacer es la mitad de la estrategia."
+      ],
+      "tags": ["rumelt", "estrategia", "foco", "negocios", "diagnostico"]
+    },
+    {
+      "slug": "thinking-strategically",
+      "title": "Thinking Strategically",
+      "subtitleEs": "Pensar estratégicamente",
+      "author": "Avinash Dixit y Barry Nalebuff",
+      "year": 1991,
+      "format": "Libro",
+      "pages": 393,
+      "isbn": "9780393310351",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 3,
+      "line": "F",
+      "combinations": ["B"],
+      "from": "innovators-dilemma",
+      "personalNote": "Quiero encararlo como entrada amigable a la teoría de juegos aplicada a negociaciones, incentivos y decisiones cotidianas.",
+      "synopsis": "Explica dilemas del prisionero, compromisos creíbles, señales y razonamiento hacia atrás con ejemplos de deportes, política y empresas.",
+      "takeaways": [
+        "Anticipar cómo va a reaccionar el otro cambia tu mejor jugada.",
+        "Los incentivos hablan más fuerte que las promesas."
+      ],
+      "tags": ["teoria de juegos", "incentivos", "negociacion", "dixit", "estrategia"]
+    },
+
+    {
+      "slug": "atomic-habits",
+      "title": "Atomic Habits",
+      "subtitleEs": "Hábitos atómicos",
+      "author": "James Clear",
+      "year": 2018,
+      "format": "Libro",
+      "pages": 320,
+      "isbn": "9780735211292",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 1,
+      "line": "G",
+      "combinations": [],
+      "from": "ficciones",
+      "personalNote": "Práctico al hueso. Más que motivación mágica, te enseña a tocar el entorno y la fricción para sostener hábitos sin depender de la fuerza de voluntad.",
+      "synopsis": "Propone el ciclo señal, anhelo, respuesta y recompensa con tácticas concretas para crear buenos hábitos y desarmar los que te restan.",
+      "takeaways": [
+        "No subís al nivel de tus metas: caés al nivel de tus sistemas.",
+        "Rediseñar el escritorio o el celular funciona mejor que prometerse disciplina."
+      ],
+      "tags": ["habitos", "clear", "sistemas", "rutinas", "friccion"]
+    },
+    {
+      "slug": "deep-work",
+      "title": "Deep Work",
+      "subtitleEs": "Enfócate",
+      "author": "Cal Newport",
+      "year": 2016,
+      "format": "Libro",
+      "pages": 296,
+      "isbn": "9781455586691",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 1,
+      "line": "G",
+      "combinations": ["A"],
+      "from": "ficciones",
+      "personalNote": "Cada vez vale más poder concentrarse dos horas seguidas sin saltar a mensajes. Este libro te da reglas realistas para proteger ese bloque.",
+      "synopsis": "Argumenta que la concentración sin distracciones es una ventaja escasa y propone rutinas para reducir el ruido superficial.",
+      "takeaways": [
+        "El cambio constante de contexto deja residuo de atención y baja la calidad.",
+        "Descansar de verdad al final del día permite concentrarse mejor al día siguiente."
+      ],
+      "tags": ["foco", "concentracion", "newport", "atencion", "estudio"]
+    },
+    {
+      "slug": "make-it-stick",
+      "title": "Make It Stick",
+      "subtitleEs": "Aprender a aprender",
+      "author": "Peter C. Brown, Henry Roediger y Mark McDaniel",
+      "year": 2014,
+      "format": "Libro",
+      "pages": 336,
+      "isbn": "9780674729018",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 2,
+      "line": "G",
+      "combinations": [],
+      "from": "deep-work",
+      "personalNote": "Ojalá lo hubiera leído antes de la facultad. Te demuestra por qué releer subrayados engaña y por qué evocación activa y repaso espaciado rinden mucho más.",
+      "synopsis": "Resume décadas de investigación en ciencia cognitiva sobre recuperación activa, práctica intercalada, dificultad deseable y calibración del aprendizaje.",
+      "takeaways": [
+        "Esforzarse para recordar fija el conocimiento mucho mejor que volver a leerlo.",
+        "Mezclar tipos de ejercicios prepara mejor para problemas reales."
+      ],
+      "tags": ["estudio", "memoria", "active recall", "espaciado", "aprendizaje"]
+    },
+    {
+      "slug": "thinking-fast-and-slow",
+      "title": "Thinking, Fast and Slow",
+      "subtitleEs": "Pensar rápido, pensar despacio",
+      "author": "Daniel Kahneman",
+      "year": 2011,
+      "format": "Libro",
+      "pages": 499,
+      "isbn": "9780374533557",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 3,
+      "line": "G",
+      "combinations": ["F", "B"],
+      "from": "atomic-habits",
+      "personalNote": "Es largo, pero vale la pena por los ejemplos de heurísticas y cómo sobreestimamos nuestra propia intuición bajo apuro.",
+      "synopsis": "Presenta dos modos de pensamiento (rápido e intuitivo vs lento y analítico) junto a sesgos clásicos en probabilidad y toma de decisiones.",
+      "takeaways": [
+        "La facilidad para recordar un ejemplo distorsiona cuánto peso le damos.",
+        "La aversión a perder pesa mucho más que la alegría de ganar lo mismo."
+      ],
+      "tags": ["kahneman", "sesgos", "psicologia", "probabilidad", "decisiones"]
+    },
+    {
+      "slug": "mans-search-for-meaning",
+      "title": "Man's Search for Meaning",
+      "subtitleEs": "El hombre en busca de sentido",
+      "author": "Viktor Frankl",
+      "year": 1946,
+      "format": "Libro",
+      "pages": 184,
+      "isbn": "9780807014271",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 2,
+      "line": "G",
+      "combinations": ["C"],
+      "from": "atomic-habits",
+      "personalNote": "Lo quiero leer en paralelo con los estoicos y Camus para ver cómo se sostiene la idea de sentido frente a una situación límite real.",
+      "synopsis": "Testimonio en campos de concentración seguido de una introducción a la logoterapia y la búsqueda humana de propósito.",
+      "takeaways": [
+        "Entre estímulo y respuesta siempre queda un margen para elegir postura.",
+        "Libro breve que suele dejar marca larga."
+      ],
+      "tags": ["frankl", "sentido", "psicologia", "resiliencia", "filosofia"]
+    },
+    {
+      "slug": "flow",
+      "title": "Flow",
+      "subtitleEs": "Fluir: una psicología de la felicidad",
+      "author": "Mihaly Csikszentmihalyi",
+      "year": 1990,
+      "format": "Libro",
+      "pages": 303,
+      "isbn": "9780061339202",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 3,
+      "line": "G",
+      "combinations": ["E"],
+      "from": "make-it-stick",
+      "personalNote": "Pendiente para entender mejor las condiciones del estado de inmersión total donde se equilibra desafío y habilidad.",
+      "synopsis": "Investiga la experiencia óptima: momentos de concentración profunda con metas claras, feedback inmediato y pérdida de noción del tiempo.",
+      "takeaways": [
+        "Muy fácil aburre; demasiado difícil genera ansiedad.",
+        "Dialoga directo con Deep Work y con el oficio creativo."
+      ],
+      "tags": ["flow", "atencion", "psicologia", "desafios", "inmersion"]
+    },
+
+    {
+      "slug": "el-principito",
+      "title": "El Principito",
+      "author": "Antoine de Saint-Exupéry",
+      "year": 1943,
+      "format": "Libro",
+      "pages": 96,
+      "isbn": "9780156013987",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 1,
+      "line": "H",
+      "combinations": ["C"],
+      "from": "ficciones",
+      "personalNote": "Un clásico que cambia cada diez años cuando lo volvés a abrir. Simple en la superficie, filoso cuando habla de la gente grande.",
+      "synopsis": "Fábula sobre un piloto varado en el desierto y un niño venido de otro asteroide que mira las rutinas adultas con extrañeza.",
+      "takeaways": [
+        "Sostiene humor y ternura sin volverse cursi.",
+        "Una buena medida para no perder de vista lo importante."
+      ],
+      "tags": ["fabula", "clasico", "saint-exupery", "infancia", "literatura"]
+    },
+    {
+      "slug": "el-aleph",
+      "title": "El Aleph",
+      "author": "Jorge Luis Borges",
+      "year": 1949,
+      "format": "Libro",
+      "pages": 200,
+      "isbn": "9780142437889",
+      "status": "recomendado",
+      "tier": "imperdible",
+      "zone": 1,
+      "line": "H",
+      "combinations": ["C", "B"],
+      "from": "ficciones",
+      "personalNote": "La continuación natural de Ficciones. La idea del punto en un sótano de Buenos Aires donde se ve todo el universo a la vez es brillante.",
+      "synopsis": "Diecisiete cuentos que recorren la memoria, la identidad, la inmortalidad y el infinito con precisión de relojero.",
+      "takeaways": [
+        "Cuentos cortos con densidad de novela entera.",
+        "Saca humor porteño incluso dentro de ideas metafísicas."
+      ],
+      "tags": ["borges", "argentina", "buenos aires", "cuentos", "infinito"]
+    },
+    {
+      "slug": "1984",
+      "title": "1984",
+      "author": "George Orwell",
+      "year": 1949,
+      "format": "Libro",
+      "pages": 328,
+      "isbn": "9780451524935",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 2,
+      "line": "H",
+      "combinations": ["D"],
+      "from": "el-principito",
+      "personalNote": "Vale la pena leerla entera más allá de los clichés. La parte más inquietante es cómo achicar el lenguaje achica lo que se puede pensar.",
+      "synopsis": "Distopía sobre vigilancia total, manipulación de registros históricos y control del pensamiento en Oceanía.",
+      "takeaways": [
+        "Muestra la conexión directa entre lenguaje claro y libertad.",
+        "Deja resonando preguntas vigentes sobre privacidad y memoria."
+      ],
+      "tags": ["orwell", "distopia", "lenguaje", "politica", "vigilancia"]
+    },
+    {
+      "slug": "dune",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "year": 1965,
+      "format": "Libro",
+      "pages": 688,
+      "isbn": "9780441172719",
+      "status": "recomendado",
+      "tier": "recomendado",
+      "zone": 2,
+      "line": "H",
+      "combinations": ["B", "D"],
+      "from": "el-aleph",
+      "personalNote": "Construcción de mundo de otro nivel: ecología, agua, religión y política entrelazados en un desierto que se siente vivo.",
+      "synopsis": "Saga de ciencia ficción ambientada en Arrakis, donde familias nobles, gremios y pueblos del desierto disputan un recurso único.",
+      "takeaways": [
+        "Muestra cómo la escasez de un recurso moldea culturas enteras.",
+        "Advierte contra confiar ciegamente en liderazgos carismáticos."
+      ],
+      "tags": ["sci-fi", "herbert", "arrakis", "ecologia", "worldbuilding"]
+    },
+    {
+      "slug": "cien-anos-de-soledad",
+      "title": "Cien años de soledad",
+      "author": "Gabriel García Márquez",
+      "year": 1967,
+      "format": "Libro",
+      "pages": 417,
+      "isbn": "9780060883287",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 3,
+      "line": "H",
+      "combinations": ["D"],
+      "from": "1984",
+      "personalNote": "De esos pendientes grandes de la literatura latinoamericana que quiero leer con árbol genealógico a mano y sin interrupciones.",
+      "synopsis": "Crónica de siete generaciones de la familia Buendía en Macondo, mezclando historia, mito y lo maravilloso con tono cotidiano.",
+      "takeaways": [
+        "Explora cómo la memoria y los ciclos familiares se repiten.",
+        "Pilar del realismo mágico."
+      ],
+      "tags": ["garcia marquez", "macondo", "latinoamerica", "realismo magico", "novela"]
+    },
+    {
+      "slug": "rayuela",
+      "title": "Rayuela",
+      "author": "Julio Cortázar",
+      "year": 1963,
+      "format": "Libro",
+      "pages": 600,
+      "isbn": "9780394752846",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 3,
+      "line": "H",
+      "combinations": ["E", "C"],
+      "from": "el-aleph",
+      "personalNote": "Me atrae muchísimo por el juego formal de elegir orden de lectura, casi como una novela con hipervínculos antes de la web.",
+      "synopsis": "Novela ambientada entre París y Buenos Aires que invita al lector a recorrerla de forma lineal o saltando capítulos según un tablero.",
+      "takeaways": [
+        "Propone un lector cómplice en vez de pasivo.",
+        "Cruza jazz, arte, duda existencial y humor rioplatense."
+      ],
+      "tags": ["cortazar", "argentina", "paris", "experimental", "hipertexto"]
+    },
+    {
+      "slug": "problema-tres-cuerpos",
+      "title": "El problema de los tres cuerpos",
+      "author": "Cixin Liu",
+      "year": 2008,
+      "format": "Libro",
+      "pages": 400,
+      "isbn": "9780765382030",
+      "status": "por-leer",
+      "tier": "por-leer",
+      "zone": 4,
+      "line": "H",
+      "combinations": ["B", "A"],
+      "from": "dune",
+      "walkGap": {
+        "kind": "short",
+        "note": "Si disfrutás ciencia ficción con ideas físicas grandes, engancha rápido."
+      },
+      "personalNote": "Lo tengo en la fila porque todo el mundo destaca la escala cósmica de las ideas y cómo mezcla historia china con astrofísica.",
+      "synopsis": "Desde la Revolución Cultural hasta un misterioso videojuego en realidad virtual, un grupo de científicos descubre un contacto que cambia el futuro humano.",
+      "takeaways": [
+        "Ciencia ficción dura enfocada en conceptos grandes y sorpresas de escala.",
+        "Inicio de la trilogía Recuerdo del pasado de la Tierra."
+      ],
+      "tags": ["cixin liu", "sci-fi", "fisica", "trilogia", "contacto"]
+    }
+  ],
+  "routes": [
+    {
+      "slug": "de-compuertas-a-sistemas",
+      "title": "De compuertas a sistemas distribuidos",
+      "kind": "Objetivo",
+      "primaryLine": "A",
+      "summary": "Camino directo para entender una computadora de punta a punta: desde lógica binaria hasta bases de datos distribuidas.",
+      "outcome": "Te deja con un mapa mental completo de qué pasa debajo de tu código.",
+      "stops": [
+        {
+          "bookSlug": "code",
+          "optionalDetour": false,
+          "whyHere": "Arranque ideal para armar la intuición desde relés hasta un procesador."
+        },
+        {
+          "bookSlug": "philosophy-of-software-design",
+          "optionalDetour": false,
+          "whyHere": "Te enseña a ordenar la complejidad cuando el código crece."
+        },
+        {
+          "bookSlug": "the-information",
+          "optionalDetour": true,
+          "whyHere": "Desvío para conectar bits, compresión y ruido con la historia humana."
+        },
+        {
+          "bookSlug": "ddia",
+          "optionalDetour": false,
+          "whyHere": "Cierre técnico sobre replicación, consenso y almacenamiento real."
+        }
+      ]
+    },
+    {
+      "slug": "pensar-con-claridad",
+      "title": "Pensar con claridad y menos ruido",
+      "kind": "Objetivo",
+      "primaryLine": "G",
+      "summary": "Mezcla hábitos, sistemas y sesgos cognitivos para tomar mejores decisiones sin sobrecargarse.",
+      "outcome": "Herramientas concretas para cuidar el foco, estudiar mejor y detectar trampas mentales.",
+      "stops": [
+        {
+          "bookSlug": "atomic-habits",
+          "optionalDetour": false,
+          "whyHere": "Primero bajás fricción en el entorno para sostener cambios chicos."
+        },
+        {
+          "bookSlug": "make-it-stick",
+          "optionalDetour": false,
+          "whyHere": "Reemplaza técnicas de estudio pasivas por métodos que sí fijan ideas."
+        },
+        {
+          "bookSlug": "thinking-in-systems",
+          "optionalDetour": true,
+          "whyHere": "Desvío clave para ver bucles y efectos de segundo orden."
+        },
+        {
+          "bookSlug": "thinking-fast-and-slow",
+          "optionalDetour": false,
+          "whyHere": "Pone nombre a los sesgos que nos hacen equivocarnos con confianza."
+        }
+      ]
+    },
+    {
+      "slug": "estoicismo-y-sentido",
+      "title": "Estoicismo, calma y sentido",
+      "kind": "Recorrido",
+      "primaryLine": "C",
+      "summary": "Una lectura progresiva desde diarios romanos hasta preguntas modernas sobre el absurdo y el propósito.",
+      "outcome": "Más perspectiva para separar lo controlable de lo que solo desgasta.",
+      "stops": [
+        {
+          "bookSlug": "meditaciones",
+          "optionalDetour": false,
+          "whyHere": "Notas breves y directas para leer despacio."
+        },
+        {
+          "bookSlug": "cartas-a-lucilio",
+          "optionalDetour": false,
+          "whyHere": "Baja el mismo espíritu a la amistad y al uso del tiempo."
+        },
+        {
+          "bookSlug": "mans-search-for-meaning",
+          "optionalDetour": true,
+          "whyHere": "Desvío pendiente en mi lista para contrastar el estoicismo con el siglo XX."
+        },
+        {
+          "bookSlug": "mito-de-sisifo",
+          "optionalDetour": false,
+          "whyHere": "Cierra con lucidez sobre cómo vivir sin garantías absolutas."
+        }
+      ]
+    },
+    {
+      "slug": "ojo-de-diseno",
+      "title": "Afilar el ojo de diseño",
+      "kind": "Objetivo",
+      "primaryLine": "E",
+      "summary": "Usabilidad, ritmo visual y criterio para construir interfaces, gráficos o proyectos creativos más claros.",
+      "outcome": "Te entrena para mirar por qué un objeto o pantalla funciona sin esfuerzo.",
+      "stops": [
+        {
+          "bookSlug": "design-of-everyday-things",
+          "optionalDetour": false,
+          "whyHere": "La base para leer affordances y feedback en el mundo real."
+        },
+        {
+          "bookSlug": "understanding-comics",
+          "optionalDetour": false,
+          "whyHere": "Amplía tu vocabulario visual, secuencial y de síntesis."
+        },
+        {
+          "bookSlug": "grid-systems",
+          "optionalDetour": true,
+          "whyHere": "Desvío por la disciplina suiza de proporciones y orden tipográfico."
+        },
+        {
+          "bookSlug": "the-creative-act",
+          "optionalDetour": false,
+          "whyHere": "Baja el ritmo y recuerda la importancia de editar y elegir."
+        }
+      ]
+    },
+    {
+      "slug": "como-funciona-el-mundo",
+      "title": "Cómo se arma el mundo real",
+      "kind": "Recorrido",
+      "primaryLine": "D",
+      "summary": "Cruza historia humana, geografía, incentivos económicos y riesgo para leer la actualidad con más contexto.",
+      "outcome": "Menos titulares simplistas y más mirada estructural.",
+      "stops": [
+        {
+          "bookSlug": "sapiens",
+          "optionalDetour": false,
+          "whyHere": "Vista aérea de cómo la cooperación a gran escala ordena sociedades."
+        },
+        {
+          "bookSlug": "psychology-of-money",
+          "optionalDetour": false,
+          "whyHere": "Traduce riesgo, paciencia y conducta a decisiones cotidianas."
+        },
+        {
+          "bookSlug": "seeing-like-a-state",
+          "optionalDetour": false,
+          "whyHere": "Muestra qué se rompe cuando se fuerza una planilla sobre la realidad."
+        },
+        {
+          "bookSlug": "antifragile",
+          "optionalDetour": true,
+          "whyHere": "Desvío para pensar cómo diseñar márgenes que aguanten sorpresas."
+        }
+      ]
+    },
+    {
+      "slug": "ficcion-que-expande",
+      "title": "Ficción que abre la cabeza",
+      "kind": "Recorrido",
+      "primaryLine": "H",
+      "summary": "Cuentos y novelas que cruzan tiempo, escala, poder e imaginación formal partiendo desde Borges.",
+      "outcome": "Ganar repertorio literario y volver a disfrutar leer por puro placer.",
+      "stops": [
+        {
+          "bookSlug": "ficciones",
+          "optionalDetour": false,
+          "whyHere": "El punto de salida de toda la red."
+        },
+        {
+          "bookSlug": "el-aleph",
+          "optionalDetour": false,
+          "whyHere": "Más mundos infinitos condensados en pocas páginas."
+        },
+        {
+          "bookSlug": "1984",
+          "optionalDetour": true,
+          "whyHere": "Desvío político sobre memoria y lenguaje."
+        },
+        {
+          "bookSlug": "dune",
+          "optionalDetour": false,
+          "whyHere": "Gran épica ecológica y política para sumergirse semanas."
+        },
+        {
+          "bookSlug": "rayuela",
+          "optionalDetour": true,
+          "whyHere": "Desvío de mi lista por leer: una novela armada como laberinto."
+        }
+      ]
+    }
+  ]
+}
