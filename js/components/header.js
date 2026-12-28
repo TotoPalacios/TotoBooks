@@ -11,19 +11,21 @@ export function siteHeaderHtml({ catalog, state, activePage }) {
   ];
 
   const links = navItems.map((item) => `
-    <a class="site-nav__link ${activePage === item.id ? "is-active" : ""}" href="${item.href}">${esc(item.label)}</a>
+    <a class="site-nav__link ${activePage === item.id ? "is-active" : ""}" href="${item.href}">${esc(item.label)}${item.id === "sumar" ? '<span class="status-dot" aria-hidden="true"></span>' : ""}</a>
   `).join("");
 
   return `
     <header class="site-header">
-      <div class="site-header__inner">
-        <a class="brand-link" href="#/">
-          ${logoMarkSvg()}
-          <span>Toto<span class="brand-link__accent">Books</span></span>
-        </a>
-        <nav class="site-nav" aria-label="Navegación principal">${links}</nav>
-        <div class="site-header__progress" title="Progreso guardado en este navegador">
-          ${state.readBooks.size} / ${catalog.books.length} leídos
+      <div class="site-header__shell dither-frame">
+        <div class="site-header__inner dither-frame__inner">
+          <a class="brand-link" href="#/">
+            ${logoMarkSvg()}
+            <span>Toto<span class="brand-link__accent">Books</span></span>
+          </a>
+          <nav class="site-nav" aria-label="Navegación principal">${links}</nav>
+          <div class="site-header__progress" title="Progreso guardado en este navegador">
+            ${state.readBooks.size} / ${catalog.books.length} leídos
+          </div>
         </div>
       </div>
     </header>

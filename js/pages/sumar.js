@@ -89,7 +89,7 @@ export function mountSumar({ root, catalog, store }) {
       </div>
 
       <div class="sumar-grid">
-        <form class="content-panel" id="sumar-form">
+        <form class="content-panel content-panel--paper" id="sumar-form">
           <h2 class="content-panel__title">Datos del libro</h2>
           <div id="dup-slot"></div>
           <div class="form-grid">
@@ -153,20 +153,26 @@ export function mountSumar({ root, catalog, store }) {
           </div>
         </form>
 
-        <div class="content-panel">
-          <h2 class="content-panel__title">Salida lista para GitHub</h2>
-          <pre class="json-preview" id="json-out"></pre>
-          <div class="page-actions">
-            <button class="sign-btn sign-btn--brass" type="button" id="copy-json-btn">Copiar JSON</button>
-            <a class="sign-btn sign-btn--ghost" id="issue-link" href="#" target="_blank" rel="noopener noreferrer">
-              ${externalIcon(14)}
-              <span>Abrir sugerencia en Issues</span>
-            </a>
+        <div class="dither-frame ide-window">
+          <div class="content-panel">
+            <div class="ide-window__bar">
+              <span>data/catalog.json</span>
+              <span class="ide-window__dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            </div>
+            <h2 class="content-panel__title">Salida lista para GitHub</h2>
+            <pre class="json-preview" id="json-out"></pre>
+            <div class="page-actions">
+              <button class="sign-btn sign-btn--brass" type="button" id="copy-json-btn">Copiar JSON</button>
+              <a class="sign-btn sign-btn--ghost" id="issue-link" href="#" target="_blank" rel="noopener noreferrer">
+                ${externalIcon(14)}
+                <span>Abrir sugerencia en Issues</span>
+              </a>
+            </div>
+            <details style="margin-top:0.5rem;color:var(--fg-muted);font-size:0.86rem;">
+              <summary style="cursor:pointer;color:var(--fg-secondary);font-weight:600;">Cómo agregarlo directo en GitHub</summary>
+              <p style="margin-top:0.45rem;">Abrí <code>data/catalog.json</code> en el repo, tocá el ícono de editar, pegá el objeto dentro de <code>"books": [...]</code> y guardá el commit en <code>main</code>. El workflow valida los links antes de publicar en GitHub Pages.</p>
+            </details>
           </div>
-          <details style="margin-top:0.5rem;color:var(--fg-muted);font-size:0.86rem;">
-            <summary style="cursor:pointer;color:var(--fg-secondary);font-weight:600;">Cómo agregarlo directo en GitHub</summary>
-            <p style="margin-top:0.45rem;">Abrí <code>data/catalog.json</code> en el repo, tocá el ícono de editar, pegá el objeto dentro de <code>"books": [...]</code> y guardá el commit en <code>main</code>. El workflow valida los links antes de publicar en GitHub Pages.</p>
-          </details>
         </div>
       </div>
     </main>
@@ -194,7 +200,7 @@ export function mountSumar({ root, catalog, store }) {
 
     const dup = findDuplicate(draft.title);
     dupSlot.innerHTML = dup
-      ? `<div class="dup-warning">Ojo: ya está <a href="#/libros/${esc(dup.slug)}" style="color:var(--accent-brass);text-decoration:underline;">${esc(dup.title)}</a> en el catálogo.</div>`
+      ? `<div class="dup-warning">Ojo: ya está <a href="#/libros/${esc(dup.slug)}" style="color:var(--ca-black);text-decoration:underline;font-weight:600;">${esc(dup.title)}</a> en el catálogo.</div>`
       : "";
 
     const obj = buildJsonObj();

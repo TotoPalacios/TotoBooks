@@ -35,7 +35,7 @@ export function renderArbolView({ container, catalog, state, onSelectLine, onSel
           <button class="arbol-line-card" style="--line-color:${esc(line.hex)}" data-pick-line="${esc(line.slug)}">
             <div class="arbol-line-card__head">
               ${lineDiscHtml(line, "line-disc--lg")}
-              <span class="zone-pill">${lineBooks.length} libros</span>
+              <span class="zone-pill">${lineBooks.length} ${lineBooks.length === 1 ? "libro" : "libros"}</span>
             </div>
             <h2 class="arbol-line-card__title">${esc(line.name)}</h2>
             <p class="arbol-line-card__desc">${esc(line.description)}</p>
@@ -117,7 +117,7 @@ export function renderArbolView({ container, catalog, state, onSelectLine, onSel
         const l = catalog.getLineForBook(book);
         const r = state.readBooks.has(book.slug);
         return `
-          <button class="arbol-child-card ${book.status === "por-leer" ? "arbol-child-card--wish" : ""}" style="--line-color:${esc(l?.hex || "#f4efe4")}" data-pick-book="${esc(book.slug)}">
+          <button class="arbol-child-card ${book.status === "por-leer" ? "arbol-child-card--wish" : ""}" style="--line-color:${esc(l?.hex || "#f1eee7")}" data-pick-book="${esc(book.slug)}">
             <div class="arbol-child-card__top">
               <span style="display:inline-flex;align-items:center;gap:0.4rem;">
                 ${lineDiscHtml(l, "line-disc--sm")}
@@ -136,7 +136,7 @@ export function renderArbolView({ container, catalog, state, onSelectLine, onSel
         ...directNext.map((b) => renderNextCard(b, "Sigue en la línea")),
         ...crossLine.map((b) => renderNextCard(b, "Combinación"))
       ].join("") || `
-        <div class="arbol-child-card" style="--line-color:${esc(bookLine?.hex || "#f4efe4")}">
+        <div class="arbol-child-card" style="--line-color:${esc(bookLine?.hex || "#f1eee7")}">
           <div class="arbol-child-card__title">Terminal de este tramo</div>
           <p class="arbol-child-card__note">No tiene continuaciones directas con el filtro actual. Podés volver a la línea o mirar el grafo completo.</p>
         </div>
@@ -154,7 +154,7 @@ export function renderArbolView({ container, catalog, state, onSelectLine, onSel
           ${modeBar}
         </div>
         <div class="arbol-branch">
-          <div class="arbol-anchor" style="--line-color:${esc(bookLine?.hex || "#f4efe4")}">
+          <div class="arbol-anchor" style="--line-color:${esc(bookLine?.hex || "#f1eee7")}">
             <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;">
               ${lineDiscHtml(bookLine, "line-disc--lg")}
               ${statusBadgeHtml(selectedBook, isRead)}

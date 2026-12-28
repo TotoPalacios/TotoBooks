@@ -22,7 +22,7 @@ export function renderStationPanel({ el, catalog, state, store }) {
   }
 
   const line = catalog.getLineForBook(book);
-  const color = line?.hex || "#e5a93c";
+  const color = line?.hex || "#ff9100";
   const isRead = state.readBooks.has(book.slug);
   const parent = book.from ? catalog.booksBySlug.get(book.from) : null;
   const children = catalog.childrenBySlug.get(book.slug) || [];

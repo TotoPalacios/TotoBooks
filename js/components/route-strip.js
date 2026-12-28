@@ -2,7 +2,7 @@
 
 import { esc } from "../icons.js";
 
-export function routeStripSvg({ catalog, stops, readBooks = new Set(), color = "#e5a93c", width = 460, height = 64 }) {
+export function routeStripSvg({ catalog, stops, readBooks = new Set(), color = "#ff9100", width = 460, height = 64 }) {
   if (!stops || !stops.length) return "";
   const padX = 28;
   const cy = Math.round(height * 0.5);
@@ -25,7 +25,7 @@ export function routeStripSvg({ catalog, stops, readBooks = new Set(), color = "
     const c = line?.hex || color;
     const isRead = readBooks.has(stop.bookSlug);
     const isWish = book?.status === "por-leer";
-    const fill = isRead ? c : "#081110";
+    const fill = isRead ? c : "#191919";
     const dash = isWish && !isRead ? 'stroke-dasharray="3.5 2.5"' : "";
     const r = stop.optionalDetour ? 7 : 9;
     return `
@@ -46,7 +46,7 @@ export function routeStripSvg({ catalog, stops, readBooks = new Set(), color = "
 
 export function bookBannerStripSvg({ catalog, book, parent, children, readBooks = new Set() }) {
   const line = catalog.getLineForBook(book);
-  const color = line?.hex || "#e5a93c";
+  const color = line?.hex || "#ff9100";
   const nodes = [];
 
   if (parent) {
@@ -78,14 +78,14 @@ export function bookBannerStripSvg({ catalog, book, parent, children, readBooks 
     const l = catalog.getLineForBook(item.book);
     const c = l?.hex || color;
     const r = isCurrent ? 14 : 9.5;
-    const fill = isRead ? c : "#081110";
+    const fill = isRead ? c : "#191919";
     const title = item.book.title.length > 26 ? `${item.book.title.slice(0, 24)}...` : item.book.title;
     return `
       <g>
         ${isCurrent ? `<circle cx="${x}" cy="${cy}" r="22" fill="none" stroke="${esc(c)}" stroke-width="1.5" stroke-dasharray="3 4" opacity="0.8"/>` : ""}
         <circle cx="${x}" cy="${cy}" r="${r}" fill="${esc(fill)}" stroke="${esc(c)}" stroke-width="${isCurrent ? 4.5 : 3}"/>
-        <text x="${x}" y="18" text-anchor="middle" fill="var(--fg-muted)" font-family="var(--font-mono)" font-size="11" letter-spacing="1.2">${esc(item.label.toUpperCase())}</text>
-        <text x="${x}" y="86" text-anchor="middle" fill="${isCurrent ? "var(--fg)" : "var(--fg-secondary)"}" font-family="var(--font-display)" font-size="${isCurrent ? 18 : 15}" font-weight="800" letter-spacing="0.6">${esc(title.toUpperCase())}</text>
+        <text x="${x}" y="18" text-anchor="middle" fill="rgba(255,255,255,0.58)" font-family="var(--font-mono)" font-size="10.5" letter-spacing="1">[${esc(item.label.toUpperCase())}]</text>
+        <text x="${x}" y="86" text-anchor="middle" fill="${isCurrent ? "#ffffff" : "#dedede"}" font-family="var(--font-sans)" font-size="${isCurrent ? 15 : 13}" font-weight="${isCurrent ? 600 : 500}">${esc(title)}</text>
       </g>
     `;
   }).join("");

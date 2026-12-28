@@ -119,7 +119,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
     return `
       <g class="line-hub ${isActive ? "is-active" : ""} ${dimmed ? "is-dimmed" : ""}" data-line-slug="${esc(line.slug)}" role="button" tabindex="0" aria-label="Filtrar línea ${esc(line.code)}: ${esc(line.name)}">
         <line class="subte-lane-line" x1="${TRUNK_X}" y1="${y}" x2="1580" y2="${y}" stroke="${esc(line.hex)}" stroke-width="2" stroke-dasharray="4 8"/>
-        <circle class="line-hub__disc" cx="56" cy="${y}" r="20" fill="${esc(line.hex)}" stroke="${isActive ? "#f4efe4" : "#081110"}" stroke-width="${isActive ? 3.5 : 2}"/>
+        <circle class="line-hub__disc" cx="56" cy="${y}" r="20" fill="${esc(line.hex)}" stroke="${isActive ? "#f1eee7" : "#191919"}" stroke-width="${isActive ? 3.5 : 2}"/>
         <text class="line-hub__code" x="56" y="${y}">${esc(line.code)}</text>
       </g>
     `;
@@ -129,7 +129,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
   const topLaneY = LANE_TOP;
   const botLaneY = LANE_TOP + (catalog.lines.length - 1) * laneGap;
   const trunkSvg = `
-    <line x1="${TRUNK_X}" y1="${topLaneY}" x2="${TRUNK_X}" y2="${botLaneY}" stroke="#f4efe4" stroke-width="5" opacity="0.22"/>
+    <line x1="${TRUNK_X}" y1="${topLaneY}" x2="${TRUNK_X}" y2="${botLaneY}" stroke="#f1eee7" stroke-width="5" opacity="0.22"/>
   `;
 
   // edges
@@ -141,7 +141,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
       const a = positions.get(parent.slug);
       const b = positions.get(book.slug);
       const line = catalog.getLineForBook(book);
-      const color = line?.hex || "#f4efe4";
+      const color = line?.hex || "#f1eee7";
       const d = parent.isOrigin ? trunkToEntryPath(a, b) : chamferPath(a, b);
       const key = `${parent.slug}->${book.slug}`;
       const isPath = pathEdgeKeys.has(key);
@@ -167,7 +167,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
       const a = positions.get(prev.slug);
       const b = positions.get(curr.slug);
       const line = catalog.getLineForBook(curr);
-      const color = line?.hex || "#e5a93c";
+      const color = line?.hex || "#ff9100";
       const d = prev.isOrigin ? trunkToEntryPath(a, b) : chamferPath(a, b);
       if (curr.walkGap) {
         const maskId = `subte-walk-${i}`;
@@ -187,7 +187,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
   const nodesSvg = catalog.books.map((book) => {
     const pos = positions.get(book.slug);
     const line = catalog.getLineForBook(book);
-    const color = line?.hex || "#f4efe4";
+    const color = line?.hex || "#f1eee7";
     const isRead = state.readBooks.has(book.slug);
     const isSelected = selectedSlug === book.slug;
     const isPath = pathSlugs.has(book.slug);
@@ -197,7 +197,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
     const r = nodeRadius(book);
     const sw = book.isOrigin ? 4 : book.tier === "imperdible" ? 3.8 : 2.5;
     const strokeDash = book.status === "por-leer" && !isRead ? 'stroke-dasharray="4 3"' : "";
-    const fill = isRead ? color : "#081110";
+    const fill = isRead ? color : "#191919";
 
     const classes = ["station-node"];
     if (book.isOrigin) classes.push("is-origin");
@@ -228,7 +228,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
         <circle class="station-node__halo" r="${r + 7}"/>
         <circle class="station-node__hit" r="20"/>
         <circle class="station-node__ring" r="${r}" fill="${esc(fill)}" stroke="${esc(color)}" stroke-width="${sw}" ${strokeDash}/>
-        ${book.isOrigin ? `<circle r="4.5" fill="#e5a93c"/>` : ""}
+        ${book.isOrigin ? `<circle r="4.5" fill="#ff9100"/>` : ""}
         <text class="station-node__label" x="0" y="${labelY}" text-anchor="middle">${esc(labelText)}</text>
         ${comboSvg}
       </g>
@@ -243,7 +243,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
       if (!parent) return "";
       const a = positions.get(parent.slug);
       const b = positions.get(book.slug);
-      const color = catalog.getLineForBook(book)?.hex || "#f4efe4";
+      const color = catalog.getLineForBook(book)?.hex || "#f1eee7";
       const d = parent.isOrigin ? trunkToEntryPath(a, b) : chamferPath(a, b);
       return `<path d="${d}" fill="none" stroke="${esc(color)}" stroke-width="10" opacity="0.82"/>`;
     })
@@ -275,8 +275,8 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
         <span>${esc(lineRangeLabel)}</span>
       </div>
       <svg class="plano-minimap__svg" viewBox="${viewBox.join(" ")}" preserveAspectRatio="xMidYMid meet">
-        <rect x="0" y="0" width="${VB_W}" height="${vbH}" fill="#081110"/>
-        <line x1="${TRUNK_X}" y1="${topLaneY}" x2="${TRUNK_X}" y2="${botLaneY}" stroke="#f4efe4" stroke-width="14" opacity="0.28"/>
+        <rect x="0" y="0" width="${VB_W}" height="${vbH}" fill="#191919"/>
+        <line x1="${TRUNK_X}" y1="${topLaneY}" x2="${TRUNK_X}" y2="${botLaneY}" stroke="#f1eee7" stroke-width="14" opacity="0.28"/>
         ${miniPaths}
         <rect class="plano-minimap__frame" x="0" y="0" width="${VB_W}" height="${vbH}"/>
       </svg>
@@ -313,7 +313,7 @@ export function renderSubteMap({ container, catalog, state, onSelectBook, onSele
     callout.style.left = `${pt.left}px`;
     callout.style.top = `${pt.top}px`;
     callout.innerHTML = `
-      <span class="line-disc line-disc--sm ${book.isOrigin ? "line-disc--km0" : ""}" style="--line-color:${esc(line?.hex || "#f4efe4")}">${book.isOrigin ? "KM0" : esc(line?.code || "")}</span>
+      <span class="line-disc line-disc--sm ${book.isOrigin ? "line-disc--km0" : ""}" style="--line-color:${esc(line?.hex || "#f1eee7")}">${book.isOrigin ? "KM0" : esc(line?.code || "")}</span>
       <span class="map-callout__text">
         <span class="map-callout__title">${esc(book.title)}</span>
         <span class="map-callout__meta">${esc(catalog.getZoneLabel(book.zone))}${book.status === "por-leer" ? " · Por leer" : ""}</span>

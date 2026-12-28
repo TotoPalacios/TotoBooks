@@ -1,4 +1,4 @@
-/* styles for Grafo, Subte, PLANO minimap, and Arbol views */
+/* map visualizations on deep charcoal canvas (#191919) with Geist Mono signage */
 
 .map-viewport {
   position: relative;
@@ -23,17 +23,17 @@
 /* shared svg graph elements */
 .zone-ring {
   fill: none;
-  stroke: var(--rule);
-  stroke-width: 1.25;
-  stroke-dasharray: 4 7;
-  opacity: 0.72;
+  stroke: rgba(255, 255, 255, 0.16);
+  stroke-width: 1.1;
+  stroke-dasharray: 2 7;
+  opacity: 0.9;
 }
 
 .zone-num {
-  fill: var(--fg-faint);
+  fill: rgba(255, 255, 255, 0.36);
   font-family: var(--font-mono);
-  font-size: 12px;
-  font-weight: 600;
+  font-size: 11px;
+  font-weight: 500;
   letter-spacing: 0.08em;
 }
 
@@ -54,10 +54,10 @@
 
 .edge-transfer {
   fill: none;
-  stroke: var(--fg-faint);
+  stroke: rgba(255, 255, 255, 0.32);
   stroke-width: 1.1;
   stroke-dasharray: 2 5;
-  opacity: 0.34;
+  opacity: 0.4;
   transition: opacity var(--dur-base) var(--ease-out-expo);
 }
 
@@ -72,7 +72,7 @@
   stroke-linejoin: round;
   stroke-dasharray: 1 1;
   stroke-dashoffset: 0;
-  filter: drop-shadow(0 0 6px color-mix(in srgb, var(--trace-color, #e5a93c) 55%, transparent));
+  filter: drop-shadow(0 0 6px color-mix(in srgb, var(--trace-color, #ff9100) 45%, transparent));
   animation: routeTrace calc(var(--dur-route) / var(--n, 1)) var(--ease-out-expo)
     calc(var(--dur-route) / var(--n, 1) * var(--i, 0)) backwards;
 }
@@ -116,8 +116,8 @@
 }
 
 .station-node__ring {
-  fill: var(--bg-sunken);
-  transition: transform var(--dur-fast) var(--ease-out-expo), stroke-width var(--dur-fast);
+  fill: var(--ca-black-dim);
+  transition: transform var(--dur-fast) var(--ease), stroke-width var(--dur-fast);
   transform-box: fill-box;
   transform-origin: center;
 }
@@ -133,8 +133,8 @@
 
 .station-node__halo {
   fill: none;
-  stroke: var(--fg);
-  stroke-width: 2;
+  stroke: var(--ca-white);
+  stroke-width: 1.8;
   opacity: 0;
   transform-box: fill-box;
   transform-origin: center;
@@ -142,32 +142,32 @@
 }
 
 .station-node.is-selected .station-node__halo {
-  opacity: 0.9;
-  animation: nodePulse 1.6s ease-in-out infinite;
+  opacity: 0.92;
+  animation: nodePulse 1.8s ease-in-out infinite;
 }
 
 @keyframes nodePulse {
   0%, 100% {
     transform: scale(1);
-    opacity: 0.95;
+    opacity: 0.92;
   }
   50% {
-    transform: scale(1.22);
-    opacity: 0.45;
+    transform: scale(1.24);
+    opacity: 0.4;
   }
 }
 
 .station-node__label {
-  font-family: var(--font-display);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  fill: var(--fg);
+  fill: var(--ca-paper);
   paint-order: stroke fill;
-  stroke: var(--bg-sunken);
+  stroke: var(--ca-black-dim);
   stroke-linejoin: round;
   stroke-width: calc(4px / max(0.68, var(--k, 1)));
-  font-size: calc(11.5px * var(--m, 1) / max(0.68, var(--k, 1)));
+  font-size: calc(10.5px * var(--m, 1) / max(0.68, var(--k, 1)));
   pointer-events: none;
   transition: opacity var(--dur-fast);
 }
@@ -175,11 +175,11 @@
 .station-node__sublabel {
   font-family: var(--font-mono);
   font-weight: 500;
-  fill: var(--accent-wish);
+  fill: var(--ca-accent);
   paint-order: stroke fill;
-  stroke: var(--bg-sunken);
-  stroke-width: calc(3.2px / var(--k, 1));
-  font-size: calc(8.5px / var(--k, 1));
+  stroke: var(--ca-black-dim);
+  stroke-width: calc(3.2px / max(0.68, var(--k, 1)));
+  font-size: calc(8px / max(0.68, var(--k, 1)));
   pointer-events: none;
 }
 
@@ -235,7 +235,7 @@
 }
 
 .line-hub__disc {
-  transition: transform var(--dur-fast) var(--ease-out-expo);
+  transition: transform var(--dur-fast) var(--ease);
   transform-box: fill-box;
   transform-origin: center;
 }
@@ -246,10 +246,10 @@
 }
 
 .line-hub__code {
-  font-family: var(--font-display);
-  font-size: 21px;
-  font-weight: 800;
-  fill: var(--fg-on-light);
+  font-family: var(--font-mono);
+  font-size: 18px;
+  font-weight: 600;
+  fill: var(--ca-black);
   text-anchor: middle;
   dominant-baseline: central;
   pointer-events: none;
@@ -257,13 +257,13 @@
 
 .line-hub__name {
   font-family: var(--font-mono);
-  font-size: 10.5px;
-  font-weight: 600;
+  font-size: 10px;
+  font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  fill: var(--fg-secondary);
+  fill: rgba(255, 255, 255, 0.72);
   paint-order: stroke fill;
-  stroke: var(--bg-sunken);
+  stroke: var(--ca-black-dim);
   stroke-width: 3px;
   pointer-events: none;
 }
@@ -275,12 +275,13 @@
   pointer-events: none;
   display: flex;
   align-items: center;
-  gap: 0.48rem;
-  max-width: 17.5rem;
-  padding: 0.4rem 0.62rem;
-  border: var(--rule-width) solid var(--rule-strong);
-  border-radius: var(--radius);
-  background: var(--bg-sunken);
+  gap: 0.52rem;
+  max-width: 18rem;
+  padding: 0.45rem 0.68rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-8);
+  background: var(--ca-black);
+  color: var(--ca-white);
   box-shadow: var(--shadow-hud);
   transform: translate(-50%, calc(-100% - 14px));
 }
@@ -292,18 +293,17 @@
 .map-callout__text {
   display: flex;
   flex-direction: column;
-  gap: 0.08rem;
+  gap: 0.1rem;
   min-width: 0;
 }
 
 .map-callout__title {
-  font-family: var(--font-display);
-  font-size: 1rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  line-height: 1;
-  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.1;
+  color: var(--ca-white);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -311,84 +311,87 @@
 
 .map-callout__meta {
   font-family: var(--font-mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.08em;
+  font-size: 0.6rem;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--fg-muted);
+  color: rgba(255, 255, 255, 0.58);
 }
 
 /* subte schematic specific */
 .subte-band {
-  fill: rgba(255, 255, 255, 0.022);
+  fill: rgba(255, 255, 255, 0.025);
 }
 
 .subte-band--alt {
-  fill: rgba(0, 0, 0, 0.14);
+  fill: rgba(0, 0, 0, 0.18);
 }
 
 .subte-band-label {
   font-family: var(--font-mono);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  fill: var(--fg-muted);
+  fill: rgba(255, 255, 255, 0.5);
 }
 
 .subte-lane-line {
   fill: none;
-  opacity: 0.14;
+  opacity: 0.18;
 }
 
 .transfer-badge rect {
   rx: 2px;
   ry: 2px;
-  stroke: var(--bg-sunken);
+  stroke: var(--ca-black-dim);
   stroke-width: 1.5;
 }
 
 .transfer-badge text {
   font-family: var(--font-mono);
   font-size: 8.5px;
-  font-weight: 700;
-  fill: var(--fg-on-light);
+  font-weight: 600;
+  fill: var(--ca-black);
   text-anchor: middle;
   dominant-baseline: central;
   pointer-events: none;
 }
 
-/* interactive PLANO minimap for Subte */
+/* interactive PLANO minimap in dithered frame */
 .plano-minimap {
   position: absolute;
   bottom: var(--space-4);
   inset-inline-end: 4.1rem;
   z-index: var(--z-hud);
-  width: 13.5rem;
-  border: var(--rule-width) solid var(--rule-strong);
-  border-radius: var(--radius);
-  background: var(--hud-bg);
+  width: 14rem;
+  padding: 5px;
+  border-radius: var(--radius-8);
+  background-color: var(--ca-black-deep);
+  background-image: var(--dither-pattern);
+  background-size: 4px 4px;
   box-shadow: var(--shadow-hud);
-  backdrop-filter: blur(8px);
-  overflow: hidden;
   transition: inset-inline-end var(--dur-base) var(--ease-out-expo);
 }
 
 .explorer[data-parked="true"] .plano-minimap {
-  inset-inline-end: calc(var(--panel-width) + var(--space-4) + var(--space-4) + 3.2rem);
+  inset-inline-end: calc(var(--panel-width) + var(--space-4) + var(--space-4) + 3.4rem);
 }
 
 .plano-minimap__head {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0.24rem 0.5rem;
-  border-bottom: 1px solid var(--rule);
+  padding: 0.25rem 0.5rem;
+  background: var(--ca-black);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 0;
+  border-radius: var(--radius-4) var(--radius-4) 0 0;
   font-family: var(--font-mono);
-  font-size: 0.6rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--fg-muted);
+  color: rgba(255, 255, 255, 0.58);
 }
 
 .plano-minimap__svg {
@@ -396,19 +399,21 @@
   width: 100%;
   height: auto;
   cursor: crosshair;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0 0 var(--radius-4) var(--radius-4);
 }
 
 .plano-minimap__frame {
-  fill: color-mix(in srgb, var(--accent-brass) 12%, transparent);
-  stroke: var(--accent-brass);
+  fill: color-mix(in srgb, var(--ca-accent) 12%, transparent);
+  stroke: var(--ca-accent);
   stroke-width: 14;
 }
 
-/* guided decision tree view (Arbol) */
+/* guided decision tree view (Arbol) on dark canvas */
 .arbol-view {
   height: 100%;
   overflow-y: auto;
-  padding: 5.5rem 18rem 7rem var(--space-6);
+  padding: 5rem 18rem 7rem var(--space-6);
   background: var(--canvas-gradient);
 }
 
@@ -434,66 +439,66 @@
   gap: 0.45rem;
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--fg-muted);
+  color: rgba(255, 255, 255, 0.56);
 }
 
 .arbol-breadcrumb button {
-  color: var(--fg-secondary);
+  color: var(--ca-ghost);
   border-bottom: 1px solid transparent;
 }
 
 .arbol-breadcrumb button:hover {
-  color: var(--accent-brass);
-  border-bottom-color: var(--accent-brass);
+  color: var(--ca-accent);
+  border-bottom-color: var(--ca-accent);
 }
 
 .arbol-header {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: 0.55rem;
 }
 
 .arbol-title {
-  font-family: var(--font-display);
-  font-size: clamp(2.1rem, 4vw, 3.2rem);
-  font-weight: 800;
-  line-height: 0.94;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: clamp(2rem, 3.6vw, 2.9rem);
+  font-weight: 500;
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  color: var(--ca-white);
 }
 
 .arbol-lead {
   max-width: 44rem;
-  color: var(--fg-muted);
+  color: var(--ca-ghost);
   font-size: 0.96rem;
 }
 
 .arbol-mode-bar {
   display: inline-flex;
   align-self: flex-start;
-  border: 1px solid var(--rule);
-  border-radius: var(--radius);
-  background: var(--bg-sunken);
-  padding: 0.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-8);
+  background: var(--ca-black);
+  padding: 0.22rem;
   gap: 0.2rem;
 }
 
 .arbol-mode-btn {
-  padding: 0.34rem 0.68rem;
-  border-radius: var(--radius);
+  padding: 0.34rem 0.72rem;
+  border-radius: var(--radius-4);
   font-family: var(--font-mono);
   font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
+  font-weight: 500;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--fg-muted);
+  color: rgba(255, 255, 255, 0.62);
 }
 
 .arbol-mode-btn.is-active {
-  background: var(--fg);
-  color: var(--fg-on-light);
+  background: var(--ca-ghost);
+  color: var(--ca-black);
 }
 
 .arbol-lines-grid {
@@ -503,25 +508,25 @@
 }
 
 .arbol-line-card {
-  --line-color: var(--accent-brass);
+  --line-color: var(--ca-accent);
   display: flex;
   flex-direction: column;
-  gap: 0.55rem;
+  gap: 0.6rem;
   padding: var(--space-4);
-  border: 1px solid var(--rule);
-  border-top: 4px solid var(--line-color);
-  border-radius: var(--radius);
-  background: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-top: 3px solid var(--line-color);
+  border-radius: var(--radius-8);
+  background: var(--ca-black);
   text-align: left;
-  transition: transform var(--dur-fast) var(--ease-out-expo),
+  transition: transform var(--dur-fast) var(--ease),
     border-color var(--dur-fast),
     background-color var(--dur-fast);
 }
 
 .arbol-line-card:hover {
   transform: translateY(-2px);
-  border-color: var(--fg);
-  background: var(--surface-raised);
+  border-color: rgba(255, 255, 255, 0.36);
+  background: #2b2b2b;
 }
 
 .arbol-line-card__head {
@@ -532,25 +537,25 @@
 }
 
 .arbol-line-card__title {
-  font-family: var(--font-display);
-  font-size: 1.45rem;
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 1.18rem;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--ca-white);
 }
 
 .arbol-line-card__desc {
-  color: var(--fg-muted);
+  color: var(--ca-ghost);
   font-size: 0.84rem;
-  line-height: 1.45;
+  line-height: 1.48;
   flex: 1;
 }
 
 .arbol-line-card__stats {
   font-family: var(--font-mono);
   font-size: 0.68rem;
-  color: var(--fg-secondary);
+  color: rgba(255, 255, 255, 0.56);
 }
 
 /* clip-path branch reveal */
@@ -574,24 +579,25 @@
 }
 
 .arbol-anchor {
-  --line-color: var(--accent-brass);
+  --line-color: var(--ca-accent);
   display: flex;
   flex-direction: column;
-  gap: 0.7rem;
+  gap: 0.72rem;
   padding: var(--space-4);
-  border: var(--rule-width) solid var(--rule-strong);
-  border-top: 5px solid var(--line-color);
-  border-radius: var(--radius);
-  background: var(--bg-sunken);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-top: 3px solid var(--line-color);
+  border-radius: var(--radius-12);
+  background: var(--ca-black);
   box-shadow: var(--shadow-hud);
 }
 
 .arbol-anchor__title {
-  font-family: var(--font-display);
-  font-size: 1.9rem;
-  font-weight: 800;
-  line-height: 0.95;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 1.48rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: var(--ca-white);
 }
 
 .arbol-anchor__actions {
@@ -605,20 +611,20 @@
   flex-direction: column;
   gap: var(--space-3);
   padding-left: var(--space-5);
-  border-left: 2px solid var(--rule);
+  border-left: 1px solid rgba(255, 255, 255, 0.16);
 }
 
 .arbol-child-card {
-  --line-color: var(--accent-brass);
+  --line-color: var(--ca-accent);
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 0.42rem;
-  padding: 0.85rem 1rem;
-  border: 1px solid var(--rule);
-  border-left: 4px solid var(--line-color);
-  border-radius: var(--radius);
-  background: var(--surface);
+  gap: 0.44rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-left: 3px solid var(--line-color);
+  border-radius: var(--radius-8);
+  background: var(--ca-black);
   text-align: left;
   transition: border-color var(--dur-fast), background-color var(--dur-fast), transform var(--dur-fast);
 }
@@ -626,21 +632,23 @@
 .arbol-child-card::before {
   content: "";
   position: absolute;
-  left: calc(-1 * var(--space-5) - 2px);
+  left: calc(-1 * var(--space-5) - 1px);
   top: 50%;
   width: var(--space-5);
-  height: 2px;
-  background: var(--rule);
+  height: 1px;
+  background: rgba(255, 255, 255, 0.18);
 }
 
 .arbol-child-card:hover {
-  border-color: var(--fg);
-  background: var(--surface-raised);
+  border-color: rgba(255, 255, 255, 0.36);
+  background: #2b2b2b;
   transform: translateX(3px);
 }
 
 .arbol-child-card--wish {
   border-style: dashed;
+  border-color: color-mix(in srgb, var(--ca-accent) 45%, rgba(255, 255, 255, 0.12));
+  border-left-style: solid;
 }
 
 .arbol-child-card__top {
@@ -651,17 +659,24 @@
 }
 
 .arbol-child-card__title {
-  font-family: var(--font-display);
-  font-size: 1.38rem;
-  font-weight: 800;
-  line-height: 1;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--ca-white);
 }
 
 .arbol-child-card__note {
-  color: var(--fg-muted);
-  font-size: 0.82rem;
-  line-height: 1.4;
+  color: var(--ca-ghost);
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.arbol-view .station-gap-note {
+  border-color: var(--ca-accent);
+  background: color-mix(in srgb, var(--ca-accent) 10%, var(--ca-black-dim));
+  color: var(--ca-ghost);
 }
 
 @media (max-width: 1120px) {
@@ -692,7 +707,7 @@
   }
 
   .arbol-child-card::before {
-    left: calc(-1 * var(--space-4) - 2px);
+    left: calc(-1 * var(--space-4) - 1px);
     width: var(--space-4);
   }
 }

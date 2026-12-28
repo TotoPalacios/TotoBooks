@@ -33,7 +33,7 @@ export function mountLibro({ root, catalog, store, slug }) {
 
   function render() {
     const line = catalog.getLineForBook(book);
-    const color = line?.hex || "#e5a93c";
+    const color = line?.hex || "#ff9100";
     const isRead = store.state.readBooks.has(book.slug);
     const parent = book.from ? catalog.booksBySlug.get(book.from) : null;
     const children = catalog.childrenBySlug.get(book.slug) || [];
@@ -50,7 +50,7 @@ export function mountLibro({ root, catalog, store, slug }) {
           <div class="timeline__item ${current ? "timeline__item--current" : ""}">
             <div style="display:flex;align-items:center;gap:0.45rem;">
               ${lineDiscHtml(catalog.getLineForBook(b), "line-disc--sm")}
-              <a href="#/libros/${esc(b.slug)}" style="font-weight:${current ? 700 : 500};color:${current ? "var(--accent-brass)" : "var(--fg)"};">${esc(b.title)}</a>
+              <a href="#/libros/${esc(b.slug)}" style="font-weight:${current ? 600 : 400};color:${current ? "var(--ca-accent)" : "var(--ca-white)"};">${esc(b.title)}</a>
               <span class="zone-pill">${current ? "Acá" : `Z${b.zone}`}</span>
             </div>
             ${b.walkGap ? `<div class="station-gap-note">Tramo a pie: ${esc(b.walkGap.note)}</div>` : ""}
@@ -81,22 +81,22 @@ export function mountLibro({ root, catalog, store, slug }) {
         <div class="book-dossier-top">
           ${bookCoverHtml(book, line)}
           <div>
-            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.5rem;margin-bottom:0.5rem;">
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.5rem;margin-bottom:0.55rem;">
               ${lineDiscHtml(line, "line-disc--sm")}
-              <span class="mono" style="font-size:0.74rem;letter-spacing:0.08em;text-transform:uppercase;color:${esc(color)};">${esc(line?.name || "Kilómetro 0")}</span>
+              <span class="mono" style="font-size:0.74rem;letter-spacing:0.06em;text-transform:uppercase;color:${esc(color)};">${esc(line?.name || "Kilómetro 0")}</span>
               ${statusBadgeHtml(book, false)}
               ${isRead ? statusBadgeHtml(book, true) : ""}
             </div>
             <h1 class="page-title">${esc(book.title)}</h1>
-            ${book.subtitleEs ? `<p class="page-lead" style="font-style:italic;margin-top:0.25rem;">${esc(book.subtitleEs)}</p>` : ""}
+            ${book.subtitleEs ? `<p class="page-lead" style="margin-top:0.25rem;">${esc(book.subtitleEs)}</p>` : ""}
 
             <div class="book-meta-grid">
-              <div class="meta-cell"><span class="meta-cell__label">Autoría</span><span class="meta-cell__val">${esc(book.author)}</span></div>
-              <div class="meta-cell"><span class="meta-cell__label">Año</span><span class="meta-cell__val mono">${esc(yearLabel)}</span></div>
-              <div class="meta-cell"><span class="meta-cell__label">Formato</span><span class="meta-cell__val">${esc(book.format)}</span></div>
-              <div class="meta-cell"><span class="meta-cell__label">Páginas</span><span class="meta-cell__val mono">${book.pages || "-"}</span></div>
-              <div class="meta-cell"><span class="meta-cell__label">Nivel</span><span class="meta-cell__val">${esc(tierLabel(book.tier))}</span></div>
-              <div class="meta-cell"><span class="meta-cell__label">Ubicación</span><span class="meta-cell__val">${esc(catalog.getZoneLabel(book.zone))}</span></div>
+              <div class="meta-cell"><span class="meta-cell__label">[Autoría]</span><span class="meta-cell__val">${esc(book.author)}</span></div>
+              <div class="meta-cell"><span class="meta-cell__label">[Año]</span><span class="meta-cell__val mono">${esc(yearLabel)}</span></div>
+              <div class="meta-cell"><span class="meta-cell__label">[Formato]</span><span class="meta-cell__val">${esc(book.format)}</span></div>
+              <div class="meta-cell"><span class="meta-cell__label">[Páginas]</span><span class="meta-cell__val mono">${book.pages || "-"}</span></div>
+              <div class="meta-cell"><span class="meta-cell__label">[Nivel]</span><span class="meta-cell__val">${esc(tierLabel(book.tier))}</span></div>
+              <div class="meta-cell"><span class="meta-cell__label">[Ubicación]</span><span class="meta-cell__val">${esc(catalog.getZoneLabel(book.zone))}</span></div>
             </div>
 
             <div class="page-actions">
@@ -111,14 +111,14 @@ export function mountLibro({ root, catalog, store, slug }) {
         </div>
 
         <div class="book-dossier-body">
-          <div class="content-panel">
+          <div class="content-panel content-panel--paper">
             <div>
               <h2 class="content-panel__title">${esc(noteTitle)}</h2>
-              <p style="margin-top:0.75rem;color:var(--fg);font-size:1.02rem;line-height:1.6;">${esc(book.personalNote)}</p>
+              <p style="margin-top:0.75rem;color:var(--ca-black);font-size:1.02rem;line-height:1.6;">${esc(book.personalNote)}</p>
             </div>
             <div>
               <h2 class="content-panel__title">De qué trata</h2>
-              <p style="margin-top:0.75rem;color:var(--fg-secondary);">${esc(book.synopsis)}</p>
+              <p style="margin-top:0.75rem;">${esc(book.synopsis)}</p>
             </div>
             ${Array.isArray(book.takeaways) && book.takeaways.length ? `
               <div>

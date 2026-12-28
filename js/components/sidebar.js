@@ -42,8 +42,8 @@ export function renderSidebarContent({ el, catalog, state, store }) {
             <span class="followed-item__count">${done}/${coreStops.length}</span>
           </div>
           ${nextBook
-            ? `<button class="followed-item__next" data-jump-book="${esc(nextBook.slug)}">Próxima: ${esc(nextBook.title)} -></button>`
-            : `<span class="followed-item__next" style="color:var(--accent-brass);">Ruta completa. Bien ahí.</span>`}
+            ? `<button class="followed-item__next" data-jump-book="${esc(nextBook.slug)}">Próxima: ${esc(nextBook.title)}&nbsp;&rarr;</button>`
+            : `<span class="followed-item__next" style="color:var(--ca-accent);">Ruta completa. Bien ahí.</span>`}
         </div>
       `;
     }).join("");

@@ -79,7 +79,7 @@ export function mountEstaciones({ root, catalog, store }) {
           <span class="legend-strip__item">${tierRingIcon("imperdible", false, 14)} Imperdible</span>
           <span class="legend-strip__item">${tierRingIcon("recomendado", false, 14)} Muy bueno</span>
           <span class="legend-strip__item">${tierRingIcon("curioso", false, 14)} Para chusmear</span>
-          <span class="legend-strip__item" style="color:var(--accent-wish);">${tierRingIcon("por-leer", false, 14)} Por leer</span>
+          <span class="legend-strip__item" style="color:var(--ca-accent);">${tierRingIcon("por-leer", false, 14)} Por leer</span>
           <span class="legend-strip__item">${tierRingIcon("imperdible", true, 14)} Picado</span>
         </div>
 

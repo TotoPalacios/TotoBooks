@@ -3,10 +3,10 @@
 export function logoMarkSvg() {
   return `
     <svg viewBox="0 0 36 36" aria-hidden="true">
-      <circle cx="18" cy="18" r="15" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 3" opacity="0.55"/>
-      <circle cx="18" cy="18" r="8.5" fill="var(--bg-sunken)" stroke="currentColor" stroke-width="2.5"/>
-      <circle cx="18" cy="18" r="3.2" fill="var(--accent-brass)"/>
-      <path d="M18 3v6M18 27v6M3 18h6M27 18h6" stroke="var(--accent-brass)" stroke-width="2"/>
+      <circle cx="18" cy="18" r="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 3" opacity="0.5"/>
+      <circle cx="18" cy="18" r="8.5" fill="currentColor" opacity="0.12" stroke="currentColor" stroke-width="2.2"/>
+      <circle cx="18" cy="18" r="3.4" fill="var(--ca-accent)"/>
+      <path d="M18 3v6M18 27v6M3 18h6M27 18h6" stroke="var(--ca-accent)" stroke-width="2"/>
     </svg>
   `;
 }
@@ -165,7 +165,7 @@ export function openLibraryCoverUrl(isbn) {
 }
 
 export function bookCoverHtml(book, line) {
-  const color = line?.hex || "var(--accent-brass)";
+  const color = line?.hex || "var(--ca-accent)";
   const lineTag = book.isOrigin ? "KM 0" : `LÍNEA ${line?.code || ""}`;
   const coverUrl = openLibraryCoverUrl(book.isbn);
   return `

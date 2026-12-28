@@ -144,7 +144,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
       const a = positions.get(parent.slug);
       const b = positions.get(book.slug);
       const line = catalog.getLineForBook(book);
-      const color = line?.hex || "#f4efe4";
+      const color = line?.hex || "#f1eee7";
       const key = `${parent.slug}->${book.slug}`;
       const isPath = pathEdgeKeys.has(key);
       const matches = activeFilterSet.has(book.slug);
@@ -168,7 +168,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
         const peer = catalog.books.find((b) => b.line === comboCode && Math.abs(b.zone - sel.zone) <= 1 && b.slug !== sel.slug);
         if (peer && positions.has(peer.slug)) {
           const pB = positions.get(peer.slug);
-          transferEdges.push(`<path class="edge-transfer" style="opacity:0.55" d="${transferArcPath(pA, pB)}" stroke="${esc(catalog.linesByCode.get(comboCode)?.hex || "#f4efe4")}"/>`);
+          transferEdges.push(`<path class="edge-transfer" style="opacity:0.55" d="${transferArcPath(pA, pB)}" stroke="${esc(catalog.linesByCode.get(comboCode)?.hex || "#f1eee7")}"/>`);
         }
       }
     }
@@ -185,7 +185,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
       const a = positions.get(prev.slug);
       const b = positions.get(curr.slug);
       const line = catalog.getLineForBook(curr);
-      const color = line?.hex || "#e5a93c";
+      const color = line?.hex || "#ff9100";
       const d = radialEdgePath(a, b);
       if (curr.walkGap) {
         const maskId = `grafo-walk-${i}`;
@@ -210,7 +210,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     const labelY = p.y > 0 ? p.y + 39 : p.y - 34;
     return `
       <g class="line-hub ${isActive ? "is-active" : ""} ${dimmed ? "is-dimmed" : ""}" data-line-slug="${esc(line.slug)}" role="button" tabindex="0" aria-label="Filtrar línea ${esc(line.code)}: ${esc(line.name)}">
-        <circle class="line-hub__disc" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="22" fill="${esc(line.hex)}" stroke="${isActive ? "#f4efe4" : "#081110"}" stroke-width="${isActive ? 3.5 : 2}"/>
+        <circle class="line-hub__disc" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="22" fill="${esc(line.hex)}" stroke="${isActive ? "#ffffff" : "#191919"}" stroke-width="${isActive ? 3.5 : 2}"/>
         <text class="line-hub__code" x="${p.x.toFixed(1)}" y="${p.y.toFixed(1)}">${esc(line.code)}</text>
         <text class="line-hub__name" x="${p.x.toFixed(1)}" y="${labelY.toFixed(1)}" text-anchor="middle">${esc(line.shortName)}</text>
       </g>
@@ -221,7 +221,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
   const nodesSvg = catalog.books.map((book) => {
     const pos = positions.get(book.slug);
     const line = catalog.getLineForBook(book);
-    const color = line?.hex || "#f4efe4";
+    const color = line?.hex || "#f1eee7";
     const isRead = state.readBooks.has(book.slug);
     const isSelected = selectedSlug === book.slug;
     const isPath = pathSlugs.has(book.slug);
@@ -231,7 +231,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     const r = nodeRadius(book);
     const sw = nodeStrokeWidth(book);
     const strokeDash = book.status === "por-leer" && !isRead ? 'stroke-dasharray="4 3"' : "";
-    const fill = isRead ? color : book.isOrigin ? "#081110" : "#0d1918";
+    const fill = isRead ? color : book.isOrigin ? "#232323" : "#191919";
 
     const classes = ["station-node"];
     if (book.isOrigin) classes.push("is-origin");
@@ -265,7 +265,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
       const placeLeft = inward ? !isLeft : isLeft;
       const anchor = placeLeft ? "end" : "start";
       const dx = placeLeft ? -(r + 8) : (r + 8);
-      const dy = inward ? -8 : 4;
+      const dy = inward ? -8 : book.zone === 1 ? 13 : book.zone === 2 ? -9 : 4;
       labelEl = `
         <g transform="rotate(${textAngle.toFixed(1)})">
           <text class="station-node__label" x="${dx}" y="${dy}" text-anchor="${anchor}">${esc(shortTitle(book.title))}</text>
@@ -279,7 +279,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
         <circle class="station-node__halo" r="${r + 7}"/>
         <circle class="station-node__hit" r="${Math.max(18, r + 10)}"/>
         <circle class="station-node__ring" r="${r}" fill="${esc(fill)}" stroke="${esc(color)}" stroke-width="${sw}" ${strokeDash}/>
-        ${book.isOrigin ? `<circle r="4.5" fill="#e5a93c"/>` : ""}
+        ${book.isOrigin ? `<circle r="4.5" fill="#ff9100"/>` : ""}
         ${labelEl}
       </g>
     `;
@@ -326,7 +326,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     callout.style.left = `${pt.left}px`;
     callout.style.top = `${pt.top}px`;
     callout.innerHTML = `
-      <span class="line-disc line-disc--sm ${book.isOrigin ? "line-disc--km0" : ""}" style="--line-color:${esc(line?.hex || "#f4efe4")}">${book.isOrigin ? "KM0" : esc(line?.code || "")}</span>
+      <span class="line-disc line-disc--sm ${book.isOrigin ? "line-disc--km0" : ""}" style="--line-color:${esc(line?.hex || "#f1eee7")}">${book.isOrigin ? "KM0" : esc(line?.code || "")}</span>
       <span class="map-callout__text">
         <span class="map-callout__title">${esc(book.title)}</span>
         <span class="map-callout__meta">${esc(catalog.getZoneLabel(book.zone))}${book.status === "por-leer" ? " · Por leer" : ""}</span>
