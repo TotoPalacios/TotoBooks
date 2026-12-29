@@ -134,15 +134,23 @@ export function mountExplorer({ root, catalog, store }) {
     if (vp) vp.dataset.density = s.densidad;
   }
 
+  let prevVista = null;
+  let prevLineSlug = null;
+
   function mountMap() {
     if (activeMap) {
       activeMap.destroy();
       activeMap = null;
     }
+    const transition = {
+      sameView: prevVista === store.state.vista,
+      fromLineSlug: prevLineSlug
+    };
     const common = {
       container: stageEl,
       catalog,
       state: store.state,
+      transition,
       onSelectBook: (slug) => store.selectBook(slug, { replace: false }),
       onSelectLine: (slug) => store.setLine(slug)
     };
@@ -160,6 +168,8 @@ export function mountExplorer({ root, catalog, store }) {
     } else {
       activeMap = renderGrafoMap(common);
     }
+    prevVista = store.state.vista;
+    prevLineSlug = store.state.activeLineSlug;
   }
 
   function renderPanelIfNeeded() {

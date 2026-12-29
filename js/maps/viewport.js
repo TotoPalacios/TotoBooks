@@ -16,6 +16,15 @@ export function createViewportController({ container, group, viewBox, minScale =
 
   const pointers = new Map();
   let lastPinchDist = null;
+  let animRaf = null;
+  const reducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches || false;
+
+  function cancelAnim() {
+    if (animRaf !== null) {
+      cancelAnimationFrame(animRaf);
+      animRaf = null;
+    }
+  }
 
   function rect() {
     return container.getBoundingClientRect();
@@ -52,23 +61,84 @@ export function createViewportController({ container, group, viewBox, minScale =
     return { x: worldX, y: worldY, width: vw, height: vh };
   }
 
-  function fit(padding = 0.94) {
-    state.scale = padding;
-    state.x = vbX + vbW / 2 - (vbX + vbW / 2) * state.scale;
-    state.y = vbY + vbH / 2 - (vbY + vbH / 2) * state.scale;
+  function fitTarget(padding = 0.94) {
+    const scale = padding;
+    return {
+      scale,
+      x: vbX + vbW / 2 - (vbX + vbW / 2) * scale,
+      y: vbY + vbH / 2 - (vbY + vbH / 2) * scale
+    };
+  }
+
+  function animateTo({ x, y, scale, duration = 420, from = null }) {
+    cancelAnim();
+    const toScale = Math.min(maxScale, Math.max(minScale, scale));
+    if (reducedMotion || duration <= 0) {
+      state.x = x;
+      state.y = y;
+      state.scale = toScale;
+      apply();
+      return;
+    }
+
+    const startX = from ? from.x : state.x;
+    const startY = from ? from.y : state.y;
+    const startScale = from ? from.scale : state.scale;
+    state.x = startX;
+    state.y = startY;
+    state.scale = startScale;
+    apply();
+
+    let t0 = null;
+    const step = (now) => {
+      if (t0 === null) t0 = now;
+      const raw = Math.max(0, Math.min(1, (now - t0) / duration));
+      // easeOutCubic gives a visible, silky camera glide without a long dead tail
+      const p = 1 - Math.pow(1 - raw, 3);
+      state.x = startX + (x - startX) * p;
+      state.y = startY + (y - startY) * p;
+      state.scale = startScale + (toScale - startScale) * p;
+      apply();
+      if (raw < 1) {
+        animRaf = requestAnimationFrame(step);
+      } else {
+        animRaf = null;
+      }
+    };
+    animRaf = requestAnimationFrame(step);
+  }
+
+  function fit(padding = 0.94, { animate = false, duration = 340 } = {}) {
+    const target = fitTarget(padding);
+    if (animate) {
+      animateTo({ ...target, duration });
+      return;
+    }
+    cancelAnim();
+    state.scale = target.scale;
+    state.x = target.x;
+    state.y = target.y;
     apply();
   }
 
-  function centerOn(worldX, worldY, targetScale = state.scale) {
-    state.scale = Math.min(maxScale, Math.max(minScale, targetScale));
+  function centerOn(worldX, worldY, targetScale = state.scale, { animate = false, duration = 340 } = {}) {
+    const clamped = Math.min(maxScale, Math.max(minScale, targetScale));
     const cx = vbX + vbW / 2;
     const cy = vbY + vbH / 2;
-    state.x = cx - worldX * state.scale;
-    state.y = cy - worldY * state.scale;
+    const tx = cx - worldX * clamped;
+    const ty = cy - worldY * clamped;
+    if (animate) {
+      animateTo({ x: tx, y: ty, scale: clamped, duration });
+      return;
+    }
+    cancelAnim();
+    state.scale = clamped;
+    state.x = tx;
+    state.y = ty;
     apply();
   }
 
-  function zoomBy(factor, clientX = null, clientY = null) {
+  function zoomBy(factor, clientX = null, clientY = null, { animate = false, duration = 220 } = {}) {
     const prev = state.scale;
     const next = Math.min(maxScale, Math.max(minScale, prev * factor));
     if (Math.abs(next - prev) < 0.0001) return;
@@ -87,9 +157,16 @@ export function createViewportController({ container, group, viewBox, minScale =
 
     const worldX = (pivotX - state.x) / prev;
     const worldY = (pivotY - state.y) / prev;
+    const tx = pivotX - worldX * next;
+    const ty = pivotY - worldY * next;
+    if (animate) {
+      animateTo({ x: tx, y: ty, scale: next, duration });
+      return;
+    }
+    cancelAnim();
     state.scale = next;
-    state.x = pivotX - worldX * next;
-    state.y = pivotY - worldY * next;
+    state.x = tx;
+    state.y = ty;
     apply();
   }
 
@@ -110,12 +187,14 @@ export function createViewportController({ container, group, viewBox, minScale =
 
   function handleWheel(e) {
     e.preventDefault();
+    cancelAnim();
     const factor = e.deltaY < 0 ? 1.15 : 1 / 1.15;
     zoomBy(factor, e.clientX, e.clientY);
   }
 
   function handlePointerDown(e) {
     if (e.button !== 0 && e.pointerType === "mouse") return;
+    cancelAnim();
     pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
     if (pointers.size === 1) {
       state.dragging = true;
@@ -186,11 +265,13 @@ export function createViewportController({ container, group, viewBox, minScale =
     fit,
     zoomBy,
     centerOn,
+    animateTo,
     worldToScreen,
     getViewRect,
     wasDragged: () => state.moved,
     resetDragged: () => { state.moved = false; },
     destroy() {
+      cancelAnim();
       ro.disconnect();
       container.removeEventListener("wheel", handleWheel);
       container.removeEventListener("pointerdown", handlePointerDown);

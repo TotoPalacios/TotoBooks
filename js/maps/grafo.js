@@ -298,7 +298,7 @@ function wrapHubName(name) {
   return l2 ? [l1, l2] : [l1];
 }
 
-export function renderGrafoMap({ container, catalog, state, onSelectBook, onSelectLine }) {
+export function renderGrafoMap({ container, catalog, state, transition = null, onSelectBook, onSelectLine }) {
   const activeLine = state.activeLineSlug ? catalog.linesBySlug.get(state.activeLineSlug) : null;
   const singleMode = Boolean(activeLine);
 
@@ -581,6 +581,11 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     `
     : "";
 
+  const lineChanged = Boolean(transition && transition.sameView && transition.fromLineSlug !== state.activeLineSlug);
+  const enteringCategory = lineChanged && singleMode && !transition.fromLineSlug;
+  const switchingCategory = lineChanged && singleMode && Boolean(transition.fromLineSlug);
+  const exitingToFull = lineChanged && !singleMode && Boolean(transition.fromLineSlug);
+
   const catalogSize = visibleBooks.length <= 24 ? "compact" : "large";
   const filteredLine = singleMode ? "true" : "false";
   container.innerHTML = `
@@ -589,7 +594,7 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
       ${focusBannerHtml}
       <svg class="map-svg" viewBox="${VIEWBOX.join(" ")}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Mapa radial de lecturas TotoBooks">
         <defs>${defs.join("")}</defs>
-        <g class="map-camera ${singleMode ? "is-focus-enter" : ""}">
+        <g class="map-camera ${lineChanged ? "is-focus-enter" : ""}">
           ${sectorSvg}
           ${zoneRingsSvg}
           ${lineSpokesSvg}
@@ -664,7 +669,6 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
     viewBox: VIEWBOX,
     onChange: updateCallout
   });
-  controller.fit(0.9);
 
   spiral = createSpiralBackdrop({
     canvas: spiralCanvas,
@@ -676,6 +680,48 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
       return { cx: p0.left, cy: p0.top, pxPerWorld: Math.max(0.05, p1.left - p0.left) };
     }
   });
+
+  // helper to bias camera slightly toward a line's wedge angle on the full circle
+  const hubBiasForSlug = (slug, mult) => {
+    const idx = catalog.lines.findIndex((l) => l.slug === slug);
+    if (idx < 0) return { x: 0, y: 0 };
+    const step = 360 / catalog.lines.length;
+    const angleStart = catalog.lines.length === 12 ? step / 2 : 22.5;
+    const p = polarToXY(HUB_RADIUS, idx * step + angleStart);
+    return { x: -p.x * mult, y: -p.y * mult };
+  };
+
+  if (enteringCategory) {
+    // smooth zoom-in into the chosen category from its wedge direction
+    const bias = hubBiasForSlug(activeLine.slug, 0.16);
+    controller.animateTo({
+      x: 0,
+      y: 0,
+      scale: 0.9,
+      duration: 500,
+      from: { x: bias.x, y: bias.y, scale: 0.58 }
+    });
+  } else if (switchingCategory) {
+    controller.animateTo({
+      x: 0,
+      y: 0,
+      scale: 0.9,
+      duration: 380,
+      from: { x: 0, y: 0, scale: 0.76 }
+    });
+  } else if (exitingToFull) {
+    // smooth zoom-out pulling back from the category into the full 12-line map
+    const bias = hubBiasForSlug(transition.fromLineSlug, 0.18);
+    controller.animateTo({
+      x: 0,
+      y: 0,
+      scale: 0.9,
+      duration: 500,
+      from: { x: bias.x, y: bias.y, scale: 1.38 }
+    });
+  } else {
+    controller.fit(0.9);
+  }
 
   if (selectedSlug) {
     requestAnimationFrame(updateCallout);
@@ -741,12 +787,12 @@ export function renderGrafoMap({ container, catalog, state, onSelectBook, onSele
   });
 
   return {
-    fit: () => controller.fit(0.9),
-    zoomBy: (f) => controller.zoomBy(f),
+    fit: () => controller.fit(0.9, { animate: true, duration: 340 }),
+    zoomBy: (f) => controller.zoomBy(f, null, null, { animate: true, duration: 220 }),
     centerSelected: () => {
-      if (!selectedSlug) return controller.fit(0.9);
+      if (!selectedSlug) return controller.fit(0.9, { animate: true, duration: 340 });
       const pos = positions.get(selectedSlug);
-      if (pos) controller.centerOn(pos.x, pos.y, 1.55);
+      if (pos) controller.centerOn(pos.x, pos.y, 1.55, { animate: true, duration: 380 });
     },
     destroy: () => {
       if (spiral) spiral.destroy();
