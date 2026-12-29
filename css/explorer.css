@@ -859,6 +859,7 @@
 
 /* bottom-right zoom stack (matches reference ghost-grey square FAB) */
 .hud-zoom {
+  --zoom-btn-size: 2.5rem;
   position: absolute;
   bottom: var(--space-4);
   inset-inline-end: var(--space-4);
@@ -884,15 +885,42 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 2.5rem;
-  height: 2.5rem;
+  width: var(--zoom-btn-size);
+  height: var(--zoom-btn-size);
   border-bottom: 1px solid rgba(35, 35, 35, 0.14);
   color: var(--ca-black);
   transition: background-color var(--dur-fast), color var(--dur-fast);
 }
 
+.zoom-btn[data-zoom="fit"],
 .zoom-btn:last-child {
   border-bottom: 0;
+}
+
+/* collapsed by default; expands below the 3 buttons so they glide upward */
+.zoom-btn--center {
+  height: 0;
+  opacity: 0;
+  padding: 0;
+  border-top: 0 solid rgba(35, 35, 35, 0.14);
+  overflow: hidden;
+  pointer-events: none;
+  transform: translateY(8px) scale(0.82);
+  transition:
+    height 0.34s var(--ease-out-expo),
+    opacity 0.22s ease,
+    transform 0.34s var(--ease-out-expo),
+    border-top-width 0.24s ease,
+    background-color var(--dur-fast),
+    color var(--dur-fast);
+}
+
+.hud-zoom.has-selection .zoom-btn--center {
+  height: var(--zoom-btn-size);
+  opacity: 1;
+  border-top-width: 1px;
+  pointer-events: auto;
+  transform: translateY(0) scale(1);
 }
 
 .zoom-btn:hover {
@@ -1301,13 +1329,9 @@
 
   .hud-zoom,
   .explorer[data-parked="true"] .hud-zoom {
+    --zoom-btn-size: 2.2rem;
     inset-inline-end: 0.6rem;
     bottom: 0.6rem;
-  }
-
-  .zoom-btn {
-    width: 2.2rem;
-    height: 2.2rem;
   }
 
   /* warm paper bottom sheet drawer */

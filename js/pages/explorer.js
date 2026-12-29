@@ -87,7 +87,7 @@ export function mountExplorer({ root, catalog, store }) {
           <button class="zoom-btn" data-zoom="in" title="Acercar" aria-label="Acercar">${zoomInIcon()}</button>
           <button class="zoom-btn" data-zoom="out" title="Alejar" aria-label="Alejar">${zoomOutIcon()}</button>
           <button class="zoom-btn" data-zoom="fit" title="Encuadrar red" aria-label="Encuadrar red">${fitIcon()}</button>
-          <button class="zoom-btn" data-zoom="center" title="Centrar selección" aria-label="Centrar selección">${centerIcon()}</button>
+          <button class="zoom-btn zoom-btn--center" data-zoom="center" title="Centrar libro" aria-label="Centrar libro" aria-hidden="true" tabindex="-1">${centerIcon()}</button>
         </div>
       </main>
 
@@ -102,6 +102,8 @@ export function mountExplorer({ root, catalog, store }) {
   const tipEl = root.querySelector(".hud-tip");
   const legendPopover = root.querySelector("#legend-popover");
   const legendBtn = root.querySelector("[data-toggle-legend]");
+  const hudZoomEl = root.querySelector(".hud-zoom");
+  const centerBtn = root.querySelector(".zoom-btn--center");
 
   // collapse sidebar by default on narrow viewports so the map shows first
   if (window.innerWidth <= 899) {
@@ -115,6 +117,12 @@ export function mountExplorer({ root, catalog, store }) {
     // park HUD controls left when the right drawer is open (in map views)
     const shouldPark = Boolean(s.selectedBookSlug && s.vista !== "arbol");
     shell.dataset.parked = String(shouldPark);
+
+    // reveal the 4th "center selected book" button only when a book is selected
+    const hasSelection = Boolean(s.selectedBookSlug);
+    hudZoomEl.classList.toggle("has-selection", hasSelection);
+    centerBtn.setAttribute("aria-hidden", String(!hasSelection));
+    centerBtn.tabIndex = hasSelection ? 0 : -1;
 
     root.querySelectorAll("[data-set-view]").forEach((btn) => {
       const active = btn.dataset.setView === s.vista;
