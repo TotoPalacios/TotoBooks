@@ -17,17 +17,41 @@ export function createViewportController({ container, group, viewBox, minScale =
   const pointers = new Map();
   let lastPinchDist = null;
   let animRaf = null;
+  let isAnimating = false;
+  let lastK = null;
+  let cachedRect = null;
   const reducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches || false;
+
+  function refreshRect() {
+    const r = container.getBoundingClientRect();
+    if (r.width > 0 && r.height > 0) {
+      cachedRect = { left: r.left, top: r.top, width: r.width, height: r.height };
+    }
+    return cachedRect || r;
+  }
+
+  function rect() {
+    return cachedRect || refreshRect();
+  }
+
+  function syncK() {
+    const k = Math.max(0.45, state.scale * baseScale());
+    if (lastK === null || Math.abs(k - lastK) >= 0.008) {
+      lastK = k;
+      container.style.setProperty("--k", k.toFixed(3));
+    }
+  }
 
   function cancelAnim() {
     if (animRaf !== null) {
       cancelAnimationFrame(animRaf);
       animRaf = null;
     }
-  }
-
-  function rect() {
-    return container.getBoundingClientRect();
+    if (isAnimating) {
+      isAnimating = false;
+      container.classList.remove("is-animating");
+      syncK();
+    }
   }
 
   function baseScale() {
@@ -36,13 +60,14 @@ export function createViewportController({ container, group, viewBox, minScale =
     return Math.min(r.width / vbW, r.height / vbH);
   }
 
-  function apply() {
+  function apply(animating = false) {
     group.setAttribute("transform", `translate(${state.x.toFixed(2)} ${state.y.toFixed(2)}) scale(${state.scale.toFixed(4)})`);
-    // effective pixel scale used by svg labels so halos stay crisp across zoom levels
-    const k = Math.max(0.45, state.scale * baseScale());
-    container.style.setProperty("--k", k.toFixed(3));
+    // skip --k recalc on intermediate zoom frames to avoid re-laying out 250+ SVG labels per frame
+    if (!animating) {
+      syncK();
+    }
     if (onChange) {
-      onChange(getViewRect());
+      onChange(getViewRect(), { animating });
     }
   }
 
@@ -72,22 +97,30 @@ export function createViewportController({ container, group, viewBox, minScale =
 
   function animateTo({ x, y, scale, duration = 420, from = null }) {
     cancelAnim();
+    refreshRect();
     const toScale = Math.min(maxScale, Math.max(minScale, scale));
     if (reducedMotion || duration <= 0) {
       state.x = x;
       state.y = y;
       state.scale = toScale;
-      apply();
+      apply(false);
       return;
     }
 
     const startX = from ? from.x : state.x;
     const startY = from ? from.y : state.y;
     const startScale = from ? from.scale : state.scale;
+    // pre-set --k to the target scale once so label sizes stay stable during the glide
+    const targetK = Math.max(0.45, toScale * baseScale());
+    lastK = targetK;
+    container.style.setProperty("--k", targetK.toFixed(3));
+
+    isAnimating = true;
+    container.classList.add("is-animating");
     state.x = startX;
     state.y = startY;
     state.scale = startScale;
-    apply();
+    apply(true);
 
     let t0 = null;
     const step = (now) => {
@@ -98,11 +131,15 @@ export function createViewportController({ container, group, viewBox, minScale =
       state.x = startX + (x - startX) * p;
       state.y = startY + (y - startY) * p;
       state.scale = startScale + (toScale - startScale) * p;
-      apply();
-      if (raw < 1) {
-        animRaf = requestAnimationFrame(step);
-      } else {
+      const done = raw >= 1;
+      if (done) {
         animRaf = null;
+        isAnimating = false;
+        container.classList.remove("is-animating");
+      }
+      apply(!done);
+      if (!done) {
+        animRaf = requestAnimationFrame(step);
       }
     };
     animRaf = requestAnimationFrame(step);
@@ -118,7 +155,7 @@ export function createViewportController({ container, group, viewBox, minScale =
     state.scale = target.scale;
     state.x = target.x;
     state.y = target.y;
-    apply();
+    apply(false);
   }
 
   function centerOn(worldX, worldY, targetScale = state.scale, { animate = false, duration = 340 } = {}) {
@@ -135,7 +172,7 @@ export function createViewportController({ container, group, viewBox, minScale =
     state.scale = clamped;
     state.x = tx;
     state.y = ty;
-    apply();
+    apply(false);
   }
 
   function zoomBy(factor, clientX = null, clientY = null, { animate = false, duration = 220 } = {}) {
@@ -167,7 +204,7 @@ export function createViewportController({ container, group, viewBox, minScale =
     state.scale = next;
     state.x = tx;
     state.y = ty;
-    apply();
+    apply(false);
   }
 
   function worldToScreen(worldX, worldY) {
@@ -188,6 +225,7 @@ export function createViewportController({ container, group, viewBox, minScale =
   function handleWheel(e) {
     e.preventDefault();
     cancelAnim();
+    refreshRect();
     const factor = e.deltaY < 0 ? 1.15 : 1 / 1.15;
     zoomBy(factor, e.clientX, e.clientY);
   }
@@ -195,6 +233,7 @@ export function createViewportController({ container, group, viewBox, minScale =
   function handlePointerDown(e) {
     if (e.button !== 0 && e.pointerType === "mouse") return;
     cancelAnim();
+    refreshRect();
     pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
     if (pointers.size === 1) {
       state.dragging = true;
@@ -237,7 +276,7 @@ export function createViewportController({ container, group, viewBox, minScale =
       const s = baseScale() || 1;
       state.x = state.origX + dx / s;
       state.y = state.origY + dy / s;
-      apply();
+      apply(false);
     }
   }
 
@@ -250,7 +289,10 @@ export function createViewportController({ container, group, viewBox, minScale =
     }
   }
 
-  const ro = new ResizeObserver(() => apply());
+  const ro = new ResizeObserver(() => {
+    refreshRect();
+    apply(isAnimating);
+  });
   ro.observe(container);
 
   container.addEventListener("wheel", handleWheel, { passive: false });

@@ -55,6 +55,7 @@ export function createSpiralBackdrop({ canvas, catalog, mode = "backdrop", getTr
   let destroyed = false;
   let elapsed = 0;
   let lastTs = null;
+  let lastRenderTs = 0;
 
   function resize() {
     const parent = canvas.parentElement;
@@ -71,6 +72,7 @@ export function createSpiralBackdrop({ canvas, catalog, mode = "backdrop", getTr
 
   function renderFrame() {
     if (destroyed || width <= 0 || height <= 0) return;
+    lastRenderTs = performance.now();
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, width, height);
 
@@ -94,10 +96,10 @@ export function createSpiralBackdrop({ canvas, catalog, mode = "backdrop", getTr
       startRadius = 770;
       ringSpacing = 64;
       charArc = 24;
-      fontPx = Math.max(8, Math.min(18, 25 * pxPerWorld));
+      fontPx = Math.round(Math.max(8, Math.min(18, 25 * pxPerWorld)));
       dotAlpha = 0.17;
       charMaxAlpha = 0.5;
-      maxRings = 36;
+      maxRings = 22;
     }
 
     const farDistPx = Math.max(
@@ -109,13 +111,21 @@ export function createSpiralBackdrop({ canvas, catalog, mode = "backdrop", getTr
     const farDistUnits = mode === "halo" ? farDistPx / pxPerWorld : farDistPx;
     const endRing = Math.min(maxRings, Math.max(1, Math.ceil((farDistUnits - startRadius) / ringSpacing) + 1));
 
-    ctx.font = `500 ${fontPx.toFixed(1)}px "Geist Mono", ui-monospace, monospace`;
+    ctx.font = `500 ${fontPx}px "Geist Mono", ui-monospace, monospace`;
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
+    ctx.fillStyle = "#f1eee7";
 
     const dotSize = mode === "halo" ? Math.max(1.2, Math.min(2.2, 2.2 * pxPerWorld)) : 1.5;
+    const halfDot = dotSize * 0.5;
     const margin = 24;
+    const maxX = width + margin;
+    const maxY = height + margin;
     const twoPi = Math.PI * 2;
+    const tA = elapsed * 0.36;
+    const tB = elapsed * 0.24;
+    const tC = elapsed * 0.16;
+    let identityTransform = true;
 
     for (let ringIdx = 0; ringIdx < endRing; ringIdx += 1) {
       const rUnits = startRadius + ringIdx * ringSpacing;
@@ -135,38 +145,49 @@ export function createSpiralBackdrop({ canvas, catalog, mode = "backdrop", getTr
       const speed = (dir * (0.018 + (ringIdx % 4) * 0.005)) / (1 + ringIdx * 0.045);
       const angleOffset = elapsed * speed;
       const ringFade = mode === "halo" && ringIdx === 0 ? 0.78 : 1;
+      const ringDotAlpha = dotAlpha * ringFade;
+      const ringCharScale = charMaxAlpha * ringFade;
+      const stepTheta = twoPi / slots;
+      const pA = ringIdx * 0.72 - tA;
+      const pB = -ringIdx * 0.55 + tB;
+      const pC = ringIdx * 1.15 + tC;
 
       for (let s = 0; s < slots; s += 1) {
-        const theta = (s / slots) * twoPi + angleOffset;
-        const gx = cx + Math.cos(theta) * rPx;
-        const gy = cy + Math.sin(theta) * rPx;
-        if (gx < -margin || gx > width + margin || gy < -margin || gy > height + margin) {
+        const theta = s * stepTheta + angleOffset;
+        const cosT = Math.cos(theta);
+        const sinT = Math.sin(theta);
+        const gx = cx + cosT * rPx;
+        const gy = cy + sinT * rPx;
+        if (gx < -margin || gx > maxX || gy < -margin || gy > maxY) {
           continue;
         }
 
-        const ch = ringText[slots - 1 - s];
+        const ch = ringText.charCodeAt(slots - 1 - s);
         const v = (
-          Math.sin(theta * 2 + ringIdx * 0.72 - elapsed * 0.36) * 0.5 +
-          Math.cos(theta * 3 - ringIdx * 0.55 + elapsed * 0.24) * 0.35 +
-          Math.sin(theta * 5 + ringIdx * 1.15 + elapsed * 0.16) * 0.15 +
+          Math.sin(theta * 2 + pA) * 0.5 +
+          Math.cos(theta * 3 + pB) * 0.35 +
+          Math.sin(theta * 5 + pC) * 0.15 +
           1
         ) * 0.5;
 
-        if (ch === " " || v < 0.34) {
-          ctx.fillStyle = `rgba(241, 238, 231, ${(dotAlpha * ringFade).toFixed(3)})`;
-          ctx.fillRect(gx - dotSize * 0.5, gy - dotSize * 0.5, dotSize, dotSize);
+        if (ch === 32 || v < 0.34) {
+          if (!identityTransform) {
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            identityTransform = true;
+          }
+          ctx.globalAlpha = ringDotAlpha;
+          ctx.fillRect(gx - halfDot, gy - halfDot, dotSize, dotSize);
         } else {
           const t = Math.min(1, (v - 0.34) / 0.42);
-          const alpha = t * t * (3 - 2 * t) * charMaxAlpha * ringFade;
-          ctx.save();
-          ctx.translate(gx, gy);
-          ctx.rotate(theta - Math.PI / 2);
-          ctx.fillStyle = `rgba(241, 238, 231, ${alpha.toFixed(3)})`;
-          ctx.fillText(ch, 0, 0);
-          ctx.restore();
+          ctx.globalAlpha = t * t * (3 - 2 * t) * ringCharScale;
+          // rotate(theta - pi/2) + translate(gx, gy) directly without save/restore
+          ctx.setTransform(sinT * dpr, -cosT * dpr, cosT * dpr, sinT * dpr, gx * dpr, gy * dpr);
+          identityTransform = false;
+          ctx.fillText(ringText[slots - 1 - s], 0, 0);
         }
       }
     }
+    ctx.globalAlpha = 1;
   }
 
   function tick(ts) {
@@ -181,7 +202,10 @@ export function createSpiralBackdrop({ canvas, catalog, mode = "backdrop", getTr
       elapsed += dt;
       lastTs = ts;
     }
-    renderFrame();
+    // throttle idle rotation to ~30fps and skip if renderOnce() already painted this frame
+    if (performance.now() - lastRenderTs >= 30) {
+      renderFrame();
+    }
     rafId = requestAnimationFrame(tick);
   }
 

@@ -617,19 +617,26 @@ export function renderGrafoMap({ container, catalog, state, transition = null, o
   let spiral = null;
   let hoveredSlug = null;
 
-  const updateCallout = () => {
+  let lastZoomTier = "overview";
+  const updateCallout = (_viewRect, { animating = false } = {}) => {
     if (spiral) spiral.renderOnce();
-    if (controller) {
+    if (controller && !animating) {
       const p0 = controller.worldToScreen(0, 0);
       const p1 = controller.worldToScreen(1, 0);
       const pxPerWorld = p1.left - p0.left;
-      vpEl.dataset.zoomTier = pxPerWorld >= 0.72 ? "detail" : "overview";
+      const nextTier = pxPerWorld >= 0.72 ? "detail" : "overview";
+      if (nextTier !== lastZoomTier) {
+        lastZoomTier = nextTier;
+        vpEl.dataset.zoomTier = nextTier;
+      }
     }
     const targetSlug = hoveredSlug || selectedSlug;
     if (!controller || !targetSlug) {
-      callout.hidden = true;
-      delete callout.dataset.slug;
-      callout.classList.remove("is-animating");
+      if (!callout.hidden) {
+        callout.hidden = true;
+        delete callout.dataset.slug;
+        callout.classList.remove("is-animating");
+      }
       return;
     }
     const book = catalog.booksBySlug.get(targetSlug);

@@ -331,13 +331,17 @@
   fill: var(--ca-paper);
 }
 
+.map-viewport.is-animating .map-camera {
+  will-change: transform;
+}
+
 .map-camera.is-focus-enter {
-  animation: grafoFocusIn 0.34s var(--ease-out-expo) both;
+  animation: grafoFocusIn 0.24s ease-out both;
 }
 
 @keyframes grafoFocusIn {
   from {
-    opacity: 0.25;
+    opacity: 0.45;
   }
   to {
     opacity: 1;
