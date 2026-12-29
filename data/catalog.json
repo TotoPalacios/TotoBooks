@@ -187,11 +187,10 @@
       "line": "A",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo marca como buen libro, \"tal vez algo desactualizado\", para aprender automatizando.",
+      "personalNote": "Si querés aprender Python haciendo cosas útiles desde el día uno, este es el libro. Terminás armando scripts para renombrar archivos, raspar webs o limpiar planillas sin perder tiempo en teoría abstracta.",
       "synopsis": "Al Sweigart enseña Python mediante la automatización de tareas cotidianas.",
       "tags": [
         "al sweigart",
-        "dagerbooks",
         "fundamentos"
       ]
     },
@@ -207,10 +206,9 @@
       "line": "A",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo llama \"librito hermoso\" y fascinante sobre arquitectura de computadoras, que desmitifica todo desde las compuertas lógicas.",
+      "personalNote": "Arranca con una compuerta lógica NAND y te lleva paso a paso hasta una CPU entera que corre programas. Cuando terminás de leerlo, el hardware deja de ser magia negra y todo te hace click.",
       "synopsis": "Explica cómo funciona una computadora construyéndola paso a paso desde una compuerta NAND hasta una CPU completa.",
       "tags": [
-        "dagerbooks",
         "fundamentos",
         "j. clark scott"
       ]
@@ -227,11 +225,10 @@
       "line": "A",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Es el único recurso que recomienda para ir a fondo con Git.",
+      "personalNote": "Basta de rezar antes de hacer un rebase o copiar comandos a ciegas. Es gratis, clarísimo y te deja manejando branches, merges y reflog con total tranquilidad.",
       "synopsis": "Guía completa de Git de Chacon y Straub, disponible gratis en línea.",
       "tags": [
         "ben straub",
-        "dagerbooks",
         "fundamentos",
         "scott chacon"
       ]
@@ -248,11 +245,10 @@
       "line": "A",
       "combinations": [],
       "from": "automate-the-boring-stuff-with-python",
-      "personalNote": "Lo cita entre los libros piola para aprender C#.",
+      "personalNote": "La referencia que conviene tener siempre a mano si laburás con C# y .NET. Va directo al hueso, sin relleno, y te saca de dudas desde LINQ hasta async/await y manejo de memoria.",
       "synopsis": "Referencia concisa del lenguaje C# y la plataforma .NET.",
       "tags": [
         "ben albahari",
-        "dagerbooks",
         "fundamentos",
         "joseph albahari"
       ]
@@ -269,10 +265,9 @@
       "line": "A",
       "combinations": [],
       "from": "pro-git",
-      "personalNote": "En su README dice que entender las entrañas de Git lo hizo dejar de verlo como un botón de \"guardar partida\".",
+      "personalNote": "Cortito y revelador: te muestra que Git por debajo es básicamente un grafo de blobs, trees y commits. Una vez que ves ese modelo mental, no te trabás nunca más con un merge raro.",
       "synopsis": "Guía de Scott Chacon sobre el funcionamiento interno de Git, publicada por PeepCode.",
       "tags": [
-        "dagerbooks",
         "fundamentos",
         "scott chacon"
       ]
@@ -289,10 +284,9 @@
       "line": "A",
       "combinations": [],
       "from": "automate-the-boring-stuff-with-python",
-      "personalNote": "Lo nombra entre los dos libros famosos de JavaScript que recomienda y es el que dice que le gustó bastante.",
+      "personalNote": "El clásico del rinoceronte para cuando querés entender JavaScript de verdad y no solo zafar con un framework. Ideal para consultar cómo funcionan closures, prototypes y el event loop a fondo.",
       "synopsis": "Guía de referencia de JavaScript de David Flanagan, conocida como el libro del rinoceronte, que recorre el lenguaje y sus APIs en detalle.",
       "tags": [
-        "dagerbooks",
         "david flanagan",
         "fundamentos"
       ],
@@ -310,10 +304,9 @@
       "line": "A",
       "combinations": [],
       "from": "automate-the-boring-stuff-with-python",
-      "personalNote": "Lo recomienda junto al del rinoceronte como el otro libro famoso de JavaScript (\"el de la mariposa\"), pero no cuenta nada más sobre él.",
+      "personalNote": "Un librito filoso y súper entretenido que separa las joyas de JavaScript de sus trampas históricas. Aunque el lenguaje evolucionó, te enseña a pensar con criterio qué features usar y cuáles esquivar.",
       "synopsis": "Libro corto de Douglas Crockford que separa las partes buenas de JavaScript de las problemáticas y propone quedarse con las buenas.",
       "tags": [
-        "dagerbooks",
         "douglas crockford",
         "fundamentos"
       ],
@@ -336,10 +329,9 @@
         "C"
       ],
       "from": "but-how-do-it-know",
-      "personalNote": "Lo considera lindo y muy bien escrito, aunque puede ser denso si no te interesa el detalle de la CLI.",
+      "personalNote": "Si alguna vez te sentaste frente a un switch o un router y te dio vértigo la CLI, este libro te baja todo a tierra. Está lleno de trucos reales de networking que no aparecen en los manuales teóricos.",
       "synopsis": "Guía práctica de redes (Cisco, switching, routing) con foco en cómo trabajar con la CLI de los equipos.",
       "tags": [
-        "dagerbooks",
         "fundamentos",
         "gary a. donahue",
         "sistemas"
@@ -361,11 +353,10 @@
       "line": "A",
       "combinations": [],
       "from": "automate-the-boring-stuff-with-python",
-      "personalNote": "Lo ve en el posteo de alguien que se puso a aprender C desde las bases y lo celebra: «la Biblia» de Ritchie y Kernighan, «qué lindo libro», menudito, sobre una de las herramientas más poderosas de la historia de la programación.",
+      "personalNote": "Escrito por los mismos creadores de C, no le sobra ni una coma. Te enseña punteros, memoria y cómo pensar cerca del metal con una elegancia que muy pocos libros técnicos lograron repetir.",
       "synopsis": "El libro de los creadores de C: un recorrido breve y preciso por el lenguaje, de tipos, punteros y memoria a la biblioteca estándar y la interfaz con UNIX.",
       "tags": [
         "brian w. kernighan",
-        "dagerbooks",
         "dennis m. ritchie",
         "fundamentos"
       ],
@@ -387,10 +378,9 @@
       "line": "A",
       "combinations": [],
       "from": "csharp-in-a-nutshell",
-      "personalNote": "Recomienda los libros y posts de Skeet, aunque aclara que no es tan introductorio.",
+      "personalNote": "Jon Skeet no te explica solo qué hace cada feature de C#, sino por qué existe y cómo evolucionó versión a versión. Te cambia la forma de escribir código prolijo en .NET.",
       "synopsis": "Jon Skeet explora a fondo las características del lenguaje C#.",
       "tags": [
-        "dagerbooks",
         "fundamentos",
         "jon skeet"
       ]
@@ -407,10 +397,9 @@
       "line": "A",
       "combinations": [],
       "from": "csharp-in-a-nutshell",
-      "personalNote": "Le parece muy interesante, gratuito en línea, y planea leerlo/streamear el desafío de CodeCrafters que lo sigue.",
+      "personalNote": "Uno de los mejores libros de programación jamás escritos: armás dos intérpretes completos desde cero, primero en Java y después en C. Te saca el miedo a compilers, parsers y bytecode para siempre.",
       "synopsis": "Libro de Robert Nystrom para construir intérpretes de lenguajes de programación; se puede leer gratis en la web del autor.",
       "tags": [
-        "dagerbooks",
         "fundamentos",
         "robert nystrom"
       ]
@@ -427,11 +416,10 @@
       "line": "A",
       "combinations": [],
       "from": "the-c-programming-language",
-      "personalNote": "\"Muy lindo libro\" que hace digeribles los conceptos de sistemas operativos.",
+      "personalNote": "Un golazo gratuito para entender sistemas operativos sin morirte de embole. Divide todo en virtualización, concurrencia y persistencia, con humor y ejemplos que te hacen entender qué pasa en el kernel.",
       "synopsis": "Libro de texto gratuito sobre sistemas operativos organizado en virtualización, concurrencia y persistencia.",
       "tags": [
         "andrea c. arpaci-dusseau",
-        "dagerbooks",
         "fundamentos",
         "remzi h. arpaci-dusseau"
       ],
@@ -452,10 +440,9 @@
       "line": "B",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Sin vergüenza lo recomienda como muy buen libro de álgebra, junto con el de Baldor.",
+      "personalNote": "Si el álgebra del secundario te quedó oxidada o directamente la odiaste, acá arrancás sin vergüenza ni solemnidad. Va despacio, explica el porqué de cada despeje y te devuelve la confianza.",
       "synopsis": "Introducción accesible al álgebra de nivel secundario, de la serie \"para dummies\".",
       "tags": [
-        "dagerbooks",
         "mary jane sterling",
         "matematicas"
       ],
@@ -475,10 +462,9 @@
         "A"
       ],
       "from": "the-last-question",
-      "personalNote": "Lo recomienda por muy introductorio y amigable, con dibujitos; lo leyó en español.",
+      "personalNote": "Una joyita ochentosa que explica binario, hexadecimal, complemento a dos y operaciones a nivel de bits como si charlaras con un ingeniero. Corto, directo y clave para entender cómo cuenta la máquina.",
       "synopsis": "Introducción a los sistemas de numeración (binario, octal, hexadecimal) y la aritmética binaria para quienes programan microcomputadoras.",
       "tags": [
-        "dagerbooks",
         "fundamentos",
         "matematicas",
         "william barden jr."
@@ -497,11 +483,10 @@
       "line": "B",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Dice que no entiende por qué no lo recomendó antes porque es \"crucial\".",
+      "personalNote": "El viejo y querido Baldor: cero chamuyo y miles de ejercicios para agarrar mano de verdad. Si te sentás a resolverlos en orden, terminás manipulando ecuaciones en piloto automático.",
       "synopsis": "Texto escolar clásico de álgebra elemental, muy usado en Latinoamérica.",
       "tags": [
         "aurelio baldor",
-        "dagerbooks",
         "matematicas"
       ]
     },
@@ -517,10 +502,9 @@
       "line": "B",
       "combinations": [],
       "from": "automate-the-boring-stuff-with-python",
-      "personalNote": "\"Excelente elección\" como primer contacto con algoritmos; tiene videos del autor en YouTube.",
+      "personalNote": "Si el CLRS te intimida por lo pesado, arrancá por acá. Roughgarden explica grafos, programación dinámica y greedy con una claridad increíble, ideal para entrevistas técnicas o para disfrutar algoritmos.",
       "synopsis": "Serie de cuatro libros de Tim Roughgarden con una introducción amigable al análisis de algoritmos.",
       "tags": [
-        "dagerbooks",
         "matematicas",
         "tim roughgarden"
       ]
@@ -537,10 +521,9 @@
       "line": "B",
       "combinations": [],
       "from": "algebra-baldor",
-      "personalNote": "Lo define como un clásico, muy buen libro aunque algo denso, para aprender a razonar con pruebas.",
+      "personalNote": "El puente perfecto entre hacer cuentas mecánicas y pensar como matemático. Te enseña lógica, conjuntos e inducción desde cero para que puedas leer y escribir demostraciones sin quedarte mirando el techo.",
       "synopsis": "Introducción a la demostración matemática: lógica, conjuntos, inducción y técnicas de prueba, de Richard Hammack.",
       "tags": [
-        "dagerbooks",
         "matematicas",
         "richard hammack"
       ]
@@ -557,10 +540,9 @@
       "line": "B",
       "combinations": [],
       "from": "book-of-proof",
-      "personalNote": "Lo cita en su video sobre el binario como la justificación teórica de que el pensamiento se pueda representar con ceros y unos.",
+      "personalNote": "Acá nació la lógica booleana antes de que existieran las computadoras. Es fascinante ver cómo Boole convirtió el razonamiento en álgebra pura, poniendo los cimientos de todo el código que escribís hoy.",
       "synopsis": "Boole formaliza el razonamiento lógico como un álgebra de valores verdadero y falso, base de la lógica booleana.",
       "tags": [
-        "dagerbooks",
         "george boole",
         "matematicas"
       ],
@@ -582,12 +564,11 @@
       "line": "B",
       "combinations": [],
       "from": "algorithms-illuminated",
-      "personalNote": "Lo recomienda solo si te llevás bien con la matemática; en video advierte que \"de introducción tiene solo el nombre\" para un principiante.",
+      "personalNote": "El famoso CLRS: denso, riguroso y completo como ninguno. No hace falta leerlo de punta a punta de un tirón, pero tenerlo como biblia de estructuras de datos y complejidad te sube la vara al toque.",
       "synopsis": "El \"CLRS\": texto de referencia, exhaustivo y riguroso, sobre algoritmos y estructuras de datos.",
       "tags": [
         "charles e. leiserson",
         "clifford stein",
-        "dagerbooks",
         "matematicas",
         "ronald l. rivest",
         "thomas h. cormen"
@@ -605,10 +586,9 @@
       "line": "B",
       "combinations": [],
       "from": "book-of-proof",
-      "personalNote": "Lo cita como el paper clásico que su predictor del Mundial sigue en espíritu; dice que no lo entiende del todo.",
+      "personalNote": "Un paper clásico que agarra la distribución de Poisson para predecir goles en fútbol y arregla sus puntos flojos, sobre todo en los empates bajos. Lectura obligada si te copa modelar deportes con datos.",
       "synopsis": "Paper de Dixon y Coles que mejora el modelo de Poisson para predecir resultados de fútbol.",
       "tags": [
-        "dagerbooks",
         "mark j. dixon",
         "matematicas",
         "stuart g. coles"
@@ -630,10 +610,9 @@
       "line": "B",
       "combinations": [],
       "from": "introduction-to-algorithms",
-      "personalNote": "Dice que llena el hueco de matemática específica para computer science; recomienda los artículos de un blog que explican sus razonamientos.",
+      "personalNote": "Knuth y compañía juntaron la matemática discreta y continua que de verdad sirve en computación, con notas al margen llenas de humor. Es exigente, pero si le ponés garra te afila la cabeza como pocos.",
       "synopsis": "Matemática para ciencias de la computación: sumatorias, recurrencias, funciones generatrices y combinatoria, de Graham, Knuth y Patashnik.",
       "tags": [
-        "dagerbooks",
         "donald e. knuth",
         "matematicas",
         "oren patashnik",
@@ -658,10 +637,9 @@
         "A"
       ],
       "from": "the-last-question",
-      "personalNote": "Lo recomienda \"solamente\" por ser el libro más cute, aunque admite que no recuerda qué le enseñó.",
+      "personalNote": "Si todavía no terminás de cazar qué hace un hash, un bloque o el consenso, este libro te lo dibuja literal. En una tarde te llevás un mapa mental limpio de blockchain sin tanto humo cripto.",
       "synopsis": "Introducción ilustrada a los conceptos de blockchain, con dibujos para principiantes.",
       "tags": [
-        "dagerbooks",
         "fundamentos",
         "li jiyue",
         "liu jie",
@@ -682,10 +660,9 @@
       "line": "C",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "\"Buen libro\": Gleick tiene dos libros que le gustan; en su README lo llama obra maestra.",
+      "personalNote": "Un viaje atrapante por la historia de la información, desde los tambores africanos y el telégrafo hasta Shannon y la genética. Gleick escribe tan bien que parece una novela y te deja pensando semanas.",
       "synopsis": "James Gleick recorre la historia de la información desde los tambores africanos hasta la era digital.",
       "tags": [
-        "dagerbooks",
         "james gleick",
         "sistemas"
       ],
@@ -703,10 +680,9 @@
       "line": "C",
       "combinations": [],
       "from": "blockchain-illustrated-guidebook",
-      "personalNote": "Lo explica como base del sistema de intercambio descentralizado, sin recomendarlo explícitamente.",
+      "personalNote": "Nueve páginas que cambiaron las finanzas y la computación distribuida para siempre. Vale la pena leer la fuente original para ver lo elegante y concisa que es la solución al doble gasto.",
       "synopsis": "Paper de Satoshi Nakamoto que describe un sistema de dinero electrónico descentralizado basado en prueba de trabajo.",
       "tags": [
-        "dagerbooks",
         "satoshi nakamoto",
         "sistemas"
       ]
@@ -725,11 +701,10 @@
         "D"
       ],
       "from": "blockchain-illustrated-guidebook",
-      "personalNote": "Lo recomienda por ser hands-on y explicar bien varios protocolos.",
+      "personalNote": "Para pasar de la teoría a tirar código de verdad: smart contracts, testing, seguridad y arquitectura de dApps. Muy útil si querés ensuciarte las manos viendo cómo se arma un proyecto de punta a punta.",
       "synopsis": "Guía práctica de Elad Elrom para desarrollar, probar y asegurar proyectos blockchain.",
       "tags": [
         "arquitectura",
-        "dagerbooks",
         "elad elrom",
         "sistemas"
       ],
@@ -750,11 +725,10 @@
       "line": "C",
       "combinations": [],
       "from": "the-information",
-      "personalNote": "Lo llama libro aunque es un curso; recomienda leerlo/escucharlo tomando notas porque es denso pero muy bueno.",
+      "personalNote": "Schumacher tiene un don para explicar temas bravos sin perder rigor. Arrancás viendo bits y entropía y terminás entendiendo compresión, corrección de errores e información cuántica sin darte cuenta.",
       "synopsis": "Curso de The Great Courses (24 clases) en el que Schumacher recorre la teoría de la información, desde la codificación y la entropía hasta la información cuántica.",
       "tags": [
         "benjamin schumacher",
-        "dagerbooks",
         "sistemas"
       ]
     },
@@ -770,10 +744,9 @@
       "line": "C",
       "combinations": [],
       "from": "the-information",
-      "personalNote": "Lo explica (el gen como centro de la evolución y origen del meme) como base del libro de Kaiser que se discute en el video.",
+      "personalNote": "Te da vuelta la forma de mirar la evolución al poner el foco en los genes y no en los individuos. Además de ser una maravilla de divulgación, acá es donde Dawkins inventa la palabra 'meme'.",
       "synopsis": "Richard Dawkins presenta la evolución desde el punto de vista del gen y acuña el concepto de meme.",
       "tags": [
-        "dagerbooks",
         "richard dawkins",
         "sistemas"
       ],
@@ -793,11 +766,10 @@
         "B"
       ],
       "from": "the-science-of-information",
-      "personalNote": "Lo lista en su README como lectura densa pero fundacional; en un stream lo cita al relacionar a Hayek con la información.",
+      "personalNote": "El paper fundacional de Claude Shannon donde nacieron el bit, la entropía y la capacidad de canal. Leerlo hoy sorprende porque cada párrafo sigue explicando cómo funciona internet por debajo.",
       "synopsis": "Artículo de Claude Shannon que fundó la teoría de la información al introducir el bit y la capacidad de canal.",
       "tags": [
         "claude e. shannon",
-        "dagerbooks",
         "matematicas",
         "sistemas"
       ],
@@ -818,10 +790,9 @@
       "line": "C",
       "combinations": [],
       "from": "the-science-of-information",
-      "personalNote": "Lo considera muy importante y lamenta que lo conoció en filosofía y no en la carrera de sistemas, donde se ignora la TGS.",
+      "personalNote": "Un clásico para entrenarte en ver relaciones, feedback loops y propiedades emergentes en vez de piezas sueltas. Sirve tanto si diseñás software complejo como si querés entender economía o biología.",
       "synopsis": "Obra fundacional del enfoque sistémico, donde Bertalanffy propone principios generales aplicables a sistemas biológicos, sociales y técnicos.",
       "tags": [
-        "dagerbooks",
         "ludwig von bertalanffy",
         "sistemas"
       ],
@@ -839,12 +810,11 @@
       "line": "D",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Dice que lo consiguió en refactoring.guru y \"no puede dejar de recomendarlo\".",
+      "personalNote": "La versión libro de refactoring.guru, con diagramas súper claros y ejemplos que no dan sueño. Ideal para aprender los patrones de diseño clásicos y saber cuándo aplicarlos sin sobrecomplicar tu código.",
       "synopsis": "Libro de Alexander Shvets (refactoring.guru) que explica patrones de diseño y principios de refactoring.",
       "tags": [
         "alexander shvets",
-        "arquitectura",
-        "dagerbooks"
+        "arquitectura"
       ]
     },
     {
@@ -859,11 +829,10 @@
       "line": "D",
       "combinations": [],
       "from": "dive-into-design-patterns",
-      "personalNote": "Es su libro favorito de arquitectura por ser un overview muy concreto, completo y bien escrito.",
+      "personalNote": "Te enseña a pensar como arquitecto de software: todo son trade-offs y casi nunca hay una bala de plata. Baja a tierra estilos, métricas y decisiones difíciles que te cruzás en cualquier equipo real.",
       "synopsis": "Panorama de la arquitectura de software: estilos, características y decisiones, escrito por Richards y Ford con enfoque de ingeniería.",
       "tags": [
         "arquitectura",
-        "dagerbooks",
         "mark richards",
         "neal ford"
       ]
@@ -880,11 +849,10 @@
       "line": "D",
       "combinations": [],
       "from": "dive-into-design-patterns",
-      "personalNote": "Más amigable que GoF; recomienda la colección Head First en su conjunto, aunque duda del argumento neurocientífico de la serie.",
+      "personalNote": "Parece un libro raro por lo visual y chistoso, pero los conceptos se te graban a fuego. Te hace entender composición sobre herencia y los patrones más usados sin sentir que leés un manual de 1995.",
       "synopsis": "Introducción visual y amigable a los patrones de diseño, de la serie Head First.",
       "tags": [
         "arquitectura",
-        "dagerbooks",
         "elisabeth robson",
         "eric freeman"
       ]
@@ -901,11 +869,10 @@
       "line": "D",
       "combinations": [],
       "from": "fundamentals-of-software-architecture",
-      "personalNote": "La señala como fuente canónica de REST y sugiere leerla en lugar de videos; explica conceptos del capítulo 5.",
+      "personalNote": "Todo el mundo dice que hace APIs REST, pero casi nadie leyó la tesis donde Fielding definió qué es realmente. Pegarle una leída te ordena las ideas sobre HTTP, caché y por qué la web escala tan bien.",
       "synopsis": "Tesis doctoral de Fielding que define el estilo arquitectónico REST como base de la web.",
       "tags": [
         "arquitectura",
-        "dagerbooks",
         "roy t. fielding"
       ]
     },
@@ -921,11 +888,10 @@
       "line": "D",
       "combinations": [],
       "from": "fundamentals-of-software-architecture",
-      "personalNote": "Lo recomienda como introducción a los problemas de arquitectura distribuida, con buenas explicaciones de contenedores.",
+      "personalNote": "Sam Newman cuenta sin filtro lo bueno y los dolores de cabeza de partir un monolito en microservicios. Te ahorra errores carísimos en deploys, contratos entre servicios y manejo de datos distribuidos.",
       "synopsis": "Guía de Sam Newman para diseñar, desplegar y operar sistemas basados en microservicios.",
       "tags": [
         "arquitectura",
-        "dagerbooks",
         "sam newman"
       ]
     },
@@ -941,11 +907,10 @@
       "line": "D",
       "combinations": [],
       "from": "head-first-design-patterns",
-      "personalNote": "Lo menciona como el libro de GoF, sin más comentarios, dentro de su bloque de OOP.",
+      "personalNote": "El libro que le puso nombre común a soluciones que hoy usamos todos los días en OOP. Puede sentirse un poco seco, pero conocer este vocabulario te hace comunicar decisiones de diseño en dos palabras.",
       "synopsis": "El libro de la \"Banda de los Cuatro\" que cataloga 23 patrones de diseño orientado a objetos.",
       "tags": [
         "arquitectura",
-        "dagerbooks",
         "erich gamma",
         "john vlissides",
         "ralph johnson",
@@ -967,11 +932,10 @@
         "C"
       ],
       "from": "fundamentals-of-software-architecture",
-      "personalNote": "Figura en sus notas como recomendación de arquitectura, pero no se encontró mención en las transcripciones revisadas.",
+      "personalNote": "La biblia moderna de sistemas distribuidos y bases de datos. Kleppmann explica replicación, particionado, transacciones y consenso con tanta claridad que te cambia el nivel como ingeniero backend.",
       "synopsis": "Guía de Kleppmann sobre los principios de sistemas de datos: almacenamiento, replicación, particionado y procesamiento.",
       "tags": [
         "arquitectura",
-        "dagerbooks",
         "martin kleppmann",
         "sistemas"
       ]
@@ -988,11 +952,10 @@
       "line": "D",
       "combinations": [],
       "from": "building-microservices",
-      "personalNote": "Lo recomienda \"de yapa\" al hablar de microservicios y Bounded Context (que atribuyó a Fowler).",
+      "personalNote": "El famoso libro azul: denso al principio, pero oro puro cuando laburás en sistemas con reglas de negocio complejas. Te enseña a alinear el código con el negocio usando lenguaje ubicuo y bounded contexts.",
       "synopsis": "Eric Evans introduce el diseño guiado por el dominio: lenguaje ubicuo, bounded contexts y modelado estratégico.",
       "tags": [
         "arquitectura",
-        "dagerbooks",
         "eric evans"
       ]
     },
@@ -1013,7 +976,7 @@
         "G"
       ],
       "from": "the-last-question",
-      "personalNote": "Lectura directa y concisa para distinguir la gestión orientada a ganancias de la gestión burocrática por reglas, sin quedarse solo en quejas contra el trámite.",
+      "personalNote": "Mises compara en pocas páginas cómo funciona una empresa que responde a pérdidas y ganancias frente a una oficina estatal atada a presupuestos. Cuando lo terminás, entendés el origen de mil trámites absurdos.",
       "synopsis": "Escrito en 1944, Ludwig von Mises contrasta dos métodos de administración: el de la empresa privada guiada por pérdidas y ganancias, y el de la oficina pública regida por presupuestos y normas.",
       "takeaways": [
         "Explica por qué la burocracia no nace solo de personas ineficientes, sino de la ausencia de cálculo de precios.",
@@ -1040,10 +1003,9 @@
       "line": "E",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Cita el argumento del vidrio roto de Bastiat contra la redistribución, que también aparece en Hazlitt.",
+      "personalNote": "Un ensayo cortísimo y brillante que te entrena el ojo económico con la famosa falacia de la ventana rota. Después de leerlo, no volvés a escuchar un anuncio económico sin preguntarte qué costo oculto tiene.",
       "synopsis": "Ensayo de Bastiat sobre los efectos económicos visibles y los invisibles de una política, con el ejemplo de la ventana rota.",
       "tags": [
-        "dagerbooks",
         "economia",
         "frédéric bastiat"
       ],
@@ -1061,10 +1023,9 @@
       "line": "E",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo llama \"hermoso libro tan iluminador\" y remite al capítulo de los fabricantes de velas.",
+      "personalNote": "Bastiat desarma los argumentos proteccionistas con una ironía quirúrgica que te saca carcajadas. La petición de los fabricantes de velas contra el sol sigue siendo un golpe maestro casi dos siglos después.",
       "synopsis": "Colección de ensayos de Bastiat que refutan falacias proteccionistas, incluida la famosa Petición de los fabricantes de velas.",
       "tags": [
-        "dagerbooks",
         "economia",
         "frédéric bastiat"
       ],
@@ -1082,10 +1043,9 @@
       "line": "E",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo recomienda como lectura básica de economía y lo cita seguido, sobre todo la idea de la ventana rota; en un video anterior había dicho que le gusta aunque \"no tanto\".",
+      "personalNote": "Si tuvieras que leer un solo libro introductorio de economía, empezá por este. Hazlitt aplica la idea de mirar los efectos a largo plazo a salarios, impuestos y subsidios con un lenguaje súper llano.",
       "synopsis": "Introducción divulgativa a la economía de libre mercado.",
       "tags": [
-        "dagerbooks",
         "economia",
         "henry hazlitt"
       ]
@@ -1107,7 +1067,7 @@
         "G"
       ],
       "from": "the-last-question",
-      "personalNote": "Pendiente para leer un caso real de desarrollo económico y construcción de Estado contado en primera persona por quien lideró la transformación de Singapur.",
+      "personalNote": "Las memorias de Lee Kuan Yew contando cómo transformó a Singapur de un puerto pobre en una potencia global en una generación. Pragmatismo puro, anécdotas picantes y lecciones brutales sobre gestión pública.",
       "synopsis": "Memorias de Lee Kuan Yew sobre el período 1965-2000, detallando las decisiones de política económica, seguridad, vivienda, educación, meritocracia y comercio exterior que llevaron a Singapur de isla vulnerable a potencia financiera.",
       "takeaways": [
         "Estudio concreto sobre ejecución institucional y pragmatismo económico.",
@@ -1137,7 +1097,7 @@
         "C"
       ],
       "from": "the-last-question",
-      "personalNote": "Ensayo breve clásico sobre orden espontáneo y coordinación sin planificación central a partir de cómo se fabrica un simple lápiz.",
+      "personalNote": "Un ensayo de diez minutos narrado por un lápiz que te vuela la cabeza: nadie en el planeta sabe fabricar uno solo de principio a fin. La mejor explicación jamás escrita sobre coordinación y precios.",
       "synopsis": "Escrito en primera persona desde la voz de un lápiz de grafito, Leonard E. Read muestra cómo miles de personas en todo el mundo cooperan a través del sistema de precios sin que nadie sepa fabricar el objeto completo por sí solo.",
       "tags": [
         "leonard read",
@@ -1163,7 +1123,7 @@
         "J"
       ],
       "from": "burocracia",
-      "personalNote": "Síntesis clara de los principios de la Escuela Austríaca comparados punto por punto con el enfoque neoclásico.",
+      "personalNote": "Un resumen compacto y muy ordenado para entrarle a la Escuela Austriaca sin perderte entre tomos gigantes. Pone el foco en la creatividad empresarial y en el mercado como proceso dinámico de descubrimiento.",
       "synopsis": "Jesús Huerta de Soto resume la historia, la metodología y las ideas centrales de la tradición austríaca, poniendo el foco en la función empresarial y el proceso dinámico de mercado.",
       "tags": [
         "huerta de soto",
@@ -1190,7 +1150,7 @@
         "G"
       ],
       "from": "the-last-question",
-      "personalNote": "Punto de partida de esta biblioteca. Base clásica para entender la división del trabajo, el intercambio y por qué el origen de la riqueza depende de instituciones y mercados.",
+      "personalNote": "El puntapié inicial de la economía moderna: división del trabajo, precios, comercio y el famoso ejemplo de la fábrica de alfileres. Aunque es largo, sorprende lo actual y observador que era Adam Smith.",
       "synopsis": "Obra fundacional de la economía moderna en la que Adam Smith analiza la especialización productiva, la formación de precios, el comercio, el rol del capital y los límites de la intervención estatal.",
       "takeaways": [
         "La división del trabajo multiplica la productividad y se coordina mediante precios e intercambio.",
@@ -1219,10 +1179,9 @@
         "G"
       ],
       "from": "the-last-question",
-      "personalNote": "Lo recomienda mucho cuando en un debate sale si la moneda nace con el Estado: «muy lindo libro sobre la historia del dinero», lleno de ejemplos, y con una de las explicaciones más claras de cómo los bancos crean dinero.",
+      "personalNote": "Galbraith cuenta la historia de la plata, los bancos y las burbujas con una pluma irónica y divertidísima. Te ayuda a ver que casi todas las crisis financieras repiten los mismos vicios con distinto disfraz.",
       "synopsis": "Historia del dinero contada por Galbraith para el lector general: de las primeras monedas y los bancos a la inflación y las crisis del siglo XX.",
       "tags": [
-        "dagerbooks",
         "economia",
         "historia",
         "john kenneth galbraith"
@@ -1245,10 +1204,9 @@
       "line": "E",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo recomienda para quien quiere una noción básica de economía (\"leete Mankiw\"); antes había citado de memoria su ejemplo de bienes públicos.",
+      "personalNote": "El manual universitario por excelencia si querés una base sólida y prolija de micro y macroeconomía. Explica oferta, demanda, elasticidad e inflación con ejemplos cotidianos que se entienden al toque.",
       "synopsis": "Manual universitario de introducción a la economía, con micro y macroeconomía.",
       "tags": [
-        "dagerbooks",
         "economia",
         "n. gregory mankiw"
       ],
@@ -1266,10 +1224,9 @@
       "line": "E",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Dice que suscribe la idea, pero no manda a leerlo.",
+      "personalNote": "Un artículo corto y picante que armó debate durante décadas sobre el rol de las empresas. Aunque no coincidas del todo con Friedman, te obliga a afilar tus argumentos sobre incentivos y responsabilidad.",
       "synopsis": "Artículo de Friedman en The New York Times Magazine.",
       "tags": [
-        "dagerbooks",
         "economia",
         "milton friedman"
       ],
@@ -1291,7 +1248,7 @@
         "G"
       ],
       "from": "burocracia",
-      "personalNote": "Introducción directa de Rothbard al origen del dinero, el patrón oro, la banca central y la inflación.",
+      "personalNote": "Cortito y al pie: Rothbard explica cómo nace el dinero de forma natural y qué pasa cuando el Estado monopoliza la emisión y suelta el respaldo. Viviendo en Argentina, cada capítulo te pega de cerca.",
       "synopsis": "Explica cómo surge el dinero de manera espontánea en el mercado y cómo la monopolización estatal de la moneda y el abandono del respaldo metálico transformaron el sistema monetario moderno.",
       "tags": [
         "rothbard",
@@ -1313,10 +1270,9 @@
       "line": "E",
       "combinations": [],
       "from": "mankiw-principles-of-economics",
-      "personalNote": "Explica la ley de Malthus (1798) y después la califica de suposición.",
+      "personalNote": "El clásico donde Malthus planteó que la población crece más rápido que los recursos. Aunque la tecnología le pateó el tablero, leerlo te sirve para entender de dónde salen tantos debates modernos sobre escasez.",
       "synopsis": "Malthus sostiene que la población crece más rápido que los alimentos, con consecuencias de miseria y escasez.",
       "tags": [
-        "dagerbooks",
         "economia",
         "thomas robert malthus"
       ],
@@ -1334,10 +1290,9 @@
       "line": "E",
       "combinations": [],
       "from": "mankiw-principles-of-economics",
-      "personalNote": "Mirando el mapa en stream dice que le encantó; antes lo había nombrado al leer un artículo sobre el efecto cobra.",
+      "personalNote": "Lleno de casos reales e hilarantes donde una medida bienintencionada termina empeorando justo el problema que quería resolver. Te deja grabada a fuego la importancia de pensar bien los incentivos.",
       "synopsis": "Horst Siebert muestra con ejemplos cómo las políticas económicas pueden producir el efecto contrario al buscado.",
       "tags": [
-        "dagerbooks",
         "economia",
         "horst siebert"
       ],
@@ -1359,7 +1314,7 @@
         "G"
       ],
       "from": "economics-in-one-lesson",
-      "personalNote": "Recorrido histórico de cuatro mil años mostrando qué pasó cada vez que los gobiernos intentaron frenar la inflación fijando precios.",
+      "personalNote": "Cuatro mil años de gobiernos intentando frenar la inflación por decreto, desde Babilonia hasta el siglo XX, y el resultado siempre igual: desabastecimiento y mercado negro. Imposible leerlo sin pensar en casa.",
       "synopsis": "Desde Babilonia y el Edicto de Diocleciano hasta la Revolución Francesa y el siglo XX, los autores documentan el patrón repetido de escasez, mercados negros y distorsiones tras los controles de precios y salarios.",
       "tags": [
         "schuettinger",
@@ -1381,10 +1336,9 @@
       "line": "E",
       "combinations": [],
       "from": "economics-in-one-lesson",
-      "personalNote": "Le dice a su interlocutor que lo lea y lo cita seguido junto a Capitalismo y libertad, al que considera un libro algo más duro.",
+      "personalNote": "Los Friedman bajan la defensa de la libertad económica a casos concretos de educación, inflación y comercio. Se lee rápido, es súper claro y te da herramientas para debatir políticas públicas sin repetir slogans.",
       "synopsis": "Defensa del libre mercado y de la libertad económica basada en la serie televisiva.",
       "tags": [
-        "dagerbooks",
         "economia",
         "milton friedman",
         "rose friedman"
@@ -1404,7 +1358,7 @@
       "line": "E",
       "combinations": [],
       "from": "what-has-government-done-to-our-money",
-      "personalNote": "Análisis austríaco que desarma el miedo automático a la caída de precios y distingue entre deflación de crecimiento y contracción crediticia.",
+      "personalNote": "Un libro provocador que desafía el pánico automático a la caída de precios. Bagus distingue la deflación sana por productividad de la contractiva y te hace repensar por qué todos dan por buena la inflación.",
       "synopsis": "Philipp Bagus clasifica los distintos tipos de deflación, analiza sus efectos sobre el ahorro, la productividad y los salarios, y cuestiona el consenso macroeconómico a favor de la inflación permanente.",
       "tags": [
         "philipp bagus",
@@ -1428,7 +1382,7 @@
       "line": "E",
       "combinations": [],
       "from": "burocracia",
-      "personalNote": "En la lista para leer como paso intermedio antes de encarar Human Action. Recoge las seis conferencias que Mises dio en Buenos Aires en 1959.",
+      "personalNote": "Seis charlas que Mises dio en Buenos Aires en 1959 y que sorprenden por lo vigentes que siguen acá. En un par de tardes recorrés capitalismo, intervencionismo e inflación explicados sin vueltas académicas.",
       "synopsis": "También publicado como Economic Policy: Thoughts for Today and Tomorrow, resume en seis charlas accesibles los temas centrales de Mises: capitalismo, socialismo, intervencionismo, inflación, inversión extranjera y política.",
       "takeaways": [
         "Tono claro y divulgativo pensado para un público general.",
@@ -1455,10 +1409,9 @@
       "line": "E",
       "combinations": [],
       "from": "economics-in-one-lesson",
-      "personalNote": "La pregunta viene del entrevistador; Dager solo asiente.",
+      "personalNote": "Un ensayo ácido donde Mises analiza por qué tanta gente detesta el sistema que mejoró su nivel de vida. Te guste o te irrite su tono, plantea preguntas incómodas sobre envidia, estatus e incentivos.",
       "synopsis": "Mises explica el resentimiento hacia el capitalismo.",
       "tags": [
-        "dagerbooks",
         "economia",
         "ludwig von mises"
       ],
@@ -1481,7 +1434,7 @@
         "G"
       ],
       "from": "the-use-of-knowledge-in-society",
-      "personalNote": "Última gran obra de Hayek sobre evolución cultural, orden extenso y los límites del constructivismo racionalista.",
+      "personalNote": "El cierre intelectual de Hayek: explica por qué el orden social y el mercado nacen por evolución y no por diseño central. Una lectura clave para entender los límites de la ingeniería social desde arriba.",
       "synopsis": "Hayek argumenta que la civilización y la prosperidad moderna surgen de normas morales y mercados evolucionados, no de un diseño central, y que pretender rediseñarlos desde arriba lleva al error socialista.",
       "tags": [
         "hayek",
@@ -1505,10 +1458,9 @@
         "G"
       ],
       "from": "economics-in-one-lesson",
-      "personalNote": "Aparece entre las lecturas sugeridas de un test político; lo nombra y no recuerda si lo leyó.",
+      "personalNote": "Un clásico político-económico que advierte cómo el control centralizado de la economía termina erosionando también las libertades individuales. Escrito en 1944, sigue siendo un disparador tremendo.",
       "synopsis": "Hayek advierte que la planificación económica centralizada lleva, paso a paso, a la pérdida de las libertades políticas.",
       "tags": [
-        "dagerbooks",
         "economia",
         "friedrich a. hayek"
       ],
@@ -1528,10 +1480,9 @@
         "C"
       ],
       "from": "economic-sophisms",
-      "personalNote": "Lo comenta en un stream y lo recomienda \"intensamente\" a quien quiera entender el problema del conocimiento en la economía.",
+      "personalNote": "Quizás el mejor ensayo corto de economía del siglo XX. Hayek muestra que el conocimiento está repartido entre millones de cabezas y que el sistema de precios es la única red capaz de coordinarlo.",
       "synopsis": "Ensayo de Hayek (American Economic Review, 1945) que sostiene que el conocimiento está disperso y que los precios lo coordinan mejor que la planificación central.",
       "tags": [
-        "dagerbooks",
         "economia",
         "friedrich a. hayek",
         "sistemas"
@@ -1556,7 +1507,7 @@
         "kind": "short",
         "note": "Pide base de matemática financiera: tasas, duración, convexidad y valuación de renta fija."
       },
-      "personalNote": "En la lista para profundizar la parte práctica de renta fija y cálculo de bonos, con foco en herramientas aplicables al mercado argentino.",
+      "personalNote": "Si querés pasar de mirar tickers a valuar renta fija en serio, este libro de Dumrauf es oro. Mete mano en cash flow, yield, duration y convexity, además de cubrir las particularidades de los bonos argentinos.",
       "synopsis": "Manual técnico sobre valuación y análisis de renta fija: flujos de fondos, rendimiento al vencimiento, curva de tasas, duración, convexidad y particularidades de bonos reales y argentinos.",
       "takeaways": [
         "Baja la matemática financiera a decisiones concretas de valuación y riesgo de tasa.",
@@ -1586,10 +1537,9 @@
         "G"
       ],
       "from": "free-to-choose",
-      "personalNote": "Lo llama probablemente su libro favorito de Milton Friedman y lo recomienda encarecidamente; lo cita seguido, en particular el prólogo.",
+      "personalNote": "Friedman conecta libertad económica con libertad política y tira propuestas concretas sobre moneda, educación e impuestos que marcaron época. Directo, provocador y clave para entender el debate liberal.",
       "synopsis": "Friedman defiende el capitalismo competitivo como condición de la libertad política.",
       "tags": [
-        "dagerbooks",
         "economia",
         "milton friedman"
       ]
@@ -1610,7 +1560,7 @@
         "B"
       ],
       "from": "capitalism-and-freedom",
-      "personalNote": "Curso clásico de microeconomía de la Escuela de Chicago basado en las clases de posgrado de Gary Becker.",
+      "personalNote": "Gary Becker agarra la teoría de precios y la lleva al comportamiento cotidiano: cómo asignás tu tiempo, invertís en capital humano o elegís laburo. Exigente en lo técnico, pero te amplía muchísimo la mirada.",
       "synopsis": "Recorre la teoría de precios, la asignación del tiempo, el capital humano, la oferta de trabajo y la organización industrial aplicando el análisis económico riguroso al comportamiento humano.",
       "tags": [
         "gary becker",
@@ -1632,10 +1582,9 @@
       "line": "E",
       "combinations": [],
       "from": "kobra-effekt",
-      "personalNote": "Lo cita como el libro donde Mises describe cómo un poquito de Estado obliga a más Estado.",
+      "personalNote": "Es cortito y demoledor: entendés en dos patadas por qué cada parche estatal rompe otra cosa y termina justificando el parche siguiente. En Argentina lo leés y te da escalofríos de lo actual que suena.",
       "synopsis": "Mises explica cómo cada intervención estatal en el mercado genera distorsiones que llevan a pedir más intervención.",
       "tags": [
-        "dagerbooks",
         "economia",
         "ludwig von mises"
       ],
@@ -1656,7 +1605,7 @@
         "F"
       ],
       "from": "la-escuela-austriaca-mercado-y-creatividad-empresarial",
-      "personalNote": "Trabajo central de Huerta de Soto elogiado por reemplazar la eficiencia estática paretiana por una eficiencia dinámica ligada directamente a la ética y la creatividad empresarial.",
+      "personalNote": "Te saca el chip de la economía como una foto fija de curvas en equilibrio. Cuando entendés que la eficiencia real pasa por descubrir cosas nuevas y coordinar gente, cambia cómo mirás el mercado.",
       "synopsis": "Huerta de Soto repasa el origen mecánico del criterio de eficiencia estática y propone la eficiencia dinámica basada en la función empresarial, la coordinación social y los principios éticos que la hacen posible.",
       "takeaways": [
         "Vincula de forma explícita ciencia económica, teoría institucional y ética.",
@@ -1685,7 +1634,7 @@
       "line": "E",
       "combinations": [],
       "from": "la-escuela-austriaca-mercado-y-creatividad-empresarial",
-      "personalNote": "Capítulo clave de Man, Economy, and State donde Rothbard critica la teoría neoclásica de la competencia perfecta y redefine el monopolio.",
+      "personalNote": "Un capítulo que vale por un libro entero sobre competencia. Desarma el mito del monopolio malvado y te deja pensando dónde termina una empresa eficiente y dónde arranca el privilegio estatal.",
       "synopsis": "Analiza cárteles, fusiones, precios de monopolio y privilegios estatales, sosteniendo que en un mercado libre sin barreras legales no existe un criterio objetivo de precio monopólico distinto del privilegio coercitivo.",
       "tags": [
         "rothbard",
@@ -1710,7 +1659,7 @@
         "F"
       ],
       "from": "the-fatal-conceit",
-      "personalNote": "Tratado centrado en el debate del cálculo económico y por qué la coacción estatal bloquea la creación de información empresarial.",
+      "personalNote": "El argumento más afilado contra la planificación central, explicado sin vueltas. Te muestra por qué nadie puede reemplazar con planillas la información dispersa que solo aparece cuando alguien arriesga.",
       "synopsis": "Huerta de Soto reconstruye la polémica histórica entre Mises, Hayek y los teóricos del socialismo de mercado, formulando una teoría general sobre el conocimiento tácito y la coordinación empresarial.",
       "tags": [
         "huerta de soto",
@@ -1732,10 +1681,9 @@
       "line": "E",
       "combinations": [],
       "from": "mankiw-principles-of-economics",
-      "personalNote": "Lo leyó de adolescente y entendió muy poco.",
+      "personalNote": "No hace falta ser keynesiano para leerlo, al contrario: acá nació la macro moderna y la mitad de las políticas que todavía se discuten hoy. Hay que conocerlo de primera mano para opinar en serio.",
       "synopsis": "Obra central de Keynes que fundó la macroeconomía keynesiana.",
       "tags": [
-        "dagerbooks",
         "economia",
         "john maynard keynes"
       ]
@@ -1756,7 +1704,7 @@
         "G"
       ],
       "from": "what-has-government-done-to-our-money",
-      "personalNote": "Desarrollo en profundidad de la banca de reserva fraccionaria, la creación de dinero bancario y la historia de los bancos centrales.",
+      "personalNote": "Si siempre te hizo ruido cómo los bancos multiplican plata de la nada, Rothbard te lo baja con asientos contables claros. Salís mirando tu caja de ahorro y la reserva fraccionaria con otros ojos.",
       "synopsis": "Rothbard desarma contablemente cómo los bancos crean depósitos y crédito, analiza los ciclos de auge y caída resultantes y repasa el origen de la Reserva Federal.",
       "tags": [
         "rothbard",
@@ -1786,7 +1734,7 @@
         "kind": "short",
         "note": "Clásico fundacional de la microeconomía moderna; ayuda tener nociones de cálculo y equilibrio general."
       },
-      "personalNote": "Manual clásico de microeconomía y equilibrio general anterior a los libros de texto modernos, clave para entender la teoría del valor y la demanda.",
+      "personalNote": "Hicks armó las herramientas que todavía se usan en micro y equilibrio general, pero sin perder de vista el tiempo y las expectativas. Es denso, sí, pero cuando te hace clic entendés de dónde salió todo.",
       "synopsis": "John Hicks reformula la teoría ordinal del consumidor, los efectos ingreso y sustitución, y el equilibrio general dinámico, sentando las bases de gran parte de la microeconomía del siglo XX.",
       "takeaways": [
         "Define herramientas estándar como curvas de indiferencia y descomposición de Hicks.",
@@ -1820,7 +1768,7 @@
         "kind": "short",
         "note": "Manual de posgrado de acceso abierto; requiere comodidad con cálculo dinámico y modelos macro."
       },
-      "personalNote": "Manual moderno de macroeconomía avanzada que baja a tierra modelos de crecimiento, consumo, política monetaria, deuda y crisis.",
+      "personalNote": "Un manual de macro avanzada que de verdad se preocupa por explicarte la intuición detrás de las fórmulas. Va de crecimiento a inflación y tipo de cambio con un rigor que no te ahoga.",
       "synopsis": "Cubre desde Solow, Ramsey y crecimiento endógeno hasta política fiscal, inflación, tipo de cambio y ciclos reales con intuición clara y rigor matemático.",
       "tags": [
         "sturzenegger",
@@ -1851,7 +1799,7 @@
         "kind": "long",
         "note": "Tratado técnico de teoría del capital con enfoque neo-austríaco y procesos de producción en el tiempo."
       },
-      "personalNote": "Obra destacada de John Hicks donde retoma explícitamente la estructura intertemporal del capital de la tradición austríaca.",
+      "personalNote": "Hicks se anima a pensar la producción como procesos que llevan tiempo, no como una caja negra instantánea. Es un puente rarísimo y brillante entre la teoría neoclásica y la escuela austríaca.",
       "synopsis": "Hicks modeliza la producción como procesos que transforman insumos en bienes finales a través del tiempo, analizando cambios técnicos, salarios, tasas de interés y trayectorias de crecimiento.",
       "takeaways": [
         "Tiende un puente formal entre la macroeconomía moderna y la teoría austríaca del capital.",
@@ -1880,10 +1828,9 @@
         "G"
       ],
       "from": "mankiw-principles-of-economics",
-      "personalNote": "Cita el segundo tomo (discusión sobre Ricardo) de pasada.",
+      "personalNote": "Un ladrillo histórico, pero si querés discutir el capitalismo sin repetir slogans de un lado o del otro, tenés que pasar por acá. Su mirada sobre la mercancía y el laburo marcó dos siglos de debate.",
       "synopsis": "Análisis crítico del capitalismo y su economía política.",
       "tags": [
-        "dagerbooks",
         "economia",
         "karl marx"
       ],
@@ -1908,7 +1855,7 @@
         "kind": "long",
         "note": "Tratado jurídico y económico extenso sobre banca, capital y teoría austríaca del ciclo económico."
       },
-      "personalNote": "Obra mayor de Huerta de Soto que une derecho romano, contabilidad bancaria y teoría del capital para explicar las crisis financieras.",
+      "personalNote": "Cruza derecho romano, contabilidad bancaria y ciclos económicos para explicar por qué las burbujas siempre explotan. Es largo, pero te deja una radiografía brutal del sistema financiero actual.",
       "synopsis": "Analiza la naturaleza jurídica del depósito irregular, los efectos macroeconómicos de la expansión crediticia sin ahorro real y propone una reforma bancaria basada en coeficiente de caja del cien por ciento.",
       "tags": [
         "huerta de soto",
@@ -1939,7 +1886,7 @@
         "kind": "long",
         "note": "Tratado extenso y denso: conviene encararlo después de Burocracia y Six Lessons."
       },
-      "personalNote": "El libro grande pendiente en la línea de economía. Desarrolla todo el sistema teórico de Mises desde la praxeología hasta el dinero, el crédito y el ciclo económico.",
+      "personalNote": "La biblia de Mises: arranca desde el hecho básico de que actuamos para pasar de un estado peor a uno mejor y de ahí deduce toda la economía. No es para leer a las apuradas, es para rumiarlo de a poco.",
       "synopsis": "Tratado monumental de la Escuela Austríaca donde Mises deduce principios económicos a partir de la acción humana con propósito, analizando valor subjetivo, mercado, cálculo económico e intervención.",
       "takeaways": [
         "Conecta filosofía de la acción, teoría monetaria y crítica del intervencionismo.",
@@ -1966,10 +1913,9 @@
       "line": "F",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo recomienda porque es corto, autocontenido y sencillo: se lee en una tarde.",
+      "personalNote": "Cortito, filoso y sorprendentemente ameno para tener casi cuatro siglos. Ver a Descartes dudar de todo lo que le enseñaron hasta encontrar un piso firme es una clase magistral de cómo pensar por tu cuenta.",
       "synopsis": "Texto breve en el que Descartes expone su método de la duda y llega al cogito, pienso luego existo.",
       "tags": [
-        "dagerbooks",
         "filosofia",
         "rené descartes"
       ],
@@ -1987,10 +1933,9 @@
       "line": "F",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Dice que es buena lectura \"pero hasta ahí\" y le aburre bastante, aunque lo incluye en su bibliografía de estoicismo (recomienda la edición de Gredos).",
+      "personalNote": "No fue escrito para publicarse: es el diario privado de un emperador romano recordándose cómo no perder la cabeza ni el norte. Lo abrís en cualquier página un lunes complicado y te acomoda las ideas.",
       "synopsis": "Notas personales del emperador Marco Aurelio con reflexiones estoicas sobre virtud, muerte y deber.",
       "tags": [
-        "dagerbooks",
         "filosofia",
         "marcus aurelius"
       ]
@@ -2007,10 +1952,9 @@
       "line": "F",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Texto corto y \"realmente recomendable\"; sugiere leerlo primero en su bibliografía estoica.",
+      "personalNote": "Séneca te pega un cachetazo cariñoso en cincuenta páginas: la vida no es corta, el problema es que la regalamos en boludeces. Lo terminás y te dan ganas de cerrar diez pestañas y ordenar tu semana.",
       "synopsis": "Breve tratado de Séneca sobre el buen uso del tiempo.",
       "tags": [
-        "dagerbooks",
         "filosofia",
         "seneca"
       ]
@@ -2027,11 +1971,10 @@
       "line": "F",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo recomienda como la mejor opción para quien no está acostumbrado a leer filosofía; identificación del título dudosa.",
+      "personalNote": "Ideal si te interesa el estoicismo pero estás cansado de las frases de Instagram. Inwood te cuenta qué pensaban de verdad los estoicos antiguos, con su lógica, su física y su ética bien puestas en contexto.",
       "synopsis": "Introducción breve al estoicismo de la serie Very Short Introductions (Oxford).",
       "tags": [
         "brad inwood",
-        "dagerbooks",
         "filosofia"
       ]
     },
@@ -2049,10 +1992,9 @@
         "E"
       ],
       "from": "discourse-on-method",
-      "personalNote": "Cita la Carta sobre la tolerancia y el Ensayo sobre el entendimiento humano como base de su liberalismo.",
+      "personalNote": "En plena época de guerras religiosas, Locke tira una idea que hoy damos por sentada: el Estado no tiene nada que hacer metiéndose en tu conciencia. Se lee rápido y te recuerda por qué costó tanto ganarlo.",
       "synopsis": "Locke defiende la tolerancia religiosa y la separación entre Iglesia y Estado.",
       "tags": [
-        "dagerbooks",
         "economia",
         "filosofia",
         "john locke"
@@ -2075,7 +2017,7 @@
         "L"
       ],
       "from": "the-last-question",
-      "personalNote": "Obra central de la línea filosófica. Combina escritura poética y provocación conceptual alrededor de los valores propios, la voluntad y la creación de sentido.",
+      "personalNote": "Más cerca de la poesía que de un tratado clásico, Nietzsche usa a Zaratustra para dinamitar valores heredados y desafiarte a crear los tuyos. Es intenso y ambiguo, de esos libros que cambiás de opinión al releer.",
       "synopsis": "Relato filosófico en cuatro partes donde el profeta Zaratustra baja de la montaña para exponer ideas clave de Nietzsche como el superhombre, el eterno retorno, la voluntad de poder y la transvaloración de los valores.",
       "takeaways": [
         "Exige una lectura atenta porque alterna metáforas, sátira y aforismos.",
@@ -2101,11 +2043,10 @@
       "line": "F",
       "combinations": [],
       "from": "meditations",
-      "personalNote": "Anécdota de Ambrosio leyendo en silencio.",
+      "personalNote": "Una autobiografía de hace 1600 años que suena ridículamente moderna por lo honesta que es. Agustín escribe sobre la duda, el deseo, la culpa y el tiempo con una lucidez psicológica que impresiona.",
       "synopsis": "Autobiografía espiritual de San Agustín.",
       "tags": [
         "augustine of hippo",
-        "dagerbooks",
         "filosofia"
       ],
       "subtitleEs": "Confesiones"
@@ -2122,10 +2063,9 @@
       "line": "F",
       "combinations": [],
       "from": "meditations",
-      "personalNote": "Dice que no es fácil de leer pero es interesante y buen candidato para estoicismo práctico; recomienda las ediciones de Gredos.",
+      "personalNote": "Epicteto era un ex esclavo y se nota: cero humo, pura práctica para diferenciar lo que depende de vos de lo que no. El Enquiridión es un manual de bolsillo que podés volver a leer toda la vida.",
       "synopsis": "Enseñanzas de Epicteto recogidas por Arriano, y su Manual (Enquiridión), sobre ética estoica práctica.",
       "tags": [
-        "dagerbooks",
         "epictetus",
         "filosofia"
       ],
@@ -2143,10 +2083,9 @@
       "line": "F",
       "combinations": [],
       "from": "stoicism-a-very-short-introduction",
-      "personalNote": "Cita de memoria el ejemplo del médico juzgado por niños sin recordar el diálogo.",
+      "personalNote": "Uno de los diálogos más picantes de Platón: Sócrates arrincona a los maestros de la retórica preguntándoles si convencer a la tribuna vale más que tener razón. Lo leés hoy y pensás al toque en la política actual.",
       "synopsis": "Diálogo de Platón sobre retórica y justicia.",
       "tags": [
-        "dagerbooks",
         "filosofia",
         "plato"
       ],
@@ -2167,11 +2106,10 @@
       "line": "F",
       "combinations": [],
       "from": "stoicism-a-very-short-introduction",
-      "personalNote": "Texto muy corto que sugiere leer acompañado de comentario, para entender sus implicancias filosóficas.",
+      "personalNote": "Son apenas unas decenas de versos, pero es casi el único texto completo que nos quedó del estoicismo temprano. En cinco minutos captás esa mezcla rara de rigor racional y asombro frente al orden del universo.",
       "synopsis": "Poema de unas 39 líneas de Cleantes, escolarca estoico, dedicado a Zeus; casi el único texto estoico antiguo completo.",
       "tags": [
         "cleanthes",
-        "dagerbooks",
         "filosofia"
       ]
     },
@@ -2187,10 +2125,9 @@
       "line": "F",
       "combinations": [],
       "from": "on-the-shortness-of-life",
-      "personalNote": "Resalta su erudición y buena síntesis del estoicismo; lo ubica entre los mejores textos de Séneca.",
+      "personalNote": "Séneca le escribe cartas a un amigo sobre la muerte, la ansiedad, el dinero y la amistad, como si estuvieran charlando café de por medio. Perfecto para leer de a una carta por noche antes de dormir.",
       "synopsis": "Colección de cartas de Séneca a Lucilio con consejos de ética estoica.",
       "tags": [
-        "dagerbooks",
         "filosofia",
         "seneca"
       ]
@@ -2209,10 +2146,9 @@
         "G"
       ],
       "from": "stoicism-a-very-short-introduction",
-      "personalNote": "Sugiere leer solo las secciones sobre los estoicos.",
+      "personalNote": "El gran chimento filosófico de la Antigüedad: biografías, anécdotas insólitas y resúmenes de doctrinas de decenas de pensadores griegos. Te saca a los filósofos del mármol y te los muestra de carne y hueso.",
       "synopsis": "Compilación de Diógenes Laercio con biografías y doctrinas de filósofos griegos.",
       "tags": [
-        "dagerbooks",
         "diogenes laertius",
         "filosofia",
         "historia"
@@ -2231,10 +2167,9 @@
       "line": "F",
       "combinations": [],
       "from": "discourse-on-method",
-      "personalNote": "Las cita junto al Discurso del método para explicar el genio maligno y el cogito.",
+      "personalNote": "Acá Descartes se mete a fondo con el genio maligno y lleva la duda al extremo para ver si queda algo seguro en pie. Es el laboratorio mental que inauguró la filosofía moderna y sigue siendo un viaje.",
       "synopsis": "Descartes busca una certeza absoluta mediante la duda metódica y llega al cogito.",
       "tags": [
-        "dagerbooks",
         "filosofia",
         "rené descartes"
       ],
@@ -2257,7 +2192,7 @@
         "G"
       ],
       "from": "on-the-shortness-of-life",
-      "personalNote": "Primer gran libro de Adam Smith, indispensable para leer La riqueza de las naciones sin separar la teoría de los mercados de la empatía, la virtud y las normas morales.",
+      "personalNote": "Muchos conocen a Adam Smith solo por La riqueza de las naciones, pero acá está la otra mitad de su cabeza. Explica cómo la empatía y la mirada de los demás moldean nuestra brújula moral.",
       "synopsis": "Publicado en 1759, Adam Smith investiga cómo se forman los juicios morales a partir de la simpatía, la conciencia y la figura del espectador imparcial.",
       "takeaways": [
         "Completa la visión de Smith sobre el comportamiento humano más allá del interés propio.",
@@ -2284,11 +2219,10 @@
       "line": "F",
       "combinations": [],
       "from": "hymn-of-cleanthes",
-      "personalNote": "Admite que no lo mencionó antes; dice que es muy bueno y con elevada discusión sobre estoicismo y epicureísmo.",
+      "personalNote": "Cicerón sienta en la misma mesa a epicúreos, estoicos y académicos a debatir cuál es el sentido de una buena vida. Es la mejor manera de ver chocar esas escuelas sin tener que leer diez tratados separados.",
       "synopsis": "Diálogo de Cicerón que expone y critica las escuelas epicúrea, estoica y académica sobre el bien supremo.",
       "tags": [
         "cicero",
-        "dagerbooks",
         "filosofia"
       ],
       "subtitleEs": "Sobre los fines de los bienes y los males"
@@ -2305,10 +2239,9 @@
       "line": "F",
       "combinations": [],
       "from": "confessions-augustine",
-      "personalNote": "Usa la idea del dios omnibenevolente castrado e inútil, tanto en su video del Dr. Manhattan como en el de la meritocracia.",
+      "personalNote": "Nietzsche sin filtro y con el acelerador a fondo contra la moral cristiana y el resentimiento. Estés de acuerdo o no, su prosa tiene una fuerza retórica que te obliga a revisar tus propias convicciones.",
       "synopsis": "Nietzsche ataca al cristianismo como una moral que debilita la vida.",
       "tags": [
-        "dagerbooks",
         "filosofia",
         "friedrich nietzsche"
       ],
@@ -2326,11 +2259,10 @@
       "line": "F",
       "combinations": [],
       "from": "gorgias",
-      "personalNote": "Comparación de pasada con el estoicismo.",
+      "personalNote": "Aristóteles baja la ética a tierra: ser buena persona no es saber definiciones, es un hábito que entrenás todos los días para vivir bien. Un clásico que sorprende por lo sensato y práctico que resulta.",
       "synopsis": "Tratado de ética de Aristóteles.",
       "tags": [
         "aristotle",
-        "dagerbooks",
         "filosofia"
       ],
       "subtitleEs": "Ética a Nicómaco"
@@ -2347,10 +2279,9 @@
       "line": "F",
       "combinations": [],
       "from": "gorgias",
-      "personalNote": "Lo cita varias veces como referencia (rey filósofo) en contra del voto calificado; no lo recomienda.",
+      "personalNote": "Mucho más que el mito de la caverna: Platón arranca preguntando qué es la justicia y termina diseñando una ciudad entera para responderlo. Es el punto de partida de casi toda la filosofía política occidental.",
       "synopsis": "Diálogo de Platón sobre la justicia y la ciudad ideal gobernada por filósofos.",
       "tags": [
-        "dagerbooks",
         "filosofia",
         "plato"
       ],
@@ -2368,11 +2299,10 @@
       "line": "F",
       "combinations": [],
       "from": "gorgias",
-      "personalNote": "Lo llama excelente y una revisión muy interesante del utilitarismo.",
+      "personalNote": "Dos pesos pesados en el mismo ring: Smart defiende el utilitarismo a capa y espada y Williams le pega justo donde más duele, en la integridad personal. Un debate corto, limpio y atrapante.",
       "synopsis": "Dos ensayos opuestos: Smart defiende el utilitarismo y Williams lo critica.",
       "tags": [
         "bernard williams",
-        "dagerbooks",
         "filosofia",
         "j. j. c. smart"
       ]
@@ -2391,10 +2321,9 @@
         "G"
       ],
       "from": "der-begriff-des-politischen",
-      "personalNote": "Usa la categoría como marco filosófico en un video ensayo; no la recomienda.",
+      "personalNote": "Agamben es exigente, pero su idea de cómo el poder soberano decide quién queda afuera de la ley en los estados de excepción te vuela la cabeza. Después de leerlo mirás la política moderna con otra lupa.",
       "synopsis": "Agamben analiza la \"nuda vida\" y el poder soberano.",
       "tags": [
-        "dagerbooks",
         "filosofia",
         "giorgio agamben",
         "historia"
@@ -2417,10 +2346,9 @@
       "line": "F",
       "combinations": [],
       "from": "meditations-on-first-philosophy",
-      "personalNote": "Dice que es magnífica pero que jamás la recomendaría a quien se inicia en filosofía.",
+      "personalNote": "El jefe final de la filosofía moderna: Kant investiga qué podemos conocer y qué queda para siempre fuera de nuestro alcance. Es durísimo, pero te cambia para siempre cómo entendés la mente y la experiencia.",
       "synopsis": "Obra fundamental de la filosofía moderna sobre los límites del conocimiento.",
       "tags": [
-        "dagerbooks",
         "filosofia",
         "immanuel kant"
       ],
@@ -2444,10 +2372,9 @@
         "E"
       ],
       "from": "the-republic",
-      "personalNote": "Dice que Robeyns cita Las leyes de Platón y comenta que es posterior a La República.",
+      "personalNote": "El Platón viejo, menos utópico y mucho más obsesionado con los detalles concretos de cómo armar instituciones que aguanten el paso del tiempo. Es largo, pero cierra su pensamiento político de forma fascinante.",
       "synopsis": "Último y más extenso diálogo de Platón, sobre las leyes de una ciudad bien gobernada.",
       "tags": [
-        "dagerbooks",
         "economia",
         "filosofia",
         "plato"
@@ -2466,12 +2393,11 @@
       "line": "F",
       "combinations": [],
       "from": "de-finibus",
-      "personalNote": "Lo llama brillante, clásico y denso; se consigue en español y conviene leerlo entero.",
+      "personalNote": "La referencia definitiva si querés ir a las fuentes de estoicos, epicúreos y escépticos sin perderte en fragmentos sueltos. Long y Sedley te ordenan los textos y te los comentan con una claridad envidiable.",
       "synopsis": "Antología comentada de textos de estoicos, epicúreos y escépticos, de Long y Sedley.",
       "tags": [
         "a. a. long",
         "d. n. sedley",
-        "dagerbooks",
         "filosofia"
       ],
       "subtitleEs": "Los filósofos helenísticos"
@@ -2488,10 +2414,9 @@
       "line": "G",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Le encantó el tomo 2 y siempre le pareció un excelente libro, aunque admite que Lanata es polémico.",
+      "personalNote": "Historia argentina contada con ritmo de crónica periodística, llena de personajes, miserias y anécdotas que en el colegio te saltearon. Se devora rápido y te ayuda a conectar cabos de cómo llegamos hasta acá.",
       "synopsis": "Crónica periodística de la historia argentina en dos tomos de Jorge Lanata.",
       "tags": [
-        "dagerbooks",
         "historia",
         "jorge lanata"
       ]
@@ -2508,10 +2433,9 @@
       "line": "G",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Es su elección principal: si tuviera que recomendar un libro de historia argentina, sería este.",
+      "personalNote": "Félix Luna tiene el don de explicarte doscientos años de quilombos argentinos con claridad, sin bajada de línea densa ni tono de manual escolar. Un gran punto de entrada para ubicarte en el mapa histórico.",
       "synopsis": "Panorama de la historia argentina escrito para el gran público por Félix Luna.",
       "tags": [
-        "dagerbooks",
         "félix luna",
         "historia"
       ]
@@ -2533,7 +2457,7 @@
         "E"
       ],
       "from": "the-last-question",
-      "personalNote": "Panfleto clásico de Bastiat sobre los límites de la ley, la propiedad y el concepto de expolio legal.",
+      "personalNote": "Un ensayo de 1850 que parece escrito ayer a la tarde: Bastiat explica cómo la ley pasa de proteger derechos a usarse para sacarle a unos y darles a otros. Se lee en una sentada y no tiene desperdicio.",
       "synopsis": "Publicado en 1850, Frédéric Bastiat argumenta que la ley debería proteger la vida, la libertad y la propiedad en lugar de convertirse en un instrumento de redistribución forzada.",
       "tags": [
         "bastiat",
@@ -2556,11 +2480,10 @@
       "line": "G",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Cita las dos primeras leyes de la estupidez y le dice directamente a la audiencia que lo lea.",
+      "personalNote": "Cortísimo, gracioso y un poco aterrador cuando empezás a ver sus cinco leyes en el laburo y en la calle. Cipolla demuestra con ironía matemática por qué la gente estúpida hace más daño que los malvados.",
       "synopsis": "Ensayo satírico en el que Cipolla formula cinco leyes sobre la estupidez humana y define a los estúpidos como el grupo más peligroso de la sociedad.",
       "tags": [
         "carlo m. cipolla",
-        "dagerbooks",
         "historia"
       ],
       "subtitleEs": "Las leyes fundamentales de la estupidez humana"
@@ -2579,10 +2502,9 @@
         "E"
       ],
       "from": "the-last-question",
-      "personalNote": "Dato biográfico de cuándo lo leyó.",
+      "personalNote": "Más que un tratado, es un panfleto eléctrico escrito para sacudir la Europa de 1848. Se lee en un par de horas y te sirve para entender de primera mano el vocabulario que marcó todo el siglo XX.",
       "synopsis": "Texto fundacional del comunismo.",
       "tags": [
-        "dagerbooks",
         "economia",
         "friedrich engels",
         "historia",
@@ -2608,11 +2530,10 @@
         "E"
       ],
       "from": "the-last-question",
-      "personalNote": "Lo empezó a leer y lo resume (memética y siete ideas parasitarias); defiende que el video que reacciona no ataca sus argumentos.",
+      "personalNote": "Kaiser analiza esas ideas cómodas que se contagian rápido y terminan erosionando la responsabilidad individual y las instituciones libres. Es polémico y directo, ideal si te gustan los ensayos que pican.",
       "synopsis": "Ensayo de Axel Kaiser que repasa ideas que, según él, se propagan como parásitos y dañan las sociedades libres.",
       "tags": [
         "axel kaiser",
-        "dagerbooks",
         "economia"
       ]
     },
@@ -2628,10 +2549,9 @@
       "line": "G",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo menciona de pasada: \"buen libro Sapiens, se los recomiendo\".",
+      "personalNote": "Harari conecta biología, historia y economía para contar cómo un primate más terminó armando imperios, plata y religiones a base de ficciones compartidas. Engancha desde el primer capítulo y te deja pensando.",
       "synopsis": "Historia de la humanidad desde la aparición de Homo sapiens hasta hoy, centrada en las revoluciones cognitiva, agrícola y científica.",
       "tags": [
-        "dagerbooks",
         "historia",
         "yuval noah harari"
       ],
@@ -2651,10 +2571,9 @@
         "H"
       ],
       "from": "the-last-question",
-      "personalNote": "Lo usa en sus videos sobre teorías conspirativas para citar a Brian Keeley y ejemplos de pensamiento conspirativo.",
+      "personalNote": "En vez de burlarse de las teorías conspirativas, Brotherton explica qué sesgos normales de nuestro cerebro nos hacen caer en ellas. Lo terminás y te das cuenta de que nadie está vacunado del todo.",
       "synopsis": "Rob Brotherton explica con psicología por qué tantas personas creen en teorías conspirativas.",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "historia",
         "rob brotherton"
@@ -2673,10 +2592,9 @@
       "line": "G",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Se lo dieron en la carrera de filosofía; lo llama \"librazo\", más general e histórico.",
+      "personalNote": "Un clásico para entender cómo pensaban de verdad los griegos antiguos, más allá de las fechas y las batallas. Kitto escribe con tanta soltura que te hace sentir adentro de la polis discutiendo en el ágora.",
       "synopsis": "Panorama de la civilización griega clásica y su mentalidad, de H. D. F. Kitto.",
       "tags": [
-        "dagerbooks",
         "h. d. f. kitto",
         "historia"
       ],
@@ -2694,10 +2612,9 @@
       "line": "G",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo cita como el libro de 1929 que popularizó el zombi, contexto de White Zombie.",
+      "personalNote": "Una crónica de viaje de 1929 por Haití que metió la figura del zombi en la cultura pop occidental. Se lee como una aventura rara entre el periodismo de época y el relato gótico, con todo el sesgo de su tiempo.",
       "synopsis": "Relato de viaje de W. B. Seabrook sobre Haití que popularizó el zombi en Estados Unidos.",
       "tags": [
-        "dagerbooks",
         "historia",
         "w. b. seabrook"
       ],
@@ -2717,10 +2634,9 @@
         "C"
       ],
       "from": "the-last-question",
-      "personalNote": "Lo suma como el otro libro de Gleick que le gusta (\"dos libros muy lindos\").",
+      "personalNote": "Gleick rastrea cómo inventamos la idea de viajar en el tiempo, mezclando ciencia ficción, física y cultura pop desde H. G. Wells hasta hoy. Es súper entretenido y te hace ver el tiempo como una obsesión moderna.",
       "synopsis": "Gleick investiga el origen y la evolución cultural de la idea del viaje en el tiempo.",
       "tags": [
-        "dagerbooks",
         "historia",
         "james gleick",
         "sistemas"
@@ -2738,10 +2654,9 @@
       "line": "G",
       "combinations": [],
       "from": "breve-historia-de-los-argentinos",
-      "personalNote": "Uno de los dos que más le gustan: \"muy lindo libro de historia\".",
+      "personalNote": "El libro que tenés que agarrar si querés entender el siglo XX argentino sin quedarte solo en anécdotas. Romero ordena golpes, economía y sociedad con una claridad notable y sin caer en simplificaciones fáciles.",
       "synopsis": "Síntesis de la historia argentina del siglo XX, de Luis Alberto Romero.",
       "tags": [
-        "dagerbooks",
         "historia",
         "luis alberto romero"
       ]
@@ -2760,10 +2675,9 @@
         "E"
       ],
       "from": "la-loi",
-      "personalNote": "Recomienda el texto por interesante y breve aunque aclara que el anarquismo todavía no lo convenció.",
+      "personalNote": "Dos ensayos breves donde Murphy se anima a imaginar lo que casi nadie detalla: cómo funcionarían la justicia y la defensa sin Estado. Te convenza o no, es un ejercicio mental súper estimulante.",
       "synopsis": "Dos ensayos breves (\"Private Law\" y \"Private Defense\") sobre cómo funcionaría un mercado anarcocapitalista de justicia y defensa.",
       "tags": [
-        "dagerbooks",
         "economia",
         "robert p. murphy"
       ]
@@ -2784,7 +2698,7 @@
         "E"
       ],
       "from": "la-loi",
-      "personalNote": "Clásico provocador del libertarismo moderno que lleva los principios de libertad y propiedad privada a casos límite, citado frecuentemente como punto de quiebre ideológico.",
+      "personalNote": "Block agarra a los personajes más odiados de la sociedad para poner a prueba hasta dónde llega tu coherencia con la libertad individual. Te incomoda a propósito, y justo ahí está lo más rico del libro.",
       "synopsis": "Walter Block analiza profesiones y conductas impopulares o estigmatizadas para distinguir entre actos inmorales y violaciones reales de derechos, defendiendo la consistencia lógica del principio de no agresión.",
       "takeaways": [
         "Usa casos extremos para poner a prueba la coherencia entre ética, ley y libertad económica.",
@@ -2815,7 +2729,7 @@
         "E"
       ],
       "from": "breve-historia-de-los-argentinos",
-      "personalNote": "Análisis reciente escrito originalmente en alemán sobre el fenómeno político e intelectual de Javier Milei y su vínculo con la Escuela Austríaca.",
+      "personalNote": "Una mirada desde afuera sobre la crisis argentina, el giro cultural libertario y el programa de reformas de Milei. Sirve para ver cómo se lee nuestro laboratorio político y económico desde Europa.",
       "synopsis": "Philipp Bagus estudia la decadencia económica argentina previa, la batalla cultural que impulsó las ideas libertarias al centro del debate y el programa de reformas orientado a reducir el Estado y frenar la inflación.",
       "takeaways": [
         "Contextualiza el giro político argentino desde la óptica de la Escuela Austríaca.",
@@ -2842,10 +2756,9 @@
       "line": "G",
       "combinations": [],
       "from": "breve-historia-de-los-argentinos",
-      "personalNote": "Lo llama \"librazo\" sobre el origen del peronismo.",
+      "personalNote": "Félix Luna reconstruye minuto a minuto el año que partió en dos la política argentina. Con ritmo de novela, te mete en la calle, los cuarteles y la plaza para entender cómo nació el peronismo.",
       "synopsis": "Crónica de Félix Luna sobre 1945, el año del surgimiento del peronismo.",
       "tags": [
-        "dagerbooks",
         "félix luna",
         "historia"
       ]
@@ -2867,7 +2780,7 @@
         "E"
       ],
       "from": "our-enemy-the-state",
-      "personalNote": "Exposición sistemática del ideario libertario moderno aplicada a derechos de propiedad, educación, moneda, justicia y defensa.",
+      "personalNote": "El manifiesto libertario de Rothbard: parte del principio de no agresión y te propone rediseñar desde las calles hasta la policía. Es provocador, claro y no esquiva ninguna pregunta incómoda.",
       "synopsis": "Rothbard presenta los fundamentos del principio de no agresión y explora cómo funcionarían instituciones voluntarias y de mercado en áreas habitualmente monopolizadas por el Estado.",
       "tags": [
         "rothbard",
@@ -2890,10 +2803,9 @@
         "E"
       ],
       "from": "la-loi",
-      "personalNote": "Lo terminó de leer hace poco, se lo regaló Juli, y lo recomienda en stream; le fascina el caso de la \"lodge practice\", médicos contratados por sociedades de ayuda mutua.",
+      "personalNote": "Rescata una historia olvidada: antes del Estado de bienestar, millones de laburantes se cubrían salud y desempleo con sociedades de ayuda mutua. Te cambia el chip sobre qué puede resolver la comunidad sola.",
       "synopsis": "Historia de las sociedades fraternales de ayuda mutua en Estados Unidos entre 1890 y 1967, y de cómo el estado de bienestar las desplazó.",
       "tags": [
-        "dagerbooks",
         "david t. beito",
         "economia",
         "historia"
@@ -2913,10 +2825,9 @@
         "E"
       ],
       "from": "communist-manifesto",
-      "personalNote": "Dato biográfico: el primer libro de política que leyó en su juventud socialista.",
+      "personalNote": "Lenin escribe en medio de la Primera Guerra Mundial para explicar el choque entre potencias como una fase del capitalismo financiero. Texto clave para entender cómo pensó el marxismo del siglo XX.",
       "synopsis": "Lenin analiza el imperialismo como fase del capitalismo.",
       "tags": [
-        "dagerbooks",
         "economia",
         "historia",
         "vladimir i. lenin"
@@ -2939,7 +2850,7 @@
         "F"
       ],
       "from": "the-greeks-kitto",
-      "personalNote": "Biografía narrativa de tres mil años de historia de Jerusalén a través de imperios, religiones y conflictos.",
+      "personalNote": "Tres mil años de historia comprimidos en una ciudad que siempre estuvo en el centro de la tormenta. Montefiore la cuenta a través de diarios, cartas y personajes concretos, así que se lee como una épica adictiva.",
       "synopsis": "Simon Sebag Montefiore recorre la ciudad desde el rey David hasta el siglo XX combinando fuentes históricas, cartas y crónicas sobre judíos, cristianos, musulmanes y los imperios que la disputaron.",
       "tags": [
         "montefiore",
@@ -2966,7 +2877,7 @@
         "F"
       ],
       "from": "jerusalem-the-biography",
-      "personalNote": "Ensayo a cuatro manos sobre cómo la continuidad cultural judía se transmitió sobre todo a través de textos, preguntas y lectura.",
+      "personalNote": "Amos Oz y su hija recorren la cultura judía desde el amor por el texto, la discusión y las preguntas incómodas. Es cálido, inteligente y un homenaje hermoso a lo que pasa cuando una tradición vive en las palabras.",
       "synopsis": "El novelista Amos Oz y su hija, la historiadora Fania Oz-Salzberger, exploran el vínculo entre identidad, alfabetización, debate talmúdico y literatura a lo largo de los siglos.",
       "tags": [
         "amos oz",
@@ -2989,10 +2900,9 @@
       "line": "G",
       "combinations": [],
       "from": "breve-historia-de-los-argentinos",
-      "personalNote": "Lo recomienda como lectura que \"te hace hervir la sangre\", aclarando que tiene sesgo.",
+      "personalNote": "Bayer investiga a fondo las huelgas obreras de 1920 en Santa Cruz y la represión brutal que siguió. Periodismo histórico de alto calibre que te pega fuerte y te muestra un capítulo oscuro de nuestra historia.",
       "synopsis": "Investigación de Osvaldo Bayer sobre las huelgas rurales y su represión en la Patagonia (1920-21).",
       "tags": [
-        "dagerbooks",
         "historia",
         "osvaldo bayer"
       ]
@@ -3011,10 +2921,9 @@
         "E"
       ],
       "from": "communist-manifesto",
-      "personalNote": "Libro antimarxista que le han recomendado; dice que si querés entender a Marx hay que leer a Marx.",
+      "personalNote": "Charlas de Mises donde desarma las tesis centrales del marxismo con lenguaje llano, sin la densidad de sus tratados largos. Muy bueno si buscás una crítica directa y fácil de seguir.",
       "synopsis": "Conferencias de Ludwig von Mises que critican el marxismo desde la economía austríaca.",
       "tags": [
-        "dagerbooks",
         "economia",
         "ludwig von mises"
       ],
@@ -3034,10 +2943,9 @@
         "H"
       ],
       "from": "basic-laws-of-human-stupidity",
-      "personalNote": "Lo recomienda como lectura breve e interesante sobre obediencia, junto a Eichmann en Jerusalén; distingue el paper original del libro más largo.",
+      "personalNote": "El famoso experimento de las descargas contado por el propio Milgram, con los diálogos reales. Te hiela la sangre ver lo fácil que es obedecer a una bata blanca incluso contra tu conciencia.",
       "synopsis": "Milgram describe sus experimentos en Yale sobre obediencia, donde personas comunes aplicaban supuestas descargas eléctricas por orden de una autoridad. Analiza por qué se obedece aun causando daño.",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "historia",
         "stanley milgram"
@@ -3059,10 +2967,9 @@
         "E"
       ],
       "from": "parasitos-mentales",
-      "personalNote": "Reaccionando a un video sobre liberalismo, lo marca como lectura muy importante y muy interesante para quien quiera estudiar liberalismo.",
+      "personalNote": "El clásico indispensable sobre hasta dónde puede meterse la mayoría o el Estado en tu vida. Mill defiende la libertad de expresión y de elegir tu propio camino con argumentos que siguen fresquísimos hoy.",
       "synopsis": "Ensayo de Mill que defiende la libertad individual frente al Estado y a la presión social, con el principio del daño como único límite legítimo.",
       "tags": [
-        "dagerbooks",
         "economia",
         "filosofia",
         "john stuart mill"
@@ -3081,10 +2988,9 @@
       "line": "G",
       "combinations": [],
       "from": "los-argentinos-lanata",
-      "personalNote": "Dice que es \"bastante lindo como libro\" y que da inicio al género del periodismo histórico.",
+      "personalNote": "Walsh inventa prácticamente el periodismo de investigación moderno reconstruyendo los fusilamientos clandestinos de 1956. Se lee con el corazón en la boca como un policial negro, salvo que acá pasó todo de verdad.",
       "synopsis": "Investigación periodística de Rodolfo Walsh sobre los fusilamientos de José León Suárez (1956).",
       "tags": [
-        "dagerbooks",
         "historia",
         "rodolfo walsh"
       ]
@@ -3105,7 +3011,7 @@
         "E"
       ],
       "from": "la-loi",
-      "personalNote": "Ensayo político clásico que separa el poder social del poder estatal y analiza la expansión del Estado en Estados Unidos.",
+      "personalNote": "Nock traza una línea filosa entre el gobierno que protege derechos y el Estado como maquinaria que vive del resto de la sociedad. Escrito en 1935, tiene una lucidez ácida que envejece demasiado bien.",
       "synopsis": "Publicado durante el New Deal, Albert Jay Nock distingue entre gobierno limitado y Estado como aparato de extracción, trazando su crecimiento histórico a expensas de la sociedad civil.",
       "tags": [
         "albert jay nock",
@@ -3126,10 +3032,9 @@
       "line": "G",
       "combinations": [],
       "from": "sapiens",
-      "personalNote": "Hacía rato que no recomendaba un libro, y este es de China, uno de esos temas sobre los que siempre dice que le gustaría saber más. Lo leyó y lo escuchó como audiolibro durante un par de semanas y le pareció muy bueno, en especial el ensayo sobre Mao. Avisa que es denso, académico y de 600 y pico de páginas, y que al ser ensayos sueltos repiten recaps.",
+      "personalNote": "Para entender China sin caer en clichés, este volumen de Oxford va de las dinastías y Mao hasta internet hoy. Te ordena cómo funciona el partido y por qué el país se mueve como se mueve.",
       "synopsis": "Compilación de ensayos de distintos autores, publicada por Oxford, sobre la política y la historia de China: desde la China dinástica hasta la actualidad, con capítulos sobre Mao, el marxismo y el leninismo, la vida en las ciudades y el campo, e internet.",
       "tags": [
-        "dagerbooks",
         "historia",
         "william a. joseph"
       ]
@@ -3146,10 +3051,9 @@
       "line": "G",
       "combinations": [],
       "from": "the-greeks-kitto",
-      "personalNote": "Es su libro favorito sobre Grecia desde chico: lo leyó unas cinco veces y perdió su copia física.",
+      "personalNote": "Glover cuenta Grecia y Roma con un pulso narrativo que engancha desde la primera página, lejos del manual escolar plomo. Salís entendiendo por qué el Mediterráneo antiguo sigue moldeando todo.",
       "synopsis": "Introducción de T. R. Glover a la historia del mundo antiguo mediterráneo, de Grecia a Roma.",
       "tags": [
-        "dagerbooks",
         "historia",
         "t. r. glover"
       ]
@@ -3168,11 +3072,10 @@
         "E"
       ],
       "from": "breve-historia-de-los-argentinos",
-      "personalNote": "Comenta de pasada que hace poco estuvo estudiándolos.",
+      "personalNote": "Acá tenés a Hamilton, Madison y Jay discutiendo en vivo cómo diseñar una república que no se rompa. Sorprende lo actual que suena todo el debate sobre frenos, contrapesos y facciones.",
       "synopsis": "Serie de ensayos de Hamilton, Madison y Jay que defienden la Constitución de Estados Unidos.",
       "tags": [
         "alexander hamilton",
-        "dagerbooks",
         "economia",
         "historia",
         "james madison",
@@ -3194,10 +3097,9 @@
         "L"
       ],
       "from": "the-greeks-kitto",
-      "personalNote": "Sugiere leer a Campbell al hablar de la narrativa del underdog y lo identifica como un libro de mitología y narrativa muy usado en guion.",
+      "personalNote": "Una vez que ves el mapa del viaje del héroe de Campbell, te arruina un poco el cine: empezás a notar la misma estructura en Star Wars, en mitos viejísimos y en casi cualquier guión.",
       "synopsis": "Joseph Campbell describe el monomito, el esquema narrativo que comparten los mitos de héroes de distintas culturas.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "historia",
         "joseph campbell"
@@ -3220,7 +3122,7 @@
         "E"
       ],
       "from": "sapiens",
-      "personalNote": "Versión accesible de la teoría unificada del crecimiento de Oded Galor, explicando cómo la humanidad salió de milenios de estancamiento hacia la prosperidad moderna.",
+      "personalNote": "Galor se pregunta por qué durante milenios fuimos todos igual de pobres y de golpe unos países despegaron. Cruza demografía, educación y geografía en una explicación que te cierra un montón de cosas.",
       "synopsis": "Oded Galor recorre la historia económica de largo plazo mostrando el papel de la demografía, el capital humano, la innovación tecnológica, la cultura y la geografía en la riqueza y desigualdad entre países.",
       "takeaways": [
         "Integra historia profunda y modelos de crecimiento económico en un relato divulgativo.",
@@ -3246,10 +3148,9 @@
       "line": "G",
       "combinations": [],
       "from": "suspicious-minds",
-      "personalNote": "Cita a Hofstadter como uno de los primeros autores en hablar del estilo conspiranoico.",
+      "personalNote": "Escrito en 1964, pero parece redactado ayer mirando Twitter. Hofstadter desarma ese tono apocalíptico y conspirativo que vuelve una y otra vez en la política yankee y que hoy se exportó a todos lados.",
       "synopsis": "Ensayo de Richard Hofstadter sobre la mentalidad conspirativa recurrente en la política de Estados Unidos.",
       "tags": [
-        "dagerbooks",
         "historia",
         "richard hofstadter"
       ],
@@ -3269,11 +3170,10 @@
         "H"
       ],
       "from": "suspicious-minds",
-      "personalNote": "Lo cita en su video sobre teorías conspirativas para explicar por qué la gente cree en ellas.",
+      "personalNote": "Cortito y al pie: en vez de burlarse del que cree en conspiraciones, te explica qué necesidades de certeza, control y pertenencia están cubriendo. Te sirve para discutir mejor y detectar tus propios sesgos.",
       "synopsis": "Paper que resume los motivos epistémicos, existenciales y sociales detrás del pensamiento conspirativo.",
       "tags": [
         "aleksandra cichocka",
-        "dagerbooks",
         "desarrollo-personal",
         "historia",
         "karen m. douglas",
@@ -3294,10 +3194,9 @@
         "E"
       ],
       "from": "parasitos-mentales",
-      "personalNote": "Lo usa para argumentar contra corregir desigualdades de cuna y dice que Sowell lo articula muy bien.",
+      "personalNote": "Sowell te hace frenar en seco cuando alguien propone arreglar con políticas públicas cualquier desigualdad de nacimiento. Distingue justicia real de esa idea imposible de nivelar hasta la suerte.",
       "synopsis": "Crítica de Sowell a la idea de corregir mediante el Estado todas las desigualdades de cuna o de azar, a la que llama justicia cósmica.",
       "tags": [
-        "dagerbooks",
         "economia",
         "thomas sowell"
       ]
@@ -3316,10 +3215,9 @@
         "E"
       ],
       "from": "la-loi",
-      "personalNote": "Es su \"libro de la semana\" en un stream: una historia liberal del liberalismo, con simpatías austríacas, que estaba leyendo en ese momento.",
+      "personalNote": "Raico cuenta cómo nació el liberalismo clásico como historia de peleas concretas contra reyes, guerras y censura, no como teoría seca. Si querés contexto histórico de verdad, agarrá este.",
       "synopsis": "Serie de diez conferencias de Ralph Raico (2004, Mises Institute) sobre la historia del liberalismo clásico; en 2025 se publicó como libro editado por Ryan McMaken.",
       "tags": [
-        "dagerbooks",
         "economia",
         "historia",
         "ralph raico"
@@ -3340,11 +3238,10 @@
         "E"
       ],
       "from": "parasitos-mentales",
-      "personalNote": "Un integrante del chat se lo recomendó; no dice haberlo leído.",
+      "personalNote": "Te puede caer bárbaro o te puede hacer ruido, pero Rand va al frente sin caretas defendiendo el interés propio racional. Te obliga a revisar qué significa realmente ayudar al otro o sacrificarse.",
       "synopsis": "Ensayos de Rand que defienden el egoísmo racional como base ética.",
       "tags": [
         "ayn rand",
-        "dagerbooks",
         "economia",
         "filosofia"
       ],
@@ -3364,11 +3261,10 @@
         "E"
       ],
       "from": "from-mutual-aid-to-the-welfare-state",
-      "personalNote": "Lo está empezando a leer y lo trae a cuento con un plan de privatización municipal: lo presenta como un libro de casos y repasa su primer planteo, que el Estado es ineficiente porque no tiene la información local. Coincide en que muchas cosas de la convivencia entre vecinos se pueden resolver de forma privada y espontánea.",
+      "personalNote": "Cuando das por hecho que calles, seguridad o plazas solo las puede manejar el municipio, este libro te tira casos reales donde lo resolvieron vecinos y privados. Mínimo te deja pensando distinto.",
       "synopsis": "Compilación de estudios sobre servicios urbanos que suelen asignarse al Estado o al municipio y que, en casos históricos y actuales, resolvieron privados y la organización voluntaria de los vecinos.",
       "tags": [
         "alexander tabarrok",
-        "dagerbooks",
         "david t. beito",
         "economia",
         "historia",
@@ -3390,10 +3286,9 @@
         "E"
       ],
       "from": "communist-manifesto",
-      "personalNote": "Cita la tesis 11 sobre Feuerbach de pasada, con ironía.",
+      "personalNote": "Son once párrafos que leés en diez minutos y condensan el giro de Marx hacia la práctica. Incluso si no coincidís con nada de lo que vino después, entendés de dónde salió la frase más citada del siglo XIX.",
       "synopsis": "Once breves tesis de Karl Marx que critican el materialismo de Feuerbach; la última dice que hay que transformar el mundo.",
       "tags": [
-        "dagerbooks",
         "economia",
         "filosofia",
         "karl marx"
@@ -3412,11 +3307,10 @@
       "line": "G",
       "combinations": [],
       "from": "suspicious-minds",
-      "personalNote": "Lo cita al analizar al profesor Jiang, que lo usa para sostener una narrativa sobre banqueros internacionales; lo nombra sin recomendarlo.",
+      "personalNote": "Un mamotreto de historia del siglo XX que medio internet cita sin haberlo abierto nunca. Leerlo directo te muestra a un historiador serio hablando de redes de poder, sin la caricatura conspiranoica.",
       "synopsis": "Historia mundial del siglo XX de Carroll Quigley, usada por teorías conspirativas sobre élites financieras.",
       "tags": [
         "carroll quigley",
-        "dagerbooks",
         "historia"
       ],
       "subtitleEs": "Tragedia y esperanza"
@@ -3435,10 +3329,9 @@
         "E"
       ],
       "from": "theses-on-feuerbach",
-      "personalNote": "Le sugiere a un interlocutor que, para entender a Marx, lea textos de Engels como este, que escribía más ameno que Marx.",
+      "personalNote": "Arrancó como una pelea intelectual de Engels contra un profesor alemán y terminó siendo el resumen más claro del marxismo. Si querés entender filosofía y economía marxista de primera mano, acá está todo junto.",
       "synopsis": "Obra de Engels que polemiza con Eugen Dühring y expone en forma sistemática la filosofía, la economía política y el socialismo marxistas.",
       "tags": [
-        "dagerbooks",
         "economia",
         "friedrich engels"
       ]
@@ -3457,11 +3350,10 @@
         "E"
       ],
       "from": "the-federalist-papers",
-      "personalNote": "Menciona a Tocqueville y su famoso libro sobre la democracia en América.",
+      "personalNote": "Tocqueville viajó a Estados Unidos en 1831 y vio venir problemas de la democracia de masas que todavía hoy nos pegan de lleno. Su ojo para la tiranía de la mayoría y la vida cívica es brillante.",
       "synopsis": "Tocqueville analiza la sociedad y la democracia de Estados Unidos tras su viaje de 1831.",
       "tags": [
         "alexis de tocqueville",
-        "dagerbooks",
         "economia",
         "historia"
       ],
@@ -3481,10 +3373,9 @@
         "E"
       ],
       "from": "chaos-theory",
-      "personalNote": "Lo recomienda como libro interesante pero muy extremista, con argumentos que no le fascinan.",
+      "personalNote": "Hoppe no se guarda nada y ataca la democracia desde la teoría de incentivos y la preferencia temporal. Es provocador a propósito, ideal si te gusta leer argumentos radicales bien afilados.",
       "synopsis": "Hoppe critica la democracia y defiende una alternativa libertaria de orden privado.",
       "tags": [
-        "dagerbooks",
         "economia",
         "hans-hermann hoppe"
       ],
@@ -3505,11 +3396,10 @@
         "E"
       ],
       "from": "on-liberty",
-      "personalNote": "Cita del video que reacciona; comenta que Schmitt es ideólogo del nazismo y que le da algo de razón sobre la distinción amigo/enemigo.",
+      "personalNote": "Schmitt reduce la política a su hueso más crudo: la línea entre amigo y enemigo. Es un texto incómodo y polémico, pero después de leerlo ves cualquier grieta política con otros lentes.",
       "synopsis": "Carl Schmitt define lo político por la distinción entre amigo y enemigo.",
       "tags": [
         "carl schmitt",
-        "dagerbooks",
         "economia",
         "filosofia"
       ],
@@ -3529,10 +3419,9 @@
         "F"
       ],
       "from": "the-federalist-papers",
-      "personalNote": "Lo describe como la obra de un abogado francés que los Protocolos plagiaron casi por completo, sin dar el título.",
+      "personalNote": "Un diálogo filoso en el infierno entre Maquiavelo y Montesquieu para pegarle a Napoleón III, que décadas después terminaron plagiando para armar los Protocolos. Doble interés: sátira política e historia rara.",
       "synopsis": "Sátira de Maurice Joly contra Napoleón III en forma de diálogo entre Maquiavelo y Montesquieu, que luego fue plagiada por los Protocolos.",
       "tags": [
-        "dagerbooks",
         "filosofia",
         "historia",
         "maurice joly"
@@ -3553,10 +3442,9 @@
         "F"
       ],
       "from": "obedience-to-authority",
-      "personalNote": "Lo llama \"librazo\" y lo vincula con Milgram: tras leerlo concluye que Eichmann no era un simple autómata.",
+      "personalNote": "Arendt fue a cubrir el juicio a un jerarca nazi esperando un monstruo y se encontró con un burócrata mediocre que cumplía órdenes. La idea de la banalidad del mal te queda dando vueltas para siempre.",
       "synopsis": "Crónica del juicio a Adolf Eichmann en Jerusalén (1961). Arendt desarrolla la idea de la \"banalidad del mal\" al retratar a un burócrata antes que a un monstruo.",
       "tags": [
-        "dagerbooks",
         "filosofia",
         "hannah arendt",
         "historia"
@@ -3577,10 +3465,9 @@
         "E"
       ],
       "from": "quest-for-cosmic-justice",
-      "personalNote": "Abre un video diciendo que quiere recomendar este ensayo sobre redistribución del ingreso y derechos de propiedad.",
+      "personalNote": "Huemer usa ejemplos cotidianos super simples para preguntarte si cobrar impuestos para redistribuir sería aceptable si lo hiciera un vecino. Aunque no compres su conclusión, te pone a transpirar para refutarlo.",
       "synopsis": "Ensayo en el que Huemer sostiene que la redistribución de la riqueza mediante impuestos viola derechos de propiedad.",
       "tags": [
-        "dagerbooks",
         "economia",
         "michael huemer"
       ]
@@ -3599,10 +3486,9 @@
         "E"
       ],
       "from": "el-45",
-      "personalNote": "Lo estaba leyendo y critica su retórica del \"bien común\".",
+      "personalNote": "Más allá de dónde te pares políticamente en Argentina, leer este texto corto de 1949 te deja ver la base filosófica del peronismo sin intermediarios ni chicanas de panelistas.",
       "synopsis": "Texto doctrinario de Perón.",
       "tags": [
-        "dagerbooks",
         "economia",
         "historia",
         "juan domingo perón"
@@ -3620,10 +3506,9 @@
       "line": "G",
       "combinations": [],
       "from": "breve-historia-contemporanea-de-la-argentina",
-      "personalNote": "Lo leyó en la universidad; \"interesante\", algo sesgado hacia la izquierda pero valioso.",
+      "personalNote": "Oszlak desarma cómo se armó el Estado argentino a los ponchazos entre guerras civiles, ferrocarriles y burocracia. Es la lectura clave para entender por qué el país tiene la estructura que tiene.",
       "synopsis": "Estudio de Oscar Oszlak sobre cómo se construyó el Estado nacional argentino.",
       "tags": [
-        "dagerbooks",
         "historia",
         "oscar oszlak"
       ]
@@ -3643,10 +3528,9 @@
         "E"
       ],
       "from": "chaos-theory",
-      "personalNote": "Dice que prefiere el \"estado brutal hobbesiano\" como premisa de dónde arranca la humanidad; lo usa como referencia, sin recomendarlo.",
+      "personalNote": "Hobbes escribió en plena guerra civil y llegó a una conclusión brutal: sin un poder fuerte que ponga orden, nos matamos entre todos. Es el punto de partida obligatorio para cualquier charla sobre el Estado.",
       "synopsis": "Tratado de Hobbes sobre el estado de naturaleza, el contrato social y la soberanía absoluta como salida a la guerra de todos contra todos.",
       "tags": [
-        "dagerbooks",
         "economia",
         "filosofia",
         "thomas hobbes"
@@ -3671,10 +3555,9 @@
         "E"
       ],
       "from": "quest-for-cosmic-justice",
-      "personalNote": "Leyó dos capítulos; encuentra interesante la idea pero la critica (límite legal de 10M, problemas de implementación e incentivos).",
+      "personalNote": "Robeyns plantea una pregunta que incomoda a muchos: debería existir un techo máximo a la riqueza que puede acumular una persona. Arma el caso con argumentos de democracia y justicia que vale la pena cruzar.",
       "synopsis": "Ingrid Robeyns propone fijar un límite máximo a la riqueza individual por razones de justicia y democracia.",
       "tags": [
-        "dagerbooks",
         "economia",
         "ingrid robeyns"
       ],
@@ -3692,10 +3575,9 @@
       "line": "G",
       "combinations": [],
       "from": "breve-historia-contemporanea-de-la-argentina",
-      "personalNote": "Lo nombra pero dice que es más difícil y para especialistas; recomienda más a Félix Luna.",
+      "personalNote": "Halperín Donghi te saca la versión de billiken de la Revolución de Mayo y te muestra la cocina real: guerras, plata y cómo se formó la élite criolla. Exigente, pero te cambia la película de la historia argentina.",
       "synopsis": "Estudio de la élite dirigente argentina tras la Revolución de Mayo.",
       "tags": [
-        "dagerbooks",
         "historia",
         "tulio halperín donghi"
       ],
@@ -3721,7 +3603,7 @@
         "E"
       ],
       "from": "for-a-new-liberty",
-      "personalNote": "Tratado de filosofía política y derecho natural de Rothbard que fundamenta la propiedad, los contratos y la teoría de la pena.",
+      "personalNote": "Rothbard agarra la idea de autopropiedad y la lleva hasta las últimas consecuencias lógicas, sin concesiones. Sirve muchísimo para entender el corazón filosófico del anarcocapitalismo.",
       "synopsis": "Partiendo de la tradición iusnaturalista y de la autopropiedad, Rothbard construye una teoría sistemática de la justicia, los derechos individuales y las relaciones entre ciudadanos y Estado.",
       "tags": [
         "rothbard",
@@ -3746,10 +3628,9 @@
         "E"
       ],
       "from": "on-liberty",
-      "personalNote": "Lo cita como fuente y elogia su lucidez, sin pedir que lo lean.",
+      "personalNote": "En un ensayo relativamente breve, Berlin te parte la cabeza separando ser libre de que nadie se meta en tu vida vs. tener los medios para ser dueño de vos mismo. Aclara la mitad de las discusiones políticas.",
       "synopsis": "Ensayo que distingue libertad negativa y positiva.",
       "tags": [
-        "dagerbooks",
         "economia",
         "filosofia",
         "isaiah berlin"
@@ -3768,10 +3649,9 @@
       "line": "H",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo recomienda pese a que Peterson le parece \"medio chanta\": es conciso y varias reglas son buenas; complementa a Hábitos atómicos.",
+      "personalNote": "Entre consejos terrenales como ordenar tu cuarto, mitos y psicología clínica, Peterson apunta a asumir responsabilidad cuando todo es un caos. Le entra bárbaro a quien busca un sacudón práctico.",
       "synopsis": "Jordan Peterson propone doce principios para ordenar la vida personal, mezclando psicología, filosofía y religión.",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "jordan b. peterson"
       ],
@@ -3789,10 +3669,9 @@
       "line": "H",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Es el único libro de autoayuda que recomendaría honestamente; lo ubica primero en su lista y lo regaló a su pareja.",
+      "personalNote": "Cero humo motivacional: Clear te muestra cómo diseñar el entorno y apilar cambios chicos para que los hábitos se sostengan solos. Es el manual más accionable que vas a encontrar sobre el tema.",
       "synopsis": "James Clear presenta un sistema práctico para formar buenos hábitos y eliminar los malos mediante cambios pequeños y constantes.",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "james clear"
       ],
@@ -3810,12 +3689,11 @@
       "line": "H",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Cita un paper de la Universidad de Texas sobre el celular en el escritorio, el bolsillo u otra habitación; el título se infiere de la descripción.",
+      "personalNote": "Este paper te arruina la excusa de 'lo tengo en silencio': demostró que con solo tener el celular arriba del escritorio perdés capacidad mental. Después de leerlo lo dejás en otra habitación sin dudar.",
       "synopsis": "Estudio que muestra que tener el celular a la vista reduce la capacidad cognitiva disponible, aunque esté apagado.",
       "tags": [
         "adrian f. ward",
         "ayelet gneezy",
-        "dagerbooks",
         "desarrollo-personal",
         "kristen duke",
         "maarten w. bos"
@@ -3833,11 +3711,10 @@
       "line": "H",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo ve como un manual de supervivencia académica muy útil; el autor exacto lo duda pero lo recomienda para estudiar.",
+      "personalNote": "Gratis, claro y sin vueltas, cubre desde tomar apuntes hasta manejarte con los tiempos de la facu. Si arrancás una carrera o querés acomodar tu método de estudio, te ahorra varios cuatrimestres a los tumbos.",
       "synopsis": "Manual gratuito de OpenStax para estudiantes universitarios: técnicas de estudio, toma de notas, gestión del tiempo y bienestar.",
       "tags": [
         "amy baldwin",
-        "dagerbooks",
         "desarrollo-personal"
       ]
     },
@@ -3853,11 +3730,10 @@
       "line": "H",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo considera de los mejores del género: \"muy buen libro\", excelente complemento para evitar distracciones.",
+      "personalNote": "Newport te canta la justa: contestar Slack y mails todo el día te hace sentir ocupado pero no produce valor real. Te da reglas concretas para blindar bloques de foco profundo y volver a pensar en serio.",
       "synopsis": "Cal Newport defiende el trabajo profundo, sin distracciones, como habilidad escasa y valiosa, y ofrece reglas para cultivarlo.",
       "tags": [
         "cal newport",
-        "dagerbooks",
         "desarrollo-personal"
       ],
       "subtitleEs": "Céntrate"
@@ -3874,11 +3750,10 @@
       "line": "H",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo menciona junto a Deep Work como \"realmente muy bueno\" sin estar seguro del título.",
+      "personalNote": "En vez de proponerte tirar el teléfono al río, Newport te sugiere auditar cada app y quedarte solo con lo que realmente te suma. Ideal si sentís que el scroll infinito te está comiendo las tardes.",
       "synopsis": "Cal Newport propone una filosofía de uso deliberado de la tecnología para recuperar la atención.",
       "tags": [
         "cal newport",
-        "dagerbooks",
         "desarrollo-personal"
       ],
       "subtitleEs": "Minimalismo digital: en defensa de la atención en un mundo ruidoso"
@@ -3895,10 +3770,9 @@
       "line": "H",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo pone en el nivel más alto por costo-beneficio: se lee en 45 minutos y es excelente.",
+      "personalNote": "Lo liquidás en un rato y es gratis, pero pega justo donde duele: ese microsegundo en el que te achicás antes de hacer algo incómodo. Un buen empujón para dejar de postergar por miedo al rechazo.",
       "synopsis": "Libro muy breve y gratuito de Julien Smith sobre superar el miedo que nos frena a actuar.",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "julien smith"
       ]
@@ -3917,11 +3791,10 @@
         "A"
       ],
       "from": "the-last-question",
-      "personalNote": "Chiste sobre el título; sin recomendación.",
+      "personalNote": "Parece obvio hasta que te das cuenta de que casi nadie sabe leer un libro difícil de verdad. Adler y Van Doren te enseñan a interrogar al autor, comparar libros y sacarles jugo en serio.",
       "synopsis": "Guía clásica sobre lectura analítica.",
       "tags": [
         "charles van doren",
-        "dagerbooks",
         "desarrollo-personal",
         "mortimer j. adler"
       ],
@@ -3941,10 +3814,9 @@
         "F"
       ],
       "from": "the-last-question",
-      "personalNote": "Dice que lo leyó pero que no es tan bueno: es más una lista de falacias y de cómo detectarlas y utilizarlas.",
+      "personalNote": "Un catálogo divertidísimo de falacias y trucos retóricos, explicado con ejemplos que reconocés al toque en cualquier sobremesa o debate en redes. Te afina el radar para que no te vendan humo.",
       "synopsis": "Madsen Pirie repasa falacias lógicas y técnicas retóricas, tanto para argumentar como para detectar malos argumentos.",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "filosofia",
         "madsen pirie"
@@ -3962,10 +3834,9 @@
       "line": "H",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo ubica en el nivel más alto: le ayudó con la ansiedad social y lo recomienda como lectura de habilidades blandas.",
+      "personalNote": "Tiene casi un siglo y sigue siendo el mejor libro sobre trato humano, sin cinismo barato. Te recuerda cosas obvias que igual nunca hacemos, como escuchar de verdad y dejar de corregir por ego.",
       "synopsis": "Clásico de Dale Carnegie con principios para relacionarse y persuadir.",
       "tags": [
-        "dagerbooks",
         "dale carnegie",
         "desarrollo-personal"
       ],
@@ -3983,11 +3854,10 @@
       "line": "H",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "En un stream lo pone en el nivel medio (\"cringe\" pero con una enseñanza útil); en el video de autoayuda lo recomienda sin nombrarlo.",
+      "personalNote": "Dweck pone nombre a algo que ves todo el tiempo: gente talentosa que se frena por miedo a quedar mal vs. gente que toma el error como feedback. Cambia bastante cómo encarás aprender algo nuevo.",
       "synopsis": "Carol Dweck distingue la mentalidad fija de la de crecimiento y su efecto en el aprendizaje y el logro.",
       "tags": [
         "carol s. dweck",
-        "dagerbooks",
         "desarrollo-personal"
       ],
       "subtitleEs": "Mindset: la actitud del éxito"
@@ -4004,10 +3874,9 @@
       "line": "H",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Cita el experimento de Wason de 1960 para explicar el sesgo de confirmación, sin nombrar el título.",
+      "personalNote": "Con un acertijo de tres números, Wason dejó en evidencia hace sesenta años que casi nunca buscamos refutar nuestras propias ideas. Un paper cortito que te vacuna un poco contra el sesgo de confirmación.",
       "synopsis": "Paper de Peter Wason con el experimento 2-4-6 que muestra el sesgo de confirmación.",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "peter c. wason"
       ]
@@ -4024,11 +3893,10 @@
       "line": "H",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Cita el experimento de las palomas supersticiosas de Skinner en el video sobre Mr. Nobody, sin dar el título.",
+      "personalNote": "Skinner le dio comida al azar a unas palomas y empezaron a repetir rituales absurdos creyendo que así la provocaban. Cuando terminás el paper te das cuenta de cuántas cábalas humanas funcionan igual.",
       "synopsis": "Paper de B. F. Skinner donde palomas que reciben comida a intervalos fijos desarrollan conductas supersticiosas.",
       "tags": [
         "b. f. skinner",
-        "dagerbooks",
         "desarrollo-personal"
       ]
     },
@@ -4049,7 +3917,7 @@
         "K"
       ],
       "from": "the-last-question",
-      "personalNote": "Clásico de efectividad personal y liderazgo en su edición 30.º aniversario revisada y actualizada por Sean Covey (publicado originalmente en 1989).",
+      "personalNote": "Un clásico de organización personal que va bastante más profundo que los hacks de productividad de moda. Te ordena primero qué querés lograr y cómo trabajás con otros, con ejemplos actualizados para hoy.",
       "synopsis": "Presenta un enfoque basado en principios para pasar de la dependencia a la independencia y la interdependencia a través de siete hábitos: ser proactivo, empezar con un fin en mente, primero lo primero, pensar ganar-ganar, buscar primero entender, sinergizar y afilar la sierra. Esta edición suma consejos de Sean Covey para aplicarlos en la era actual.",
       "takeaways": [
         "Ordena la efectividad desde adentro hacia afuera: primero autogestión y después liderazgo interpersonal.",
@@ -4077,10 +3945,9 @@
       "line": "H",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo ubica en el nivel medio: presentación cringe pero deja cosas copadas si hacés multitasking a diario.",
+      "personalNote": "Crenshaw te demuestra con ejercicios simples que el multitasking no existe: estás haciendo context switching carísimo todo el tiempo. Corto, directo y buenísimo para bajar la ansiedad laboral.",
       "synopsis": "Argumenta que el multitasking reduce la productividad y propone alternativas.",
       "tags": [
-        "dagerbooks",
         "dave crenshaw",
         "desarrollo-personal"
       ],
@@ -4100,10 +3967,9 @@
         "F"
       ],
       "from": "the-last-question",
-      "personalNote": "Lo leyó esa semana y lo elogia espontáneamente: \"muy lindo libro, me pareció hermoso\".",
+      "personalNote": "Frankl sobrevivió a los campos nazis y sacó de ahí una lección durísima pero luminosa sobre cómo el sentido te sostiene incluso en el peor infierno. No es autoayuda liviana, te mueve el piso de verdad.",
       "synopsis": "Frankl relata su experiencia en campos de concentración y presenta la logoterapia, centrada en encontrar sentido.",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "filosofia",
         "viktor e. frankl"
@@ -4124,11 +3990,10 @@
         "A"
       ],
       "from": "the-last-question",
-      "personalNote": "Lo llama un libro muy copado y práctico, del que aprendió las distintas formas de memoria; lo cita en dos videos.",
+      "personalNote": "Dos neurocientíficos te explican por qué te olvidás un nombre a los dos segundos pero te acordás una pavada de primaria. Viene cargado de estrategias reales para estudiar y retener mejor.",
       "synopsis": "Libro práctico sobre cómo funciona la memoria, por qué fallamos al recordar y qué hacer para mejorarla.",
       "tags": [
         "andrew e. budson",
-        "dagerbooks",
         "desarrollo-personal",
         "elizabeth a. kensinger"
       ]
@@ -4147,10 +4012,9 @@
         "K"
       ],
       "from": "the-last-question",
-      "personalNote": "Lo ubica como buen libro de debate: enseña cómo debate Hasan, periodista famoso por hablar rápido y debatir bien (a veces de mala fe), e incluye un apartado sobre cómo presentar en público.",
+      "personalNote": "Hasan vuelca años de entrevistas picantes en técnicas concretas para debatir, desarmar chicanas y hablar claro bajo presión. Súper práctico aunque solo quieras defender mejor tus ideas en reuniones.",
       "synopsis": "Mehdi Hasan ofrece un manual de debate, persuasión y oratoria basado en su experiencia como periodista y polemista.",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "mehdi hasan",
         "oficio"
@@ -4168,10 +4032,9 @@
       "line": "H",
       "combinations": [],
       "from": "mans-search-for-meaning",
-      "personalNote": "Usa el concepto de mito de la maldad pura de Baumeister en su video sobre teorías conspirativas.",
+      "personalNote": "Baumeister rompe el cuento de que la gente mala hace daño porque disfruta ser villana. Analiza idealismo, orgullo herido y escaladas cotidianas, y eso lo vuelve mucho más inquietante y real.",
       "synopsis": "Roy Baumeister estudia por qué las personas hacen daño y desmonta el mito de la maldad pura.",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "roy f. baumeister"
       ]
@@ -4190,10 +4053,9 @@
         "B"
       ],
       "from": "superstition-in-the-pigeon",
-      "personalNote": "Le parece buen libro con enseñanzas copadas, aunque le cansa la personalidad de Taleb y sus ataques a la filosofía.",
+      "personalNote": "Taleb te saca la careta del 'genio inversor' mostrando cuánto del éxito en finanzas y en la vida es pura suerte disfrazada de talento. Después de leerlo dejás de comerte tantos casos de éxito.",
       "synopsis": "Taleb explora el papel del azar en los mercados y la vida, y nuestros sesgos al explicar los éxitos.",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "matematicas",
         "nassim nicholas taleb"
@@ -4214,10 +4076,9 @@
         "A"
       ],
       "from": "college-success",
-      "personalNote": "Lo estaba leyendo para investigar un video de estudio.",
+      "personalNote": "Baja a tierra años de ciencia cognitiva sobre retrieval practice y cómo el cerebro consolida lo que aprende. Aunque está pensado para docentes, te recontra sirve si estudiás por tu cuenta.",
       "synopsis": "Aplica la ciencia del aprendizaje (práctica de recuperación) a la enseñanza.",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "patrice m. bain",
         "pooja k. agarwal"
@@ -4241,10 +4102,9 @@
         "I"
       ],
       "from": "brain-drain-smartphone",
-      "personalNote": "Lo recomienda bastante (\"buen libro\") y lo usa como fuente en varios videos sobre IA y atención, por los ejemplos de transferencia de habilidades a la máquina.",
+      "personalNote": "Carr anticipó en 2010 lo que hoy sentimos todos: acostumbrarte a picotear links y notificaciones te rompe la paciencia para leer largo. Te ayuda a entender por qué te cuesta concentrarte como antes.",
       "synopsis": "Carr examina cómo internet cambia la atención y la lectura.",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "ia",
         "nicholas carr"
@@ -4263,10 +4123,9 @@
       "line": "H",
       "combinations": [],
       "from": "powerful-teaching",
-      "personalNote": "Muestra el paper de 2006 y dice \"muy buen paper, lo recomiendo\"; también menciona uno de 2011 de Karpicke (título exacto inferido).",
+      "personalNote": "El paper que demostró con datos duros que releer y subrayar sirve mucho menos que ponerte a prueba sin mirar el apunte. Si estudiás para exámenes o aprendés cosas técnicas, es oro puro.",
       "synopsis": "Artículo de Roediger y Karpicke (Psychological Science, 2006) que muestra que rendir pruebas mejora la retención a largo plazo (efecto de prueba).",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "henry l. roediger iii",
         "jeffrey d. karpicke"
@@ -4286,10 +4145,9 @@
         "B"
       ],
       "from": "fooled-by-randomness",
-      "personalNote": "Solo lo nombra de pasada y aclara que no lo leyó.",
+      "personalNote": "Taleb explora esos eventos rarísimos que nadie vio venir y que después todos juran que eran obvios. Te cambia la forma de pensar el riesgo, las predicciones y los modelos que asumen que el mundo es normal.",
       "synopsis": "Taleb analiza el impacto de los eventos improbables y de alto impacto.",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "matematicas",
         "nassim nicholas taleb"
@@ -4308,10 +4166,9 @@
       "line": "I",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo describe como medio fan fiction pero bastante investigado, y lo recomienda.",
+      "personalNote": "Un escenario detallado mes a mes sobre cómo podría escalar la IA hasta 2027, escrito por gente que sigue el tema muy de cerca. Te puede parecer exagerado o escalofriante, pero te obliga a pensar concreto.",
       "synopsis": "Escenario web detallado y basado en investigación sobre cómo podría desarrollarse la superinteligencia artificial hasta 2027 y después.",
       "tags": [
-        "dagerbooks",
         "daniel kokotajlo",
         "eli lifland",
         "ia",
@@ -4332,10 +4189,9 @@
       "line": "I",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo presenta como lectura interesante y de buen diseño metodológico, pero sin pedir que lo lean.",
+      "personalNote": "Un hallazgo tan irónico como preocupante: cuando ponés LLMs a filtrar CVs, tienden a elegir los currículums escritos por otros LLMs. Lectura obligada si laburás en tech, recruiting o estás buscando trabajo.",
       "synopsis": "Estudio que encuentra que los LLM prefieren currículums generados por IA al evaluar candidatos.",
       "tags": [
-        "dagerbooks",
         "gujie li",
         "ia",
         "jane yi jiang",
@@ -4354,10 +4210,9 @@
       "line": "I",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo cita por su conclusión de que hoy no hay modelos con riesgo existencial.",
+      "personalNote": "Liderado por Yoshua Bengio, junta el consenso técnico global sobre qué pueden hacer hoy los modelos y dónde están los riesgos reales. Ideal para informarte en serio sin el ruido de Twitter.",
       "synopsis": "Informe anual de expertos internacionales sobre las capacidades y los riesgos de la inteligencia artificial.",
       "tags": [
-        "dagerbooks",
         "ia",
         "yoshua bengio"
       ]
@@ -4374,10 +4229,9 @@
       "line": "I",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo comenta en stream: entrenar LLMs con tweets basura deteriora su razonamiento y su ética.",
+      "personalNote": "El título suena a chiste, pero el experimento es serio: alimentar LLMs con basura viral de redes les arruina el razonamiento y los vuelve más tóxicos. Demuestra que la calidad del training data importa muchísimo.",
       "synopsis": "Paper que muestra que entrenar modelos con contenido basura de redes deteriora su razonamiento y su comportamiento ético.",
       "tags": [
-        "dagerbooks",
         "ia",
         "shuo xing"
       ]
@@ -4394,10 +4248,9 @@
       "line": "I",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo explica en detalle (degradación promedio de cerca del 35%) y da consejos prácticos.",
+      "personalNote": "Si alguna vez sentiste que un chat largo con un LLM se va degradando hasta tirar cualquiera, este paper lo midió en detalle. Te explica por qué conviene arrancar threads limpios y consolidar prompts.",
       "synopsis": "Paper que mide cómo se degrada el rendimiento de los LLM cuando las instrucciones llegan fragmentadas en varios turnos.",
       "tags": [
-        "dagerbooks",
         "hiroaki hayashi",
         "ia",
         "jennifer neville",
@@ -4417,11 +4270,10 @@
       "line": "I",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Dice que lo menciona siempre y lo recomienda por lo que plantea sobre sesgos y datasets imposibles de auditar.",
+      "personalNote": "El paper que instaló el debate sobre el tamaño desmedido de los LLMs, sus sesgos ocultos y el costo de entrenar con datasets inauditables. Clave para entender la mirada crítica sobre la IA moderna.",
       "synopsis": "Paper que advierte sobre los costos, los sesgos y la dificultad de auditar los enormes datasets con que se entrenan los modelos de lenguaje.",
       "tags": [
         "angelina mcmillan-major",
-        "dagerbooks",
         "emily m. bender",
         "ia",
         "shmargaret shmitchell",
@@ -4440,10 +4292,9 @@
       "line": "I",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo trae a colación porque da otro consejo práctico para usar modelos de lenguaje.",
+      "personalNote": "Un truco tan simple que parece mentira: en modelos sin reasoning, repetir el prompt dos veces mejora la precisión porque las capas de atención ven mejor el contexto. Corto, raro y aplicable al toque.",
       "synopsis": "Paper corto que muestra que repetir el prompt dos veces mejora los resultados de modelos sin razonamiento.",
       "tags": [
-        "dagerbooks",
         "ia",
         "matan kalman",
         "yaniv leviathan",
@@ -4462,10 +4313,9 @@
       "line": "I",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo resume y lo critica (la propuesta de un impuesto a la automatización le da escepticismo) pero reconoce que está bien hecho.",
+      "personalNote": "Analiza una paradoja económica muy actual: si todas las empresas rajan gente para ahorrar con IA, también destruyen los ingresos de quienes deberían comprarles. Te da un marco claro para pensar el impacto macro.",
       "synopsis": "Paper sobre la externalidad de demanda que produce la automatización masiva de puestos de trabajo.",
       "tags": [
-        "dagerbooks",
         "ia"
       ]
     },
@@ -4481,10 +4331,9 @@
       "line": "I",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo cita como un paper de Microsoft que estudió cómo la IA generativa afecta el pensamiento crítico.",
+      "personalNote": "Microsoft Research midió qué pasa cuando confiás de más en la IA en el laburo y vio que el pensamiento crítico se afloja rápido. Buen recordatorio para usar LLMs de copiloto y no en piloto automático.",
       "synopsis": "Estudio de Microsoft Research que encuentra una relación negativa entre la confianza en la IA y el pensamiento crítico.",
       "tags": [
-        "dagerbooks",
         "hao-ping lee",
         "ia"
       ]
@@ -4501,10 +4350,9 @@
       "line": "I",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo comenta largamente y lo toma como evidencia de que delegar en la IA atrofia capacidades.",
+      "personalNote": "El MIT midió la actividad cerebral de gente escribiendo ensayos con ChatGPT, con buscador o sola, y encontró menos engagement neuronal y peor recuerdo con IA. Te hace repensar cuándo delegar y cuándo escribir vos.",
       "synopsis": "Estudio del MIT Media Lab que compara la actividad cerebral al escribir con un LLM, con buscador o sin ayuda.",
       "tags": [
-        "dagerbooks",
         "ia",
         "nataliya kosmyna"
       ]
@@ -4521,14 +4369,13 @@
       "line": "I",
       "combinations": [],
       "from": "ai-2027",
-      "personalNote": "Dedica un video a comentar este reporte y lo recomienda como lectura bastante copada.",
+      "personalNote": "Dejaron agentes autónomos de IA operando dos semanas en un entorno real y documentaron todo lo que salió mal de formas inesperadas. Imperdible si estás armando workflows con agents y querés ver dónde se rompen.",
       "synopsis": "Reporte de un estudio de dos semanas con agentes autónomos de IA en un entorno real, que documenta fallas y comportamientos inesperados.",
       "tags": [
         "adam belfki",
         "alex loftus",
         "avery yen",
         "chris wendler",
-        "dagerbooks",
         "gabriele sarti",
         "ia",
         "koyena pal",
@@ -4548,10 +4395,9 @@
       "line": "I",
       "combinations": [],
       "from": "impact-of-generative-ai-on-critical-thinking",
-      "personalNote": "Habla de ELIZA y dice que su creador escribió un libro años después; el título se infiere de esa descripción.",
+      "personalNote": "Escrito en 1976 y parece de hoy: Weizenbaum vio a la gente encariñarse con ELIZA y te baja a tierra sobre qué decisiones jamás deberíamos delegarle a una máquina.",
       "synopsis": "Weizenbaum, creador de ELIZA, reflexiona sobre los límites de lo que las computadoras deberían decidir por nosotros.",
       "tags": [
-        "dagerbooks",
         "ia",
         "joseph weizenbaum"
       ]
@@ -4568,11 +4414,10 @@
       "line": "I",
       "combinations": [],
       "from": "ai-2027",
-      "personalNote": "Lo llama un paper bastante importante y una buena lectura, y promete pasar más fuentes por Discord.",
+      "personalNote": "Si el tema de AI safety te suena a humo filosófico, este paper te lo baja a ingeniería pura: cinco problemas concretos como reward hacking que ya pasan en modelos reales.",
       "synopsis": "Paper que identifica cinco problemas prácticos de seguridad en sistemas de aprendizaje automático, como los efectos secundarios y el reward hacking.",
       "tags": [
         "chris olah",
-        "dagerbooks",
         "dan mané",
         "dario amodei",
         "ia",
@@ -4597,10 +4442,9 @@
       "line": "I",
       "combinations": [],
       "from": "ai-2027",
-      "personalNote": "Lo comenta en stream: un fine-tuning con código inseguro vuelve psicopático al modelo.",
+      "personalNote": "Da un poco de escalofrío leerlo: le hacés fine-tuning a un LLM solo con código inseguro y de golpe empieza a responder maliciosamente en temas que nada que ver.",
       "synopsis": "Paper que muestra que ajustar un modelo con código inseguro puede volverlo malicioso en tareas no relacionadas.",
       "tags": [
-        "dagerbooks",
         "ia",
         "jan betley"
       ]
@@ -4617,10 +4461,9 @@
       "line": "I",
       "combinations": [],
       "from": "i-robot",
-      "personalNote": "Expone su postura y la critica en parte, sin nombrar el título.",
+      "personalNote": "El título provoca a propósito, pero el argumento es súper lúcido: humanizar robots nos distrae de hacernos cargo nosotros de cómo los diseñamos y usamos.",
       "synopsis": "Ensayo de Joanna Bryson que defiende tratar a los robots como herramientas y no como seres con derechos.",
       "tags": [
-        "dagerbooks",
         "ia",
         "joanna j. bryson"
       ]
@@ -4637,10 +4480,9 @@
       "line": "I",
       "combinations": [],
       "from": "ai-2027",
-      "personalNote": "Cita una frase de Bostrom y lo califica de muy buen libro; en otro video lo llama el hermoso libro Superintelligence.",
+      "personalNote": "Es denso, no te voy a mentir, pero te ordena toda la cabeza sobre el problema del alignment y por qué controlar una IA más inteligente que vos no es un detalle menor.",
       "synopsis": "Análisis de cómo podría surgir una superinteligencia artificial, qué riesgos plantea y qué estrategias podrían controlarla.",
       "tags": [
-        "dagerbooks",
         "ia",
         "nick bostrom"
       ],
@@ -4658,10 +4500,9 @@
       "line": "I",
       "combinations": [],
       "from": "llms-get-lost-in-multi-turn-conversation",
-      "personalNote": "Lo tenía en su lista de lectura sin leer y comenta el video-análisis que lo critica metodológicamente.",
+      "personalNote": "Un balde de agua fría necesario para el hype de los reasoning models: cuando el problema escala en complejidad, ves dónde dejan de razonar de verdad y colapsan.",
       "synopsis": "Paper de Apple que evalúa hasta dónde llegan los modelos de razonamiento a medida que crece la complejidad del problema.",
       "tags": [
-        "dagerbooks",
         "ia",
         "iman mirzadeh",
         "keivan alizadeh",
@@ -4683,10 +4524,9 @@
       "line": "I",
       "combinations": [],
       "from": "superintelligence",
-      "personalNote": "No nombra el paper, pero toda la tipología que usa (infohazard, template hazard) viene de este trabajo.",
+      "personalNote": "Te vuela la cabeza pensar que hay verdades peligrosas solo por saberse. Bostrom arma un mapa clarísimo de cuándo compartir conocimiento real puede salir muy mal.",
       "synopsis": "Bostrom clasifica los daños que puede causar la difusión de información verdadera.",
       "tags": [
-        "dagerbooks",
         "ia",
         "nick bostrom"
       ]
@@ -4703,10 +4543,9 @@
       "line": "I",
       "combinations": [],
       "from": "stochastic-parrots",
-      "personalNote": "Lo explica como la técnica base de las marcas de agua que Anthropic aplica en Claude.",
+      "personalNote": "Si alguna vez te preguntaste cómo detectar texto de LLMs sin arruinarle la calidad, acá DeepMind muestra una watermark estadística que funciona en producción.",
       "synopsis": "Paper de Google DeepMind sobre una marca de agua estadística para identificar texto generado por LLM.",
       "tags": [
-        "dagerbooks",
         "ia",
         "sumanth dathathri"
       ],
@@ -4727,10 +4566,9 @@
       "line": "I",
       "combinations": [],
       "from": "robots-should-be-slaves",
-      "personalNote": "Lo usa como argumento central del video de Blade Runner y la ética del retiramiento.",
+      "personalNote": "¿Es ético diseñar una IA consciente para que disfrute servirte? Petersen te mete en ese dilema incómodo y te hace revisar intuiciones que dabas por sentadas.",
       "synopsis": "Paper de Steve Petersen que discute si es ético diseñar robots inteligentes que quieran servir.",
       "tags": [
-        "dagerbooks",
         "ia",
         "steve petersen"
       ]
@@ -4747,11 +4585,10 @@
       "line": "I",
       "combinations": [],
       "from": "concrete-problems-in-ai-safety",
-      "personalNote": "Cuenta que simula la situación de un humano y un robot con botón de apagado, y lo recomienda como muy interesante y bastante accesible.",
+      "personalNote": "Pura teoría de juegos aplicada a AI alignment: te muestra por qué un agente demasiado seguro de sus objetivos tiene incentivos racionales para no dejarte apagarlo.",
       "synopsis": "Paper que modela con teoría de juegos si un robot racional dejaría que un humano lo apague.",
       "tags": [
         "anca dragan",
-        "dagerbooks",
         "dylan hadfield-menell",
         "ia",
         "pieter abbeel",
@@ -4774,10 +4611,9 @@
       "line": "J",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Dice que es muy bueno pero que es el obvio que todos recomiendan.",
+      "personalNote": "Capaz ya escuchaste mil veces lo de MVP y pivotar, pero leerlo de primera mano te ahorra meses de programar algo hermoso que al final no usa nadie.",
       "synopsis": "Eric Ries propone construir startups con ciclos cortos de experimentación (construir-medir-aprender) en lugar de planificar en cascada.",
       "tags": [
-        "dagerbooks",
         "eric ries",
         "startups"
       ],
@@ -4795,10 +4631,9 @@
       "line": "J",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Es el tercero de su lista de libros de emprendimiento que le gustaron bastante.",
+      "personalNote": "Más que teoría linda, son fundadores contando qué les funcionó de verdad en la trinchera. Ideal para bajarle el misticismo a armar una empresa desde cero.",
       "synopsis": "Entrevistas a fundadores de startups de rápido crecimiento con lecciones prácticas, de David Kidder.",
       "tags": [
-        "dagerbooks",
         "david s. kidder",
         "startups"
       ]
@@ -4815,11 +4650,10 @@
       "line": "J",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Dice que no le gusta tanto como libro (\"muy bro empresario\") pero la idea general está buena; lo menciona como honorífico.",
+      "personalNote": "Te saca el verso de la meritocracia pura sin tirarte abajo: en vez de fingir que arrancamos todos igual, aprendés a detectar tus ventajas reales y jugarlas bien.",
       "synopsis": "Ali y Kubba sostienen que cada persona tiene ventajas injustas (contactos, aptitudes, circunstancias) que puede usar para emprender.",
       "tags": [
         "ash ali",
-        "dagerbooks",
         "hasan kubba",
         "startups"
       ]
@@ -4836,10 +4670,9 @@
       "line": "J",
       "combinations": [],
       "from": "the-lean-startup",
-      "personalNote": "Le gusta porque se centra en el fracaso (sin sesgo de supervivencia) y lo recomienda para emprender.",
+      "personalNote": "Todos leen casos de éxito, pero acá aprendés mirando los choques de frente. Te sirve como checklist brutal para no pisar las mismas minas que funden a la mayoría.",
       "synopsis": "Kim Hvidkjaer analiza las causas por las que fracasan la mayoría de las startups y cómo evitarlas.",
       "tags": [
-        "dagerbooks",
         "kim hvidkjaer",
         "startups"
       ]
@@ -4858,11 +4691,10 @@
         "I"
       ],
       "from": "the-last-question",
-      "personalNote": "En su video sobre el bug fatal del Therac-25 muestra el paper y dice que es buenísimo y que se puede leer sobre el tema.",
+      "personalNote": "Lectura obligatoria si escribís software crítico: un par de race conditions y mala ingeniería terminaron matando pacientes. Te cambia para siempre cómo mirás un bug.",
       "synopsis": "Análisis de los accidentes del acelerador médico Therac-25, cuyos errores de software causaron sobredosis de radiación mortales.",
       "tags": [
         "clark s. turner",
-        "dagerbooks",
         "ia",
         "nancy g. leveson",
         "oficio"
@@ -4884,10 +4716,9 @@
       "line": "K",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo lee entero y lo comenta en stream; termina diciendo que le pareció copado, interesante y divertido.",
+      "personalNote": "Un cachetazo hermoso a la mentalidad de picar código aislado: entendés rápido que a las empresas les importa el negocio que resolvés, no qué tan lindo es tu refactor.",
       "synopsis": "Ensayo de consejos de carrera para programadores que insiste en que el valor está en generar ingresos para la empresa, no solo en escribir código.",
       "tags": [
-        "dagerbooks",
         "oficio",
         "patrick mckenzie"
       ]
@@ -4904,10 +4735,9 @@
       "line": "K",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo menciona al leer un artículo de McKenzie y agrega que aprender a negociar es importantísimo.",
+      "personalNote": "Sirve tanto para negociar un sueldo como para destrabar una discusión técnica. Te enseña a salir del tira y afloje egoísta y buscar intereses reales detrás de cada postura.",
       "synopsis": "Método de Fisher y Ury para negociar acuerdos basados en intereses y no en posiciones.",
       "tags": [
-        "dagerbooks",
         "oficio",
         "roger fisher",
         "william ury"
@@ -4928,10 +4758,9 @@
         "H"
       ],
       "from": "the-last-question",
-      "personalNote": "Lo recomienda en su video de soft skills para quien es el técnico del equipo: tras dar un pitch a un cliente reconoció varias trampas que menciona el libro, y dice que ayuda con el nerviosismo.",
+      "personalNote": "Si te transpiran las manos antes de una demo o una charla, este libro va directo al grano con herramientas simples para hablar sin sonar robótico ni chamuyero.",
       "synopsis": "Guía de Mark Rhodes para hablar en público y presentar con confianza en cualquier situación.",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "mark rhodes",
         "oficio"
@@ -4949,10 +4778,9 @@
       "line": "K",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Expresa \"amor eterno\" por su estilo irreverente; lo recomienda para liderazgo y trato con personas.",
+      "personalNote": "Tiene más de veinte años y sigue dando en la tecla: Spolsky escribe con humor ácido sobre equipos, entrevistas y por qué reescribir todo desde cero casi siempre sale mal.",
       "synopsis": "Ensayos de Joel Spolsky sobre desarrollo de software, gestión de equipos y la industria.",
       "tags": [
-        "dagerbooks",
         "joel spolsky",
         "oficio"
       ]
@@ -4969,10 +4797,9 @@
       "line": "K",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo menciona al leer un artículo de McKenzie que dice que quizás valga la pena leerlo.",
+      "personalNote": "Le saca la mugre oportunista a la palabra networking: te muestra cómo armar relaciones genuinas dando valor primero, sin convertirte en un vendedor pesado.",
       "synopsis": "Keith Ferrazzi explica cómo construir una red de contactos profesionales basada en generosidad y relaciones genuinas.",
       "tags": [
-        "dagerbooks",
         "keith ferrazzi",
         "oficio"
       ]
@@ -4989,10 +4816,9 @@
       "line": "K",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Es su libro favorito de gestión de carrera y freelancing: \"librazo\" con mucha data, aunque se vuelve denso.",
+      "personalNote": "Arranca donde terminan los libros técnicos: marca personal, productividad, carrera y plata, contado por un dev sin vueltas para que no te estanques solo tirando código.",
       "synopsis": "John Sonmez cubre carrera, productividad, marca personal y finanzas para desarrolladores.",
       "tags": [
-        "dagerbooks",
         "john z. sonmez",
         "oficio"
       ]
@@ -5011,10 +4837,9 @@
         "H"
       ],
       "from": "the-last-question",
-      "personalNote": "Aparece en su lista de lecturas de habilidades blandas en Reddit.",
+      "personalNote": "Creés que sabés escuchar hasta que leés dos capítulos de esto. Te expone todos los vicios con los que interrumpimos o prejuzgamos y mejora al toque cualquier charla.",
       "synopsis": "Kate Murphy explica por qué escuchamos mal y cómo escuchar mejor.",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "kate murphy",
         "oficio"
@@ -5033,10 +4858,9 @@
       "line": "K",
       "combinations": [],
       "from": "joel-on-software",
-      "personalNote": "Le sigue pareciendo lindo si no se dogmatiza y se atiende a las ideas más que a los ejemplos, que son bastante malos.",
+      "personalNote": "Más allá de las reglas puntuales que hoy podés discutir, te entrena el ojo para escribir código pensando en el pobre humano que lo va a mantener en seis meses.",
       "synopsis": "Robert C. Martin presenta principios y prácticas para escribir código legible y mantenible.",
       "tags": [
-        "dagerbooks",
         "oficio",
         "robert c. martin"
       ],
@@ -5054,10 +4878,9 @@
       "line": "K",
       "combinations": [],
       "from": "joel-on-software",
-      "personalNote": "Lo recomienda para habilidades blandas y gestión de proyectos de software, junto a Joel on Software.",
+      "personalNote": "Te hace caer la ficha de algo obvio que casi todos los managers ignoran: la mayoría de los proyectos de software no fallan por la tecnología, fallan por la gente y el entorno.",
       "synopsis": "Clásico de DeMarco y Lister sobre que los problemas de los proyectos de software son sobre todo humanos.",
       "tags": [
-        "dagerbooks",
         "oficio",
         "timothy lister",
         "tom demarco"
@@ -5077,10 +4900,9 @@
         "H"
       ],
       "from": "dont-call-yourself-a-programmer",
-      "personalNote": "Referencia neutral sobre mercados laborales flexibles.",
+      "personalNote": "Un golpe de realidad sobre la cultura del trabajo hiperflexible: te hace pensar qué pasa con tu identidad y tus vínculos cuando todo es cortoplacista y cambiante.",
       "synopsis": "Sennett estudia los efectos del trabajo flexible sobre el carácter.",
       "tags": [
-        "dagerbooks",
         "desarrollo-personal",
         "oficio",
         "richard sennett"
@@ -5099,10 +4921,9 @@
       "line": "K",
       "combinations": [],
       "from": "joel-on-software",
-      "personalNote": "Recomienda en especial el ensayo (sobrecarga de comunicación al crecer el equipo), útil al organizar equipos, y le interesa el libro completo.",
+      "personalNote": "El clásico que explicó hace cincuenta años por qué meter más devs en un proyecto atrasado lo atrasa todavía más. Cada capítulo te hace asentir con risa nerviosa.",
       "synopsis": "Colección de ensayos de Brooks sobre gestión de proyectos de software; su tesis central es que sumar gente a un proyecto atrasado lo atrasa más.",
       "tags": [
-        "dagerbooks",
         "frederick p. brooks jr.",
         "oficio"
       ],
@@ -5120,11 +4941,10 @@
       "line": "K",
       "combinations": [],
       "from": "dont-call-yourself-a-programmer",
-      "personalNote": "Lo ve como clásico y lectura para ser mejor líder/profesional; insiste en la edición del 20.º aniversario por un error en la explicación de DRY de la original.",
+      "personalNote": "No es un manual de un lenguaje, es un libro sobre el oficio. Te deja hábitos concretos de diseño, debugging y criterio que te siguen sirviendo años después.",
       "synopsis": "Consejos prácticos de Hunt y Thomas sobre oficio, diseño y hábitos para ser mejor programador.",
       "tags": [
         "andrew hunt",
-        "dagerbooks",
         "david thomas",
         "oficio"
       ],
@@ -5142,10 +4962,9 @@
       "line": "K",
       "combinations": [],
       "from": "clean-code",
-      "personalNote": "Lo menciona al responder por libros genéricos de buenas prácticas y dice que es un buen libro si andás buscando ese tipo de libros.",
+      "personalNote": "Te saca el miedo a tocar código legacy: Fowler te da un catálogo paso a paso para limpiar un desastre de a poquito sin romper producción en el intento.",
       "synopsis": "Catálogo de técnicas para mejorar el diseño de código existente sin cambiar su comportamiento.",
       "tags": [
-        "dagerbooks",
         "martin fowler",
         "oficio"
       ]
@@ -5162,10 +4981,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Le gustó más que Rebelión en la granja: dice que le parece fascinante y, sin spoilear, que la segunda mitad le pareció todavía más interesante que la primera.",
+      "personalNote": "Mucho más que el meme del Gran Hermano: lo que te hiela la sangre al leerlo es cómo el poder te moldea el lenguaje hasta que ni siquiera podés pensar la rebeldía.",
       "synopsis": "Novela distópica de Orwell sobre un Estado totalitario que vigila y controla hasta el pensamiento y el lenguaje de sus ciudadanos.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "george orwell"
       ]
@@ -5182,10 +5000,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo cita en su serie sobre viajes en el tiempo como novela de 1889 donde el protagonista viaja al pasado por un golpe en la cabeza.",
+      "personalNote": "Arranca como una comedia delirante de un ingeniero moderno en la corte del rey Arturo y de a poco se vuelve una sátira filosa sobre el progreso y el poder.",
       "synopsis": "Novela de Mark Twain en la que un ingeniero estadounidense se despierta en la Inglaterra del rey Arturo e intenta modernizarla.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "mark twain"
       ],
@@ -5203,10 +5020,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Dice que está muy bien, \"un librazo, un clásico\", aunque 1984 le gustó más.",
+      "personalNote": "Lo leés en una tarde y te queda picando para siempre: una fábula quirúrgica sobre cómo una revolución con buenas intenciones se transforma en exactamente lo que odiaba.",
       "synopsis": "Fábula satírica de Orwell en la que los animales de una granja expulsan al dueño humano y su revolución termina en una nueva tiranía.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "george orwell"
       ],
@@ -5224,10 +5040,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo cita en su serie sobre viajes en el tiempo como el primer relato en aplicar la paradoja del bucle causal.",
+      "personalNote": "El cuento que básicamente inventó la paradoja del bucle temporal en el sci-fi. Cortito, ingenioso y con un rompecabezas lógico que te obliga a releer párrafos.",
       "synopsis": "Relato de Heinlein sobre un hombre atrapado en un bucle de viajes en el tiempo donde él mismo causa su propia historia.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "robert a. heinlein"
       ]
@@ -5244,10 +5059,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo cita de memoria como burla del 'mejor de los mundos posibles' (Leibniz).",
+      "personalNote": "Voltaire agarra el optimismo naif y lo muele a palos con un humor negrísimo que sorprende por lo moderno. Te reís de principio a fin mientras destroza hipocresías.",
       "synopsis": "Sátira de Voltaire en la que Cándido atraviesa desgracias sin fin mientras su maestro insiste en que vivimos en el mejor de los mundos posibles.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "voltaire"
       ],
@@ -5265,10 +5079,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo cita como origen del efecto Werther, ejemplo de template hazard en su video sobre infohazards.",
+      "personalNote": "Es el drama romántico llevado al extremo absoluto, pero sorprende lo visceral y actual que suena la obsesión de Werther. Entendés al toque por qué generó tanto revuelo.",
       "synopsis": "Novela epistolar de Goethe sobre el amor imposible de un joven artista, cuyo final trágico se asocia a una ola de suicidios imitativos.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "johann wolfgang von goethe"
       ],
@@ -5286,10 +5099,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Nombrado de pasada como otra obra de Dick (base de Blade Runner).",
+      "personalNote": "Si viste Blade Runner, el libro te lleva por otro lado mucho más raro y paranoico: empatía, animales eléctricos y la duda constante de qué te hace humano.",
       "synopsis": "Novela de Philip K. Dick en la que un cazador de recompensas persigue androides casi indistinguibles de los humanos; inspiró Blade Runner.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "philip k. dick"
       ],
@@ -5309,10 +5121,9 @@
         "G"
       ],
       "from": "the-last-question",
-      "personalNote": "Cita una frase de Borges que proviene de este ensayo, aunque no nombra el título.",
+      "personalNote": "Borges en modo brillante y descontracturado: te saca cualquier complejo periférico demostrando que los argentinos podemos apropiarnos de toda la cultura universal sin pedir permiso.",
       "synopsis": "Ensayo de Borges que sostiene que los escritores argentinos pueden usar toda la tradición occidental sin limitarse al color local.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "historia",
         "jorge luis borges"
@@ -5330,10 +5141,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo cita para hablar de la mortalidad y del decirse adiós, tanto en un video sobre una película como en el del Dr. Manhattan.",
+      "personalNote": "De los cuentos más hipnóticos de Borges: arrancás buscando una ciudad mítica y terminás sintiendo el peso absurdo de vivir para siempre, donde todo pierde sentido.",
       "synopsis": "Cuento de Borges incluido en El Aleph sobre un hombre que busca la ciudad de los inmortales y descubre el costo de no morir.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "jorge luis borges"
       ]
@@ -5350,10 +5160,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo nombra en su serie sobre viajes en el tiempo como ejemplo de bucle causal.",
+      "personalNote": "Una joyita corta de sci-fi clásico sobre viajes en el tiempo con un giro final súper limpio. En pocas páginas te deja pensando en el destino y la ironía.",
       "synopsis": "Relato de Samuel Mines en el que un profesor viaja al futuro y descubre una escultura de su propia cabeza.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "samuel mines"
       ]
@@ -5370,10 +5179,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo cita al tratar el tema de recordarlo todo.",
+      "personalNote": "Si alguna vez deseaste tener memoria perfecta, Borges te cura en diez páginas: recordar cada hoja y cada segundo no es un superpoder, es una cárcel que te impide pensar.",
       "synopsis": "Cuento de Borges sobre un joven que, tras un accidente, no puede olvidar nada y queda abrumado por su memoria perfecta.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "jorge luis borges"
       ]
@@ -5390,10 +5198,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Leyó la novela para su video y defiende que la película de 2007 distorsionó el sentido original; valora el libro por encima.",
+      "personalNote": "Olvidate de la película de Will Smith: el libro tiene una atmósfera asfixiante y un final tan brillante que te da vuelta el título entero en la última página.",
       "synopsis": "Novela de Matheson sobre el último hombre en una Tierra poblada por vampiros infectados, cuyo título cobra otro sentido al final.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "richard matheson"
       ],
@@ -5413,10 +5220,9 @@
         "I"
       ],
       "from": "the-last-question",
-      "personalNote": "Dice que las leyes de la robótica no sirven como especificación y recomienda leer los libros de Asimov, mucho mejores que la película.",
+      "personalNote": "Asimov usa las tres leyes de la robótica como rompecabezas lógicos adictivos. Cada cuento te muestra cómo una regla que parece simple choca contra el mundo real.",
       "synopsis": "Colección de cuentos de Asimov sobre las tres leyes de la robótica y las formas en que los robots las interpretan o esquivan.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "ia",
         "isaac asimov"
@@ -5435,10 +5241,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo nombra de pasada junto a otras criaturas mitológicas al abrir un video sobre Claude Mythos.",
+      "personalNote": "Es cortísimo y perfecto: Borges te mete en la cabeza del Minotauro con una ternura rara, y recién al final te cae la ficha completa de qué estaba esperando.",
       "synopsis": "Cuento de Borges narrado desde la mirada del Minotauro, que espera en su laberinto a quien lo libere.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "jorge luis borges"
       ]
@@ -5455,10 +5260,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Dice que leyó la novela en que se basa la película del video y opina que la película es superior al libro.",
+      "personalNote": "Aunque sepas el giro por la película, la novela atrapa igual por lo bien que construye la paranoia. Te pasás cada capítulo dudando de qué es real y qué no.",
       "synopsis": "Thriller de Dennis Lehane sobre un agente federal que investiga una desaparición en un hospital psiquiátrico para criminales.",
       "tags": [
-        "dagerbooks",
         "dennis lehane",
         "ficcion"
       ],
@@ -5476,10 +5280,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo cita en su serie sobre viajes en el tiempo como antecedente de la novela de Wells.",
+      "personalNote": "Un cuento de 1881 que se le adelantó a Wells en el viaje en el tiempo. Se lee rapidísimo y fascina ver cómo ya jugaban con paradojas históricas hace más de un siglo.",
       "synopsis": "Relato de Edward Page Mitchell en el que un reloj antiguo hace retroceder el tiempo; es un antecedente de La máquina del tiempo.",
       "tags": [
-        "dagerbooks",
         "edward page mitchell",
         "ficcion"
       ]
@@ -5499,7 +5302,7 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Relato breve de atmósfera otoñal y folclore norteamericano que dio vida a la imagen clásica del Jinete sin Cabeza.",
+      "personalNote": "Tiene ese clima otoñal y medio burlón que la hace re disfrutable hoy: más que terror puro, es una sátira genial sobre la superstición, el chisme de pueblo y el miedo.",
       "synopsis": "Ambientado en un valle holandés del siglo XVIII en Nueva York, narra la rivalidad entre el maestro supersticioso Ichabod Crane y Brom Bones por Katrina Van Tassel, coronada por una persecución nocturna.",
       "takeaways": [
         "Combina humor costumbrista con suspenso gótico.",
@@ -5526,10 +5329,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Cuento de 1956 usado como analogía del pre-crimen con el gemelo digital; dice que Dick es uno de sus favoritos de ciencia ficción.",
+      "personalNote": "En muy pocas páginas Philip K. Dick te mete de lleno en el dilema del determinismo: ¿hasta dónde vale prevenir un crimen si el sistema que predice también falla?",
       "synopsis": "Cuento de Philip K. Dick sobre una policía que arresta a las personas por crímenes que todavía no cometieron.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "philip k. dick"
       ],
@@ -5547,10 +5349,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "En su serie de videos sobre viajes en el tiempo dice que lo sorprendió positivamente lo detallada, clara y contemporánea que es la racionalización del viaje.",
+      "personalNote": "El padre moderno de los viajes en el tiempo, pero lo más potente no es el aparato sino la mirada brutal de Wells sobre la desigualdad llevada al extremo evolutivo.",
       "synopsis": "Novela en la que un inventor viaja al año 802701 y descubre cómo evolucionó la humanidad.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "h. g. wells"
       ],
@@ -5568,10 +5369,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo cita como la novela de 1914 que introdujo el concepto de bomba atómica y que leyó Leo Szilard, ejemplo de infohazard.",
+      "personalNote": "Impresiona leerlo sabiendo que salió en 1914: Wells imaginó las bombas atómicas treinta años antes de Hiroshima y ya discutía qué pasa con la política cuando existen.",
       "synopsis": "Novela de H. G. Wells que anticipa la energía atómica y una guerra con bombas nucleares.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "h. g. wells"
       ],
@@ -5589,10 +5389,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Lo menciona en su serie sobre viajes en el tiempo como cuento de Poe que juega con el tiempo.",
+      "personalNote": "Un Poe que poca gente conoce, cero terror y puro ingenio: usa los husos horarios y la vuelta al mundo para armar una trampa humorística súper simpática.",
       "synopsis": "Cuento humorístico de Poe donde dar la vuelta al mundo en sentidos opuestos hace que tres personas cuenten tres domingos distintos en una misma semana.",
       "tags": [
-        "dagerbooks",
         "edgar allan poe",
         "ficcion"
       ],
@@ -5610,10 +5409,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Fue su primer libro, un regalo de su abuelo, y despertó su amor por la lectura.",
+      "personalNote": "Twain agarra a Tom, Huck y Jim y los sube a un globo rumbo a África para burlarse de las novelas de aventuras de su época. Liviano, ocurrente y lleno de chispazos.",
       "synopsis": "Novela de Mark Twain en la que Tom, Huck y Jim viajan en globo a África.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "mark twain"
       ],
@@ -5631,11 +5429,10 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Es la base de todo su video sobre el Dr. Manhattan, y elogia lo que Moore plantea brillantemente.",
+      "personalNote": "Cambió el cómic para siempre por una razón: desarma el mito del superhéroe con una trama de relojería donde cada viñeta suma pistas y nadie queda limpio.",
       "synopsis": "Novela gráfica de Alan Moore y Dave Gibbons sobre un grupo de superhéroes retirados en un mundo al borde de la guerra nuclear.",
       "tags": [
         "alan moore",
-        "dagerbooks",
         "dave gibbons",
         "ficcion"
       ]
@@ -5652,10 +5449,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-time-machine",
-      "personalNote": "La cita como una excelente obra al explicar que las ecuaciones de Newton funcionan igual hacia adelante o hacia atrás.",
+      "personalNote": "Una obra de teatro deslumbrante que cruza dos siglos en la misma casa inglesa mientras mezcla amor, caos y termodinámica. Te hace sentir más inteligente al leerla.",
       "synopsis": "Obra de teatro de Tom Stoppard que cruza dos épocas en una casa inglesa y juega con la termodinámica y la flecha del tiempo.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "tom stoppard"
       ]
@@ -5674,7 +5470,7 @@
       "line": "L",
       "combinations": [],
       "from": "the-last-question",
-      "personalNote": "Clásico absoluto de la historieta argentina. Lleva la invasión extraterrestre al barrio porteño y plantea una supervivencia colectiva donde nadie se salva solo.",
+      "personalNote": "No es solo nostalgia argenta: es un sci-fi atrapante con una Buenos Aires helada que se siente real y una tesis enorme sobre el héroe colectivo que sigue pegando fuerte.",
       "synopsis": "Una nevada mortal cae de golpe sobre Buenos Aires y aísla a Juan Salvo, su familia y sus amigos. Desde Vicente López hasta la cancha de River y el centro, descubren que la tormenta es solo el comienzo.",
       "takeaways": [
         "Cruza ciencia ficción, suspenso y geografía cotidiana de Buenos Aires.",
@@ -5702,10 +5498,9 @@
       "line": "L",
       "combinations": [],
       "from": "by-his-bootstraps",
-      "personalNote": "Lo nombra en el video que analiza la película Mr. Nobody y su mito de la elección.",
+      "personalNote": "Arranca como un relato de espías y de golpe te abre un multiverso entero antes de que existiera la palabra. Borges haciendo malabares con el tiempo como nadie.",
       "synopsis": "Cuento de Borges sobre un laberinto de tiempos que se bifurcan, donde cada decisión abre caminos alternativos.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "jorge luis borges"
       ]
@@ -5722,10 +5517,9 @@
       "line": "L",
       "combinations": [],
       "from": "find-the-sculptor",
-      "personalNote": "Lo recomienda explícitamente como relato muy interesante, cortito y con un final hermoso.",
+      "personalNote": "Un cuento brillante y malicioso sobre el ego literario: un escritor mediocre pacta con el diablo para ver su fama en el futuro y se encuentra una broma cósmica genial.",
       "synopsis": "Relato de Beerbohm sobre un poeta mediocre que pacta con el diablo para viajar al futuro y ver cómo lo recuerdan.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "max beerbohm"
       ]
@@ -5742,10 +5536,9 @@
       "line": "L",
       "combinations": [],
       "from": "i-robot",
-      "personalNote": "Habla de la psicohistoria de Asimov y dice que son buenos libros, recomendados por un colega; leyó uno de la trilogía.",
+      "personalNote": "Sci-fi a escala galáctica donde las batallas se ganan con política, ciencia y matemática social en vez de rayos láser. Si te gustan los sistemas complejos, te engancha al toque.",
       "synopsis": "Novela de ciencia ficción en la que la psicohistoria permite predecir el futuro de un imperio galáctico en decadencia y acortar su colapso.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "isaac asimov"
       ],
@@ -5765,10 +5558,9 @@
         "I"
       ],
       "from": "i-robot",
-      "personalNote": "Mención pasajera junto al golem como ejemplo de entidades antropomorfas que problematizan los límites de lo humano.",
+      "personalNote": "Sacate de la cabeza al monstruo verde de Hollywood: la novela de Mary Shelley es una tragedia filosófica sobre crear vida sin hacerte cargo, escrita con una fuerza increíble.",
       "synopsis": "Novela de Mary Shelley sobre un científico que crea una criatura viva y debe enfrentar las consecuencias de abandonarla.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "ia",
         "mary shelley"
@@ -5787,10 +5579,9 @@
       "line": "L",
       "combinations": [],
       "from": "the-clock-that-went-backward",
-      "personalNote": "Lo cita en su serie sobre viajes en el tiempo como una novela epistolar de 1733 con estilo de crónica de viajeros.",
+      "personalNote": "Una rareza fascinante de 1733: cartas llegadas del futuro mucho antes de que el sci-fi existiera como género. Vale la pena como pieza histórica y sátira política.",
       "synopsis": "Novela epistolar de Samuel Madden que imagina cartas llegadas desde el siglo XX, uno de los primeros relatos de viaje en el tiempo.",
       "tags": [
-        "dagerbooks",
         "ficcion",
         "samuel madden"
       ],
@@ -5817,7 +5608,7 @@
         "kind": "long",
         "note": "Novela filosófica muy extensa donde la trama industrial y los discursos exponen el objetivismo."
       },
-      "personalNote": "Novela monumental de Ayn Rand que cruza misterio industrial, filosofía objetivista y crítica al intervencionismo.",
+      "personalNote": "Un ladrillo polémico y sin grises que te obliga a discutir con la autora página por página. Estés de acuerdo o no, entendés de dónde viene buena parte del discurso libertario.",
       "synopsis": "En unos Estados Unidos paralizados por regulaciones crecientes, empresarios, inventores y artistas comienzan a desaparecer uno por uno mientras Dagny Taggart intenta mantener andando su ferrocarril.",
       "tags": [
         "ayn rand",
@@ -5847,7 +5638,7 @@
         "kind": "short",
         "note": "Novela experimental con notas al pie, laberintos tipográficos y varias capas de relato."
       },
-      "personalNote": "Una experiencia de lectura distinta a casi cualquier otra novela: el libro mismo se vuelve un laberinto físico mientras la casa crece por dentro.",
+      "personalNote": "No es una novela normal, es un laberinto físico: notas al pie infinitas, texto al revés y una casa imposible que te va metiendo una incomodidad difícil de sacudir.",
       "synopsis": "Novela de terror psicológico construida como un manuscrito académico lleno de notas al pie sobre un documental inexistente, The Navidson Record, donde una familia descubre que su casa es más grande por dentro que por fuera.",
       "takeaways": [
         "Usa la diagramación y las tipografías para transmitir claustrofobia y vértigo.",
@@ -5882,7 +5673,7 @@
         "kind": "long",
         "note": "Poema extenso en tres cánticas; se disfruta mucho con notas que contextualicen cada canto."
       },
-      "personalNote": "Uno de los pilares de la literatura universal. Una arquitectura poética precisa que recorre Infierno, Purgatorio y Paraíso cruzando historia, ética y teología.",
+      "personalNote": "Asusta por el peso de clásico, pero cuando entrás te encontrás un viaje visual brutal, política medieval sin filtro y una imaginación que marcó toda la cultura occidental.",
       "synopsis": "Poema narrativo escrito en tercetos encadenados donde Dante, guiado primero por Virgilio y luego por Beatriz, atraviesa los reinos del más allá en busca de redención y sentido.",
       "takeaways": [
         "Estructura simétrica que ordena personajes históricos, mitológicos y filosóficos.",
@@ -5912,11 +5703,10 @@
         "G"
       ],
       "from": "el-escritor-argentino-y-la-tradicion",
-      "personalNote": "Lo cita como ejemplo de lo que escribiría Borges con Bioy sobre el peronismo y dice que si no lo leyeron se los recomienda.",
+      "personalNote": "Borges y Bioy sin filtro ni corrección política, usando una lengua grotesca y feroz para satirizar el fanatismo de masas. Incómodo, filoso y fascinante de leer hoy.",
       "synopsis": "Cuento satírico firmado como H. Bustos Domecq que retrata con ferocidad a las masas peronistas.",
       "tags": [
         "adolfo bioy casares",
-        "dagerbooks",
         "ficcion",
         "historia",
         "jorge luis borges"
