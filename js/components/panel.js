@@ -136,7 +136,7 @@ export function renderStationPanel({ el, catalog, state, store }) {
       <div>
         <div class="station-section__title">Recorrido</div>
         <div class="station-links">
-          ${parentHtml || `<span class="mono" style="font-size:0.72rem;color:var(--fg-muted);">Estación central de partida (KM 0).</span>`}
+          ${parentHtml || `<span class="mono" style="font-size:0.72rem;color:var(--ca-dark-grey);">Estación central de partida (KM 0).</span>`}
           ${childrenHtml}
         </div>
       </div>
